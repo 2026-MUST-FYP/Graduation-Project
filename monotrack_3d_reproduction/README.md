@@ -1,6 +1,6 @@
 # MonoTrack 三维轨迹重建复现（独立研究线）
 
-本目录保存从最小合成测试到一条真实羽毛球 rally 的三维重建、诊断和隔离实验。它**不包含** TrackNet、C++ 球场检测、Faster R-CNN、HRNet、HitNet 的自动模块复现，也不包含 Video Depth Anything。原始 MonoTrack 重建核心保持原样；实验性改动只存在于独立脚本中。
+本目录保存从最小合成测试到一条真实羽毛球 rally 的三维重建、诊断和隔离实验。原始 MonoTrack 重建核心保持原样；实验性改动只存在于独立脚本中。
 
 ## 目录
 
