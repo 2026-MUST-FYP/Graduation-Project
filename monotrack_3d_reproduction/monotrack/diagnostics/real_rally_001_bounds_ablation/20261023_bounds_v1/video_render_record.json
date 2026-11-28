@@ -1,0 +1,45 @@
+{
+  "visualization_Bounds_sequential.mp4": {
+    "decoded_frames": 517,
+    "fps": 30.0,
+    "width": 2000,
+    "height": 720,
+    "bytes": 14330177
+  },
+  "visualization_A_vs_Bounds_sequential.mp4": {
+    "decoded_frames": 517,
+    "fps": 30.0,
+    "width": 2720,
+    "height": 720,
+    "bytes": 18164996
+  },
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\diagnostics\\real_rally_001_bounds_ablation\\20261023_bounds_v1\\A_original_frames.csv": "7d5f9c7877aa2cf22401015303f592191b0f380c17453cb0e917b097d8bd889a",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\diagnostics\\real_rally_001_bounds_ablation\\20261023_bounds_v1\\Bounds_sequential_frames.csv": "340d54951b1b6c058cc3b3151dd244e3baabc11799a302f94933d97d188a326a",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\trajectory.csv": "e162d0f7597b66b48d48c3a690bfb68b0d2d1a21707f00c6b6f823bd9560eaf1",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\hits.csv": "d566e62bb07cc601b1ff7651635e4b1006b107aed59754cc219c12c7e0ec1baa",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\video.mp4": "e8c8fd00dead44dfee36bfbcaa555bc630f04cb043cafae45dab24b292b886b4"
+  },
+  "reconstruction_run": false,
+  "shared_xyz_limits": [
+    [
+      -0.9523644037770531,
+      6.449999999999999
+    ],
+    [
+      -4.58539449490303,
+      15.246146934561448
+    ],
+    [
+      -1.6546549985311176,
+      3.85
+    ]
+  ],
+  "frame_range": [
+    29,
+    452
+  ],
+  "no_reconstruction_frames": "0..28 and 453..516",
+  "boundary_dashes": "Connect adjacent frames; not the same-time boundary gap metric"
+}

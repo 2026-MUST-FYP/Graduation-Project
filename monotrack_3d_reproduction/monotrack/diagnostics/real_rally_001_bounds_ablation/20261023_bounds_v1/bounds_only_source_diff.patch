@@ -1,0 +1,16 @@
+--- original
++++ bounds_only
+@@ -19,6 +19,13 @@
+     if s2d[1] > 13.4 / 2:
+         bounds[1] = (13.4 / 2, 13.4)
+         bounds[4] = (-150, 0)
++
++    # EXPERIMENT ONLY: minimally include inherited seed in POSITION bounds.
++    # Velocity/C bounds, initial guess, loss and export remain original.
++    if s3d is not None:
++        for axis in range(3):
++            lo, hi = bounds[axis]
++            bounds[axis] = (min(lo, float(s3d[axis])), max(hi, float(s3d[axis])))
+ 
+     camProj = self.court3d.camProj
+     norm_scale = np.linalg.norm(camProj[:3, :3], ord=2)

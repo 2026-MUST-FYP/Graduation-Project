@@ -1,0 +1,17 @@
+# Create court.out manually with exactly 6 lines and no comments.
+# Each line must be: x;y
+# Point order:
+# 1. lower baseline x left sideline
+# 2. lower baseline x right sideline
+# 3. upper baseline x left sideline
+# 4. upper baseline x right sideline
+# 5. left net pole top / left net-pole intersection with top of net
+# 6. right net pole top / right net-pole intersection with top of net
+#
+# Example shape only; replace with real image pixel coordinates and save as court.out:
+# 100.0;700.0
+# 900.0;700.0
+# 250.0;120.0
+# 760.0;120.0
+# 330.0;360.0
+# 700.0;360.0

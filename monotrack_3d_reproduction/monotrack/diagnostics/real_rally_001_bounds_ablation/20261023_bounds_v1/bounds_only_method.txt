@@ -1,0 +1,96 @@
+def reconstruct_one_hit(self, s2d, e2d, T, s3d=None, fps=25, fr_adjust=30./25):
+    substeps = 30
+    g = np.array([0, 0, -9.8])
+    height_guess = 1.7
+
+    xg = np.array(s2d.tolist() + [height_guess])
+    if s3d is not None:
+        xg = np.array(s3d)
+
+    N = T[1] - T[0]
+    td = N / float(fps)
+    vg = np.array(((e2d - s2d) / td).tolist() + [9.8 * td / 2 - 1. / td])
+    Cg = 0.2
+
+    initg = np.concatenate([xg, vg, np.array([Cg])])
+    bounds = [(0, 6.1), (0, 13.4), (0.1, 6)] + [(-150, 150)] * 3 +  [(0, 0.4)]
+
+    bounds = [(0, 6.1), (0, 13.4 / 2), (0.1, 6)] + [(-150, 150)] + [(0, 150)] + [(-150, 150)] +  [(0, 0.4)]
+    if s2d[1] > 13.4 / 2:
+        bounds[1] = (13.4 / 2, 13.4)
+        bounds[4] = (-150, 0)
+
+    # EXPERIMENT ONLY: minimally include inherited seed in POSITION bounds.
+    # Velocity/C bounds, initial guess, loss and export remain original.
+    if s3d is not None:
+        for axis in range(3):
+            lo, hi = bounds[axis]
+            bounds[axis] = (min(lo, float(s3d[axis])), max(hi, float(s3d[axis])))
+
+    camProj = self.court3d.camProj
+    norm_scale = np.linalg.norm(camProj[:3, :3], ord=2)
+
+    def get_trajectory(p):
+        x = np.array(p[:3])
+        v = np.array(p[3:-1])
+        C = np.array(p[-1])
+
+        dt = fr_adjust * 1. / (fps * substeps)
+        res = []
+
+        for t in range(substeps * N + 1):
+            v += dt * (g - C * np.linalg.norm(v) * v)
+            if t % substeps == 0:
+                res.append(np.array(x))
+            x += dt * v
+        return res
+
+    def f(p, debug=False):
+        x = np.array(p[:3])
+        if s3d is not None:
+            x = np.array(s3d)
+        v = np.array(p[3:-1])
+        C = np.array(p[-1])
+
+        loss = 0
+        dt = fr_adjust / (fps * substeps)
+
+        pord = 6
+        drift_loss, out_loss = 0, 0
+        tid = T[0]
+
+        for t in range(1, substeps * N + 1):
+            v += dt * (g - C * np.linalg.norm(v) * v)
+
+            if t % substeps == 0:
+                q = camProj[:, :3] @ x + camProj[:, 3]
+                z = q[:2] / q[2]
+                if self.trajectory.X[tid] != 0 and self.trajectory.X[tid] == self.trajectory.X[tid]:
+                    z_ = np.array([self.trajectory.X[tid], self.trajectory.Y[tid]])
+                    loss += np.linalg.norm(z - z_, ord=pord)**pord
+
+                tid += 1
+                if tid == T[1]:
+                    # Project current trajectory until it lands. If its too far out, add a penalty
+                    xc = np.array(x)
+                    vc = np.array(v)
+
+                    while xc[2] > 0:
+                        xc += dt * vc
+                        vc += dt * (g - C * np.linalg.norm(vc) * vc)
+
+                    out_loss += max(0 - xc[0], xc[0] - 6.1, 0)**pord
+                    out_loss += max(0 - xc[1], xc[1] - 13.4, 0)**pord
+                    out_loss += max(0 - xc[2], xc[2] - 3., 0)**pord
+                    drift_loss += np.linalg.norm(x[:2] - e2d)**pord
+            x += dt * v
+
+        pinv = 1. / pord
+        return loss**pinv + (norm_scale * drift_loss)**pinv
+
+    res = scipy.optimize.minimize(
+        f, initg, bounds=bounds,
+        method='SLSQP'
+    )
+    est_traj = np.array(get_trajectory(res.x))
+    return est_traj

@@ -1,0 +1,11 @@
+{
+  "raw_shape": [
+    453,
+    3
+  ],
+  "placeholders_0_28": true,
+  "compared_frames": 424,
+  "max_xyz_distance": 1.8444410139024814e-15,
+  "mean_xyz_distance": 1.2319940131614975e-16,
+  "matches_saved_baseline": true
+}

@@ -1,0 +1,28 @@
+--- original_method
++++ C_time_plus_drift_step
+@@ -55,13 +55,15 @@
+         for t in range(1, substeps * N + 1):
+             v += dt * (g - C * np.linalg.norm(v) * v)
+ 
+-            if t % substeps == 0:
++            if (t - 1) % substeps == 0:
+                 q = camProj[:, :3] @ x + camProj[:, 3]
+                 z = q[:2] / q[2]
+                 if self.trajectory.X[tid] != 0 and self.trajectory.X[tid] == self.trajectory.X[tid]:
+                     z_ = np.array([self.trajectory.X[tid], self.trajectory.Y[tid]])
+                     loss += np.linalg.norm(z - z_, ord=pord)**pord
+ 
++
++            if t % substeps == 0:
+                 tid += 1
+                 if tid == T[1]:
+                     # Project current trajectory until it lands. If its too far out, add a penalty
+@@ -75,7 +77,7 @@
+                     out_loss += max(0 - xc[0], xc[0] - 6.1, 0)**pord
+                     out_loss += max(0 - xc[1], xc[1] - 13.4, 0)**pord
+                     out_loss += max(0 - xc[2], xc[2] - 3., 0)**pord
+-                    drift_loss += np.linalg.norm(x[:2] - e2d)**pord
++                    drift_loss += np.linalg.norm((x + dt * v)[:2] - e2d)**pord
+             x += dt * v
+ 
+         pinv = 1. / pord

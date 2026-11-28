@@ -1,0 +1,2 @@
+# Preserve exact recorded input/output bytes across platforms.
+monotrack_3d_reproduction/** -text

@@ -1,0 +1,26 @@
+{
+  "visualization_AplusEnd_sequential.mp4": {
+    "decoded_frames": 517,
+    "fps": 30.0,
+    "width": 2000,
+    "height": 720,
+    "bytes": 14495731
+  },
+  "visualization_3d_only_AplusEnd_sequential.mp4": {
+    "decoded_frames": 517,
+    "fps": 30.0,
+    "width": 720,
+    "height": 720,
+    "bytes": 4016375
+  },
+  "input_sha256": {
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\diagnostics\\real_rally_001_endpoint_observation\\20261023_AplusEnd_v1\\AplusEnd_sequential_frames.csv": "0264567863a550865ceb5e862fd1013c25e97863e75f1a4815f30b1fd62c74c4",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\trajectory.csv": "e162d0f7597b66b48d48c3a690bfb68b0d2d1a21707f00c6b6f823bd9560eaf1",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\hits.csv": "d566e62bb07cc601b1ff7651635e4b1006b107aed59754cc219c12c7e0ec1baa",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\video.mp4": "e8c8fd00dead44dfee36bfbcaa555bc630f04cb043cafae45dab24b292b886b4"
+  },
+  "inputs_unchanged": true,
+  "reconstruction_run": false,
+  "frame_mapping": "CSV frame values 29..452; no 3D for 0..28 and 453..516",
+  "display": "Original baseline renderer/view and 20-frame tail; no smoothing; fixed court axes; outside flag"
+}

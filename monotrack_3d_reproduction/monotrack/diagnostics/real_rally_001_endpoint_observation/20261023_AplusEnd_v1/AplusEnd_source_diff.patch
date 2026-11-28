@@ -1,0 +1,20 @@
+--- original
++++ AplusEnd
+@@ -78,6 +78,17 @@
+                     drift_loss += np.linalg.norm(x[:2] - e2d)**pord
+             x += dt * v
+ 
++        # EXPERIMENT A+End: same L6 weight; original loop/timing untouched.
++        # x is the loss-origin state after exactly substeps*N position updates.
++        endpoint_loss = 0.0
++        end_tid = T[1]
++        if self.trajectory.X[end_tid] != 0 and self.trajectory.X[end_tid] == self.trajectory.X[end_tid]:
++            end_q = camProj[:, :3] @ x + camProj[:, 3]
++            end_uv = end_q[:2] / end_q[2]
++            end_obs = np.array([self.trajectory.X[end_tid], self.trajectory.Y[end_tid]])
++            endpoint_loss = np.linalg.norm(end_uv - end_obs, ord=pord)**pord
++            loss += endpoint_loss
++
+         pinv = 1. / pord
+         return loss**pinv + (norm_scale * drift_loss)**pinv
+ 

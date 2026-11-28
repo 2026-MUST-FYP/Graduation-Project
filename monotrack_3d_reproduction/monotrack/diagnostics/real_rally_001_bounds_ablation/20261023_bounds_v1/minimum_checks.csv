@@ -1,0 +1,16 @@
+shot,loss_equal,samples_equal,export_equal,initial_equal,changed_bound_entries
+0,True,True,True,True,0
+1,True,True,True,True,0
+2,True,True,True,True,0
+3,True,True,True,True,1
+4,True,True,True,True,0
+5,True,True,True,True,0
+6,True,True,True,True,0
+7,True,True,True,True,2
+8,True,True,True,True,0
+9,True,True,True,True,1
+10,True,True,True,True,0
+11,True,True,True,True,0
+12,True,True,True,True,2
+13,True,True,True,True,0
+14,True,True,True,True,0

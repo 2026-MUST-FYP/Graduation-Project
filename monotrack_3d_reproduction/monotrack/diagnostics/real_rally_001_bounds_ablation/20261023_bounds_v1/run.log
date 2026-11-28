@@ -1,0 +1,37 @@
+PASS: 15 original objectives/samples/rollouts identical; only seed-position bounds differ.
+Bounds_frozen shot 0 success=True gate=27.665px origin_shift=0m
+Bounds_frozen shot 1 success=True gate=33.745px origin_shift=0m
+Bounds_frozen shot 2 success=True gate=32.832px origin_shift=0m
+Bounds_frozen shot 3 success=True gate=11.041px origin_shift=2.61e-13m
+C:\Users\hongji\anaconda3\envs\monotrack\lib\site-packages\scipy\optimize\_optimize.py:353: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+Bounds_frozen shot 4 success=True gate=17.180px origin_shift=0m
+Bounds_frozen shot 5 success=True gate=13.669px origin_shift=0m
+Bounds_frozen shot 6 success=True gate=16.762px origin_shift=0m
+Bounds_frozen shot 7 success=True gate=20.091px origin_shift=1.79e-12m
+Bounds_frozen shot 8 success=True gate=14.044px origin_shift=0m
+Bounds_frozen shot 9 success=True gate=26.839px origin_shift=0m
+Bounds_frozen shot 10 success=True gate=52.828px origin_shift=0m
+Bounds_frozen shot 11 success=True gate=19.760px origin_shift=0m
+Bounds_frozen shot 12 success=True gate=25.882px origin_shift=0m
+Bounds_frozen shot 13 success=True gate=15.592px origin_shift=0m
+Bounds_frozen shot 14 success=True gate=15.478px origin_shift=0m
+Bounds_sequential shot 0 success=True gate=27.665px origin_shift=0m
+Bounds_sequential shot 1 success=True gate=33.745px origin_shift=0m
+Bounds_sequential shot 2 success=True gate=32.832px origin_shift=0m
+Bounds_sequential shot 3 success=True gate=11.041px origin_shift=2.61e-13m
+Bounds_sequential shot 4 success=True gate=37.671px origin_shift=0m
+Bounds_sequential shot 5 success=True gate=9.577px origin_shift=0m
+Bounds_sequential shot 6 success=True gate=18.105px origin_shift=0m
+Bounds_sequential shot 7 success=True gate=19.333px origin_shift=1.31e-12m
+Bounds_sequential shot 8 success=True gate=8.576px origin_shift=0m
+Bounds_sequential shot 9 success=True gate=19.957px origin_shift=0m
+Bounds_sequential shot 10 success=True gate=48.091px origin_shift=0m
+Bounds_sequential shot 11 success=True gate=19.760px origin_shift=0m
+Bounds_sequential shot 12 success=True gate=25.882px origin_shift=0m
+Bounds_sequential shot 13 success=True gate=29.576px origin_shift=8.14e-14m
+Bounds_sequential shot 14 success=True gate=2.824px origin_shift=0m
+          variant  frames  observations   mean_px  median_px    p90_px     max_px  xy_out_shots  xy_out_frames  max_xy_overflow_m  negative_z_shots  negative_z_frames    max_z  crossing_shots  gap_median_m    gap_p90_m  gap_max_m  gap_over_1m  adjacent_median_m  adjacent_p90_m  adjacent_max_m  nonfinite_values  optimizer_successes  optimizer_failures
+       A_original     424           393 34.018071  17.977802 94.249683 202.468961             4             40           3.991109                 1                  4 2.953345              13  1.515463e+00 5.768660e+00   8.574904            7           1.596671        5.605204        8.306352                 0                   15                   0
+    Bounds_frozen     424           393 18.221684  15.967351 31.650421  63.524851             5             40           4.234652                 3                 11 2.953345              13  1.305622e-13 2.850580e+00   4.495976            4           0.240697        2.867601        4.254905                 0                   15                   0
+Bounds_sequential     424           393 19.114838  17.732796 32.764429  63.524851             6             52           4.235394                 3                 11 2.953345              13  0.000000e+00 9.934039e-13   2.923841            1           0.286453        0.409684        3.104400                 0                   15                   0

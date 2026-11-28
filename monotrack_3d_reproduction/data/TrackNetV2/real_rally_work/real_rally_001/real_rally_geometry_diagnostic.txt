@@ -1,0 +1,104 @@
+Rally geometry diagnosis for: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001
+
+Court point diagnosis
+Raw court.out points, as read by read_court():
+  pts[0] = (105.000, 663.000)  # lower baseline x left sideline
+  pts[1] = (757.000, 711.000)  # lower baseline x right sideline
+  pts[2] = (431.000, 256.000)  # upper baseline x left sideline
+  pts[3] = (871.000, 283.000)  # upper baseline x right sideline
+  pts[4] = (254.000, 266.000)  # left net pole top / left net-pole intersection with top of net
+  pts[5] = (879.000, 302.000)  # right net pole top / right net-pole intersection with top of net
+
+MonoTrack court_points_to_corners(pts) returns [pts[1], pts[2], pts[0], pts[3]].
+These corners are passed to Court(corners) and Court3D(corners, pole_tips):
+  corners[0] = (757.000, 711.000)
+  corners[1] = (431.000, 256.000)
+  corners[2] = (105.000, 663.000)
+  corners[3] = (871.000, 283.000)
+Pole tips passed to Court3D = [pts[4], pts[5]]:
+  pole_tips[0] = (254.000, 266.000)
+  pole_tips[1] = (879.000, 302.000)
+
+Source confirmation:
+  court-detection/README.md says the output is one x;y point per line in the exact six-point order listed above.
+  court.py read_court() parses every line by semicolon ';'.
+  court.py court_points_to_corners_and_poles() returns court_points_to_corners(pts), [pts[4], pts[5]].
+  pipeline_clean.py uses court_points_to_corners_and_poles(court_pts) before Court3D.
+Conclusion to check visually: the manual six-point order is intended to match the court-detection README order; the nontrivial part is the internal [1,2,0,3] reordering before Court/Court3D.
+
+Saved court geometry overlay: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001\court_geometry_diagnostic.png
+
+Hit foot pixel -> court XY diagnosis
+frame | player | left ankle px | right ankle px | Pose.get_base px | normalized court uv | court X m | court Y m | flags
+  29 | 1 | (525.0,557.0) | (525.0,557.0) | (525.0,557.0) | (-0.4473,0.4124) | -2.729 | 5.526 | X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+  49 | 2 | (512.0,356.0) | (512.0,356.0) | (512.0,356.0) | (1.7336,0.0499) | 10.575 | 0.669 | X_OUT_OF_COURT
+  73 | 1 | (608.0,513.0) | (608.0,513.0) | (608.0,513.0) | (-1.0260,0.0406) | -6.258 | 0.544 | X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+ 112 | 2 | (779.0,288.0) | (779.0,288.0) | (779.0,288.0) | (1.0391,0.8252) | 6.338 | 11.058 | X_OUT_OF_COURT,TOP_ON_BOTTOM_HALF_BY_COURT_Y
+ 130 | 1 | (590.0,587.0) | (590.0,587.0) | (590.0,587.0) | (-0.3016,0.2189) | -1.840 | 2.934 | X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+ 158 | 2 | (743.0,359.0) | (743.0,359.0) | (743.0,359.0) | (1.5588,1.0976) | 9.509 | 14.707 | X_OUT_OF_COURT,Y_OUT_OF_COURT,TOP_ON_BOTTOM_HALF_BY_COURT_Y
+ 186 | 1 | (692.0,511.0) | (692.0,511.0) | (692.0,511.0) | (-1.1949,-0.4972) | -7.289 | -6.662 | X_OUT_OF_COURT,Y_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+ 224 | 2 | (561.0,287.0) | (561.0,287.0) | (561.0,287.0) | (1.0921,0.2982) | 6.662 | 3.995 | X_OUT_OF_COURT
+ 242 | 1 | (414.0,547.0) | (414.0,547.0) | (414.0,547.0) | (-0.4633,0.7812) | -2.826 | 10.468 | X_OUT_OF_COURT
+ 267 | 2 | (490.0,339.0) | (490.0,339.0) | (490.0,339.0) | (1.5107,-0.0021) | 9.215 | -0.028 | X_OUT_OF_COURT,Y_OUT_OF_COURT
+ 294 | 1 | (517.0,511.0) | (517.0,511.0) | (517.0,511.0) | (-0.9478,0.5215) | -5.782 | 6.988 | X_OUT_OF_COURT
+ 322 | 2 | (598.0,362.0) | (598.0,362.0) | (598.0,362.0) | (1.7420,0.4879) | 10.626 | 6.537 | X_OUT_OF_COURT
+ 373 | 1 | (602.0,658.0) | (602.0,658.0) | (602.0,658.0) | (-0.0762,0.2224) | -0.465 | 2.980 | X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+ 399 | 2 | (514.0,347.0) | (514.0,347.0) | (514.0,347.0) | (1.5934,0.0850) | 9.720 | 1.139 | X_OUT_OF_COURT
+ 428 | 1 | (367.0,492.0) | (367.0,492.0) | (367.0,492.0) | (-1.1212,1.4248) | -6.839 | 19.092 | X_OUT_OF_COURT,Y_OUT_OF_COURT
+ 453 | 2 | (451.0,361.0) | (451.0,361.0) | (451.0,361.0) | (1.9065,-0.3336) | 11.630 | -4.470 | X_OUT_OF_COURT,Y_OUT_OF_COURT
+
+Saved complete foot->court table CSV: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001\foot_court_xy_diagnostic.csv
+
+Saved foot overlays to: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001\foot_geometry_diagnostic
+Saved foot contact sheet: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001\foot_geometry_diagnostic\contact_sheet.png
+
+Bottom/top definition diagnosis
+Source-level facts:
+  pose.py read_player_poses() returns poses[0] = bottom player, poses[1] = top player.
+  rally_reconstructor.py get_location(player_id, frame_id) uses poses[player_id-1].
+  hit_detector.py comments define 1 = bottom player hits, 2 = top player hits.
+  Court.in_court() returns 1 + (normalized_y > 0.5 + eps), so larger normalized y corresponds to the lower/bottom half in image/court homography usage.
+Therefore, hit=1 should correspond to the player whose feet map to y > 6.7m, and hit=2 to y < 6.7m, if the court calibration and manual labels are consistent.
+
+hit=1 bottom player court_Y range: -6.662 .. 19.092
+hit=2 top player court_Y range: -4.470 .. 14.707
+
+Artificial frame-0 shot diagnosis
+RallyReconstructor.reconstruct() prepends (0, 3-first_hit_player) whenever the first real hit is not at frame 0.
+Here the first real hit is (29, player 1), so original reconstruct() prepends virtual hit (0, 2).
+With recon_first=True, this artificial first segment from frame 0 to the first real hit is reconstructed and kept.
+Because frame 0 is not a true hit, this segment can have weak/incorrect physical constraints and should be inspected separately.
+For a later formal baseline, recon_first=False would mask the first segment after reconstruction, but the original code would still run that segment internally.
+
+Likely cause ranking guide
+A. court point order / calibration:
+   Check court_geometry_diagnostic.png first. If projected court lines are flipped, warped, or off the real court, this is the highest-priority cause.
+B. foot pixel -> court XY:
+   The following hit frames have foot/court flags and are strong suspects:
+ frame  hit_player  court_X_m  court_Y_m                                                       flags
+    29           1  -2.728819   5.525693                X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+    49           2  10.574927   0.668820                                              X_OUT_OF_COURT
+    73           1  -6.258388   0.544185                X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+   112           2   6.338440  11.058315                X_OUT_OF_COURT,TOP_ON_BOTTOM_HALF_BY_COURT_Y
+   130           1  -1.840061   2.933908                X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+   158           2   9.508972  14.707421 X_OUT_OF_COURT,Y_OUT_OF_COURT,TOP_ON_BOTTOM_HALF_BY_COURT_Y
+   186           1  -7.288683  -6.662026 X_OUT_OF_COURT,Y_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+   224           2   6.661899   3.995491                                              X_OUT_OF_COURT
+   242           1  -2.826319  10.467898                                              X_OUT_OF_COURT
+   267           2   9.215129  -0.027902                               X_OUT_OF_COURT,Y_OUT_OF_COURT
+   294           1  -5.781539   6.987952                                              X_OUT_OF_COURT
+   322           2  10.626499   6.537330                                              X_OUT_OF_COURT
+   373           1  -0.464756   2.980279                X_OUT_OF_COURT,BOTTOM_ON_TOP_HALF_BY_COURT_Y
+   399           2   9.720040   1.139199                                              X_OUT_OF_COURT
+   428           1  -6.839277  19.091859                               X_OUT_OF_COURT,Y_OUT_OF_COURT
+   453           2  11.629891  -4.470009                               X_OUT_OF_COURT,Y_OUT_OF_COURT
+C. bottom/top player definition:
+   If hit=1 feet do not map to y > 6.7m or hit=2 feet do not map to y < 6.7m, either hit player labels or court orientation are inconsistent.
+D. artificial frame-0 shot:
+   It can explain the first prepended segment behaving badly, but cannot by itself explain all later shots unless it contaminates chained s3d initialization.
+E. hit frame quality:
+   Hit-frame mistakes can damage individual shots, especially start/end priors, but very large systematic boundary-hugging usually points first to court/foot geometry.
+F. massive reprojection error:
+   Most likely source order: court calibration/order or foot-to-court positions, then artificial first shot/chained initialization, then individual hit-frame timing.
+
+Saved text diagnosis: D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\real_rally_work\real_rally_001\real_rally_geometry_diagnostic.txt

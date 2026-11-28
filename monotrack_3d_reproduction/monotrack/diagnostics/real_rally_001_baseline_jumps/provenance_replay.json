@@ -1,0 +1,18 @@
+{
+  "python": "3.8.20 (default, Oct  3 2024, 15:19:54) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.24.3",
+  "scipy": "1.10.1",
+  "input_and_source_hashes": {
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\court.out": "b593ef8ca5bf007fd69137cf760cdb4e1109cc8b09c11ac8dc7605fc95d0cb17",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\trajectory.csv": "e162d0f7597b66b48d48c3a690bfb68b0d2d1a21707f00c6b6f823bd9560eaf1",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\hits.csv": "d566e62bb07cc601b1ff7651635e4b1006b107aed59754cc219c12c7e0ec1baa",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_bottom.csv": "7424ecf3cd224c2eecfc7d0c04fc089094022e26b4dadcb093b77d2a32fff96d",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_top.csv": "3341de54d3ccc33a029e3f2f06764ad666d348dd2eec218ac944704fd5d8c482",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\fps.txt": "b17345381e5023227d2612fa2d22767ceacc4590d74338a70450da1800117d88",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\reconstructed_3d_baseline_aligned.csv": "011142ab89dd013b0013dd1111b2a8108625ae0fda55ce223bb4e6ad5c344636",
+    "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\python\\ai-badminton\\src\\ai_badminton\\rally_reconstructor.py": "b29224f6ac782dbd2ed5fa90a6069b0e4260ac538d7e7f8d6ac5ce7888c2475e"
+  },
+  "inputs_unchanged": true,
+  "stage": "replay",
+  "fps": 30.0
+}

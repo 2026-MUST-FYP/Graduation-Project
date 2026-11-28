@@ -1,0 +1,37 @@
+PASS: 15 fixed-parameter checks; only the end-hit term is added.
+C:\Users\hongji\anaconda3\envs\monotrack\lib\site-packages\scipy\optimize\_optimize.py:353: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+AplusEnd_frozen shot 0 [29->49] success=True gate=15.121px (2.5s)
+AplusEnd_frozen shot 1 [49->73] success=True gate=21.595px (1.5s)
+AplusEnd_frozen shot 2 [73->112] success=True gate=32.106px (2.8s)
+AplusEnd_frozen shot 3 [112->130] success=True gate=230.094px (2.5s)
+AplusEnd_frozen shot 4 [130->158] success=True gate=16.264px (2.4s)
+AplusEnd_frozen shot 5 [158->186] success=True gate=12.912px (1.9s)
+AplusEnd_frozen shot 6 [186->224] success=True gate=16.715px (2.5s)
+AplusEnd_frozen shot 7 [224->242] success=True gate=167.864px (2.0s)
+AplusEnd_frozen shot 8 [242->267] success=True gate=9.600px (2.6s)
+AplusEnd_frozen shot 9 [267->294] success=True gate=18.707px (2.3s)
+AplusEnd_frozen shot 10 [294->322] success=True gate=33.662px (1.5s)
+AplusEnd_frozen shot 11 [322->373] success=True gate=19.235px (5.1s)
+AplusEnd_frozen shot 12 [373->399] success=True gate=187.395px (1.3s)
+AplusEnd_frozen shot 13 [399->428] success=True gate=11.988px (3.6s)
+AplusEnd_frozen shot 14 [428->453] success=True gate=14.738px (1.1s)
+AplusEnd_sequential shot 0 [29->49] success=True gate=15.121px (2.6s)
+AplusEnd_sequential shot 1 [49->73] success=True gate=22.303px (1.1s)
+AplusEnd_sequential shot 2 [73->112] success=True gate=32.634px (2.6s)
+AplusEnd_sequential shot 3 [112->130] success=True gate=150.197px (2.7s)
+AplusEnd_sequential shot 4 [130->158] success=True gate=16.264px (2.3s)
+AplusEnd_sequential shot 5 [158->186] success=True gate=13.298px (2.0s)
+AplusEnd_sequential shot 6 [186->224] success=True gate=16.696px (2.3s)
+AplusEnd_sequential shot 7 [224->242] success=True gate=168.321px (2.1s)
+AplusEnd_sequential shot 8 [242->267] success=True gate=9.600px (2.5s)
+AplusEnd_sequential shot 9 [267->294] success=True gate=21.166px (2.2s)
+AplusEnd_sequential shot 10 [294->322] success=True gate=29.895px (1.8s)
+AplusEnd_sequential shot 11 [322->373] success=True gate=25.087px (2.9s)
+AplusEnd_sequential shot 12 [373->399] success=True gate=129.780px (1.6s)
+AplusEnd_sequential shot 13 [399->428] success=True gate=11.988px (3.5s)
+AplusEnd_sequential shot 14 [428->453] success=True gate=14.862px (1.4s)
+            variant  frames  observations   mean_px  median_px    p90_px     max_px  xy_out_shots  xy_out_frames  max_xy_overflow_m  negative_z_shots  negative_z_frames    max_z  crossing_shots  gap_median_m  gap_p90_m  gap_max_m  gap_over_1m  adjacent_median_m  adjacent_p90_m  adjacent_max_m  nonfinite_values  optimizer_successes  optimizer_failures
+         A_original     424           393 34.018071  17.977802 94.249683 202.468961             4             40           3.991109                 1                  4 2.953345              13      1.515463   5.768660   8.574904            7           1.596671        5.605204        8.306352                 0                   15                   0
+    AplusEnd_frozen     424           393 35.017649  19.180906 94.053008 202.650080             4             40           3.860896                 1                  4 2.953469              12      1.203884   5.314508   8.604130            7           1.352860        5.248652        8.335394                 0                   15                   0
+AplusEnd_sequential     424           393 30.104018  18.460710 78.068919 146.370626             3             30           2.963363                 1                  1 3.300759              12      0.052783   4.111447   7.548538            6           0.221097        3.870887        7.313103                 0                   15                   0
