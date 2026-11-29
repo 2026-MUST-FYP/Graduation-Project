@@ -1,0 +1,56 @@
+{
+  "near": {
+    "pre_IK_body_rotation_diff_pooled_degrees": {
+      "mean": 2.272622287930098,
+      "median": 1.6417514460555358,
+      "p95": 5.863309034527248,
+      "maximum": 27.352285694410394
+    },
+    "pre_IK_body_rotation_diff_per_frame_mean_degrees": {
+      "mean": 2.2726222879300977,
+      "median": 1.9496696741406825,
+      "p95": 4.595412466486049,
+      "maximum": 7.589461970351865
+    },
+    "per_frame_max_angle": {
+      "mean": 6.476276750633176,
+      "median": 5.250045105813574,
+      "p95": 16.033799930206115,
+      "maximum": 27.352285694410394
+    },
+    "pred_cam_scale_absolute_difference": {
+      "mean": 0.007087566889822483,
+      "median": 0.006256043910980225,
+      "p95": 0.011596250534057613,
+      "maximum": 0.015033304691314697
+    },
+    "method": "denormalize saved model_output.pred_x and convert first 126 body 6D rotations using official PyTorch3D; no inverse kinematics or SMPL shape replacement; body head does not depend on avgbeta slice replacement"
+  },
+  "far": {
+    "pre_IK_body_rotation_diff_pooled_degrees": {
+      "mean": 2.0678024740703145,
+      "median": 1.6450823592607087,
+      "p95": 5.670938105081034,
+      "maximum": 16.587263256718696
+    },
+    "pre_IK_body_rotation_diff_per_frame_mean_degrees": {
+      "mean": 2.067802474070315,
+      "median": 2.016893438472711,
+      "p95": 3.1538536191002655,
+      "maximum": 4.046882808107203
+    },
+    "per_frame_max_angle": {
+      "mean": 6.45024565393623,
+      "median": 5.991650999609927,
+      "p95": 10.523874255982093,
+      "maximum": 16.587263256718696
+    },
+    "pred_cam_scale_absolute_difference": {
+      "mean": 0.002241482026875019,
+      "median": 0.001650780439376831,
+      "p95": 0.005062758922576901,
+      "maximum": 0.016413092613220215
+    },
+    "method": "denormalize saved model_output.pred_x and convert first 126 body 6D rotations using official PyTorch3D; no inverse kinematics or SMPL shape replacement; body head does not depend on avgbeta slice replacement"
+  }
+}

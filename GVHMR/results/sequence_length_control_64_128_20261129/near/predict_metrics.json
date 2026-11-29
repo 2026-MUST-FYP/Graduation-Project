@@ -1,0 +1,111 @@
+{
+  "player": "near",
+  "torch": "2.3.0+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "same_model_instance": true,
+  "precision": "float32",
+  "avgbeta": true,
+  "static_cam": true,
+  "predict_order": [
+    "B128",
+    "A64",
+    "B128_repeat"
+  ],
+  "seed_each_call": 20261129,
+  "default_deterministic_algorithms": false,
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": false,
+  "matmul_allow_tf32": false,
+  "tolerance": {
+    "absolute": 1e-05,
+    "relative": 1e-05
+  },
+  "runs": {
+    "B128": {
+      "predict_seconds": 2.943830087000009,
+      "peak_allocated_bytes": 195444224,
+      "peak_reserved_bytes": 201326592
+    },
+    "A64": {
+      "predict_seconds": 0.9910673729999928,
+      "peak_allocated_bytes": 193289728,
+      "peak_reserved_bytes": 201326592
+    },
+    "B128_repeat": {
+      "predict_seconds": 1.1207105950000198,
+      "peak_allocated_bytes": 195444224,
+      "peak_reserved_bytes": 201326592
+    }
+  },
+  "B_repeat_vs_B": {
+    "incam.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    }
+  },
+  "B_vs_archived_128": {
+    "incam.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    }
+  },
+  "repeat_pass": true,
+  "archive_replay_pass": true
+}

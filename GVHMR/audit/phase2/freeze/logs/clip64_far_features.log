@@ -1,0 +1,33 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-X', 'utf8', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'features', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip64', '--player', 'far', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+HMR2 Feature:   0%|          | 0/64 [00:00<?, ?it/s]HMR2 Feature:   2%|▏         | 1/64 [00:00<00:25,  2.47it/s]HMR2 Feature:   3%|▎         | 2/64 [00:00<00:19,  3.16it/s]HMR2 Feature:   5%|▍         | 3/64 [00:00<00:17,  3.50it/s]HMR2 Feature:   6%|▋         | 4/64 [00:01<00:16,  3.68it/s]HMR2 Feature:   8%|▊         | 5/64 [00:01<00:15,  3.78it/s]HMR2 Feature:   9%|▉         | 6/64 [00:01<00:15,  3.86it/s]HMR2 Feature:  11%|█         | 7/64 [00:01<00:14,  3.88it/s]HMR2 Feature:  12%|█▎        | 8/64 [00:02<00:24,  2.26it/s]HMR2 Feature:  14%|█▍        | 9/64 [00:03<00:21,  2.60it/s]HMR2 Feature:  16%|█▌        | 10/64 [00:03<00:18,  2.91it/s]HMR2 Feature:  17%|█▋        | 11/64 [00:03<00:16,  3.17it/s]HMR2 Feature:  19%|█▉        | 12/64 [00:03<00:15,  3.36it/s]HMR2 Feature:  20%|██        | 13/64 [00:04<00:14,  3.53it/s]HMR2 Feature:  22%|██▏       | 14/64 [00:04<00:13,  3.64it/s]HMR2 Feature:  23%|██▎       | 15/64 [00:04<00:13,  3.73it/s]HMR2 Feature:  25%|██▌       | 16/64 [00:04<00:12,  3.78it/s]HMR2 Feature:  27%|██▋       | 17/64 [00:05<00:12,  3.83it/s]HMR2 Feature:  28%|██▊       | 18/64 [00:05<00:11,  3.86it/s]HMR2 Feature:  30%|██▉       | 19/64 [00:05<00:11,  3.88it/s]HMR2 Feature:  31%|███▏      | 20/64 [00:05<00:11,  3.88it/s]HMR2 Feature:  33%|███▎      | 21/64 [00:06<00:11,  3.90it/s]HMR2 Feature:  34%|███▍      | 22/64 [00:06<00:10,  3.88it/s]HMR2 Feature:  36%|███▌      | 23/64 [00:06<00:10,  3.90it/s]HMR2 Feature:  38%|███▊      | 24/64 [00:06<00:10,  3.93it/s]HMR2 Feature:  39%|███▉      | 25/64 [00:07<00:09,  3.94it/s]HMR2 Feature:  41%|████      | 26/64 [00:07<00:09,  3.89it/s]HMR2 Feature:  42%|████▏     | 27/64 [00:07<00:09,  3.92it/s]HMR2 Feature:  44%|████▍     | 28/64 [00:07<00:09,  3.88it/s]HMR2 Feature:  45%|████▌     | 29/64 [00:08<00:08,  3.89it/s]HMR2 Feature:  47%|████▋     | 30/64 [00:08<00:08,  3.81it/s]HMR2 Feature:  48%|████▊     | 31/64 [00:08<00:08,  3.93it/s]HMR2 Feature:  50%|█████     | 32/64 [00:08<00:07,  4.03it/s]HMR2 Feature:  52%|█████▏    | 33/64 [00:09<00:07,  4.05it/s]HMR2 Feature:  53%|█████▎    | 34/64 [00:09<00:07,  4.11it/s]HMR2 Feature:  55%|█████▍    | 35/64 [00:09<00:06,  4.15it/s]HMR2 Feature:  56%|█████▋    | 36/64 [00:09<00:06,  4.19it/s]HMR2 Feature:  58%|█████▊    | 37/64 [00:10<00:06,  4.21it/s]HMR2 Feature:  59%|█████▉    | 38/64 [00:10<00:06,  4.14it/s]HMR2 Feature:  61%|██████    | 39/64 [00:10<00:06,  4.16it/s]HMR2 Feature:  62%|██████▎   | 40/64 [00:10<00:05,  4.20it/s]HMR2 Feature:  64%|██████▍   | 41/64 [00:11<00:05,  4.09it/s]HMR2 Feature:  66%|██████▌   | 42/64 [00:11<00:05,  4.03it/s]HMR2 Feature:  67%|██████▋   | 43/64 [00:11<00:05,  3.99it/s]HMR2 Feature:  69%|██████▉   | 44/64 [00:11<00:05,  3.98it/s]HMR2 Feature:  70%|███████   | 45/64 [00:12<00:04,  3.95it/s]HMR2 Feature:  72%|███████▏  | 46/64 [00:12<00:04,  3.94it/s]HMR2 Feature:  73%|███████▎  | 47/64 [00:12<00:04,  3.93it/s]HMR2 Feature:  75%|███████▌  | 48/64 [00:12<00:04,  3.93it/s]HMR2 Feature:  77%|███████▋  | 49/64 [00:13<00:03,  3.89it/s]HMR2 Feature:  78%|███████▊  | 50/64 [00:13<00:03,  3.89it/s]HMR2 Feature:  80%|███████▉  | 51/64 [00:13<00:03,  3.85it/s]HMR2 Feature:  81%|████████▏ | 52/64 [00:13<00:03,  3.87it/s]HMR2 Feature:  83%|████████▎ | 53/64 [00:14<00:02,  3.88it/s]HMR2 Feature:  84%|████████▍ | 54/64 [00:14<00:02,  3.88it/s]HMR2 Feature:  86%|████████▌ | 55/64 [00:14<00:02,  3.90it/s]HMR2 Feature:  88%|████████▊ | 56/64 [00:14<00:02,  3.91it/s]HMR2 Feature:  89%|████████▉ | 57/64 [00:15<00:01,  3.91it/s]HMR2 Feature:  91%|█████████ | 58/64 [00:15<00:01,  3.90it/s]HMR2 Feature:  92%|█████████▏| 59/64 [00:15<00:01,  3.88it/s]HMR2 Feature:  94%|█████████▍| 60/64 [00:15<00:01,  3.90it/s]HMR2 Feature:  95%|█████████▌| 61/64 [00:16<00:00,  3.90it/s]HMR2 Feature:  97%|█████████▋| 62/64 [00:16<00:00,  3.92it/s]HMR2 Feature:  98%|█████████▊| 63/64 [00:16<00:00,  4.01it/s]HMR2 Feature: 100%|██████████| 64/64 [00:16<00:00,  4.04it/s]HMR2 Feature: 100%|██████████| 64/64 [00:16<00:00,  3.79it/s]
+{
+  "stage": "features",
+  "player": "far",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 670459037,
+  "parameter_bytes": 2681836148,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "output_shape": [
+    64,
+    1024
+  ],
+  "elapsed_seconds": 46.72998548800001,
+  "peak_allocated_bytes": 2799808512,
+  "peak_reserved_bytes": 2881486848,
+  "free_total_after": [
+    491520000,
+    4294639616
+  ]
+}

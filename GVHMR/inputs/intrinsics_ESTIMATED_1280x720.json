@@ -1,0 +1,35 @@
+{
+  "K": [
+    [
+      1468.6047800548656,
+      0,
+      640
+    ],
+    [
+      0,
+      1468.6047800548656,
+      360
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "image_size": [
+    1280,
+    720
+  ],
+  "calibration_status": "estimated",
+  "source": "Official estimate_K: sqrt(width^2+height^2), centered principal point. NOT camera calibration.",
+  "image_is_undistorted": false,
+  "distortion_assumption": "zero_for_software_test",
+  "distortion": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "allow_resize": false
+}

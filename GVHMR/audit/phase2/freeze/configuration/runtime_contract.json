@@ -1,0 +1,24 @@
+{
+  "origin": "reconstructed configuration from saved commands/source; configuration composition only, no model instantiated",
+  "static_cam": true,
+  "input_hw": [
+    720,
+    1280
+  ],
+  "fps": 30,
+  "original_frame_start": 368,
+  "batch_size_pose_features": 1,
+  "pose_flip_test": true,
+  "precision": "float32",
+  "img_ds": 1.0,
+  "athlete_tracks": {
+    "near": 1,
+    "far": 2
+  },
+  "bbox_smoothing": "two official moving-average passes, window=5",
+  "network_crops": "unchanged official ViTPose/HMR2 transforms",
+  "seed_and_CUDA_determinism": "not explicitly logged in original run; cannot promise bitwise reproducibility across driver/hardware; frozen outputs and caches are retained",
+  "completed_stages": "track once per clip; pose/features/predict/export for each player",
+  "full_K_file": "../inputs/intrinsics_ESTIMATED_1280x720.json",
+  "no_models_run_during_freeze": true
+}

@@ -1,0 +1,469 @@
+﻿{
+  "video_overlap_frame_check": {
+    "368": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "369": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "370": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "371": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "372": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "373": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "374": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "375": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "376": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "377": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "378": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "379": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "380": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "381": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "382": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "383": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "384": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "385": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "386": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "387": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "388": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "389": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "390": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "391": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "392": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "393": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "394": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "395": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "396": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "397": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "398": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "399": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "400": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "401": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "402": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "403": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "404": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "405": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "406": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "407": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "408": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "409": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "410": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "411": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "412": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "413": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "414": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "415": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "416": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "417": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "418": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "419": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "420": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "421": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "422": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "423": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "424": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "425": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "426": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "427": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "428": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "429": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "430": {
+      "ok": true,
+      "max_abs_bgr": 0
+    },
+    "431": {
+      "ok": true,
+      "max_abs_bgr": 0
+    }
+  },
+  "events": {
+    "old64_near": {
+      "pair": [
+        375,
+        376
+      ],
+      "same_track_id": 1,
+      "both_observed": true,
+      "box_xys_before": [
+        619.0657958984375,
+        577.77587890625,
+        278.1371154785156
+      ],
+      "box_xys_after": [
+        617.8340454101562,
+        578.1533203125,
+        277.1090087890625
+      ],
+      "box_delta_xys": [
+        -1.23175048828125,
+        0.37744140625,
+        -1.028106689453125
+      ],
+      "keypoint_motion_px_visible_mean": 3.9198741912841797,
+      "keypoint_motion_px_visible_max": 21.184452056884766,
+      "visible_both": 16,
+      "pred_cam_before": [
+        1.0257728099822998,
+        -0.013922544196248055,
+        0.27916964888572693
+      ],
+      "pred_cam_after": [
+        1.048757553100586,
+        -0.011441127397119999,
+        0.2523661255836487
+      ],
+      "pred_scale_delta": 0.022984743118286133,
+      "tz_formula": "2*fx/(pred_scale*bbox_size)"
+    },
+    "old64_far": {
+      "pair": [
+        407,
+        408
+      ],
+      "same_track_id": 2,
+      "both_observed": true,
+      "box_xys_before": [
+        488.04144287109375,
+        289.03863525390625,
+        212.53550720214844
+      ],
+      "box_xys_after": [
+        489.473876953125,
+        286.9894714355469,
+        201.70387268066406
+      ],
+      "box_delta_xys": [
+        1.43243408203125,
+        -2.049163818359375,
+        -10.831634521484375
+      ],
+      "keypoint_motion_px_visible_mean": 3.913984775543213,
+      "keypoint_motion_px_visible_max": 5.500332832336426,
+      "visible_both": 17,
+      "pred_cam_before": [
+        0.9150527715682983,
+        0.031548865139484406,
+        0.2120995819568634
+      ],
+      "pred_cam_after": [
+        0.9817883968353271,
+        0.024217940866947174,
+        0.20218321681022644
+      ],
+      "pred_scale_delta": 0.06673562526702881,
+      "tz_formula": "2*fx/(pred_scale*bbox_size)"
+    },
+    "new128_near": {
+      "pair": [
+        375,
+        376
+      ],
+      "same_track_id": 1,
+      "both_observed": true,
+      "box_xys_before": [
+        618.5628662109375,
+        577.3831176757812,
+        278.55963134765625
+      ],
+      "box_xys_after": [
+        617.4952392578125,
+        577.92724609375,
+        277.4891662597656
+      ],
+      "box_delta_xys": [
+        -1.067626953125,
+        0.54412841796875,
+        -1.070465087890625
+      ],
+      "keypoint_motion_px_visible_mean": 3.970545530319214,
+      "keypoint_motion_px_visible_max": 20.823959350585938,
+      "visible_both": 15,
+      "pred_cam_before": [
+        1.0122135877609253,
+        -0.009551163762807846,
+        0.28696417808532715
+      ],
+      "pred_cam_after": [
+        1.0372002124786377,
+        -0.008262153714895248,
+        0.2571396231651306
+      ],
+      "pred_scale_delta": 0.024986624717712402,
+      "tz_formula": "2*fx/(pred_scale*bbox_size)"
+    },
+    "new128_far": {
+      "pair": [
+        407,
+        408
+      ],
+      "same_track_id": 2,
+      "both_observed": true,
+      "box_xys_before": [
+        488.07464599609375,
+        289.034423828125,
+        212.4812469482422
+      ],
+      "box_xys_after": [
+        489.5020751953125,
+        286.9857177734375,
+        201.657958984375
+      ],
+      "box_delta_xys": [
+        1.42742919921875,
+        -2.0487060546875,
+        -10.823287963867188
+      ],
+      "keypoint_motion_px_visible_mean": 3.9193551540374756,
+      "keypoint_motion_px_visible_max": 5.513187885284424,
+      "visible_both": 17,
+      "pred_cam_before": [
+        0.9168314337730408,
+        0.030361026525497437,
+        0.21427889168262482
+      ],
+      "pred_cam_after": [
+        0.9828881025314331,
+        0.022758204489946365,
+        0.2045733630657196
+      ],
+      "pred_scale_delta": 0.06605666875839233,
+      "tz_formula": "2*fx/(pred_scale*bbox_size)"
+    }
+  },
+  "overlap_input_comparison": {
+    "near": {
+      "bbox_center_difference_px_median_max": [
+        0.06002459488809109,
+        6.404814720153809
+      ],
+      "bbox_size_abs_difference_px_median_max": [
+        0.0478363037109375,
+        2.79632568359375
+      ],
+      "vitpose_difference_px_visible_mean_p95": [
+        0.1720941960811615,
+        0.5548866957426069
+      ],
+      "same_selected_track_number": true
+    },
+    "far": {
+      "bbox_center_difference_px_median_max": [
+        0.12540104985237122,
+        3.8634963035583496
+      ],
+      "bbox_size_abs_difference_px_median_max": [
+        0.15396881103515625,
+        4.651824951171875
+      ],
+      "vitpose_difference_px_visible_mean_p95": [
+        0.0729094073176384,
+        0.24391833990812228
+      ],
+      "same_selected_track_number": true
+    }
+  },
+  "preexport_consistency": {
+    "old64_near": {
+      "max_abs_translation_difference": 0.0,
+      "exact_equal": true
+    },
+    "old64_far": {
+      "max_abs_translation_difference": 0.0,
+      "exact_equal": true
+    },
+    "new128_near": {
+      "max_abs_translation_difference": 0.0,
+      "exact_equal": true
+    },
+    "new128_far": {
+      "max_abs_translation_difference": 0.0,
+      "exact_equal": true
+    }
+  },
+  "notes": [
+    "input box is temporally smoothed; ViTPose is a prediction, not ground truth",
+    "bbox and feature differences make overlap comparison a total-pipeline comparison",
+    "root frame is camera-space pre-export, not independently measured depth"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "predict",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/毕设/调研阶段/splm/GVHMR/results/extension_128_f0336_0463_20261129/clip_128_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 40852256,
+  "parameter_bytes": 163409024,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "predict_seconds": 3.675998778999997,
+  "frame_count": 128,
+  "elapsed_seconds": 21.19400816800004,
+  "peak_allocated_bytes": 220478976,
+  "peak_reserved_bytes": 234881024,
+  "free_total_after": [
+    3136028672,
+    4294639616
+  ]
+}

@@ -1,0 +1,5 @@
+TEST tools.demo.test_intrinsics_adapter
+PASS: legacy isotropic parity, complete-K inverse and principal ray, anisotropic resize, provenance and invalid-input rejection
+TEST tools.demo.test_renderer_intrinsics
+raster centroid [619.50547787 339.71800125] analytic [620. 340.] error_px 0.5692762403721566
+PASS: PyTorch3D CUDA rasterizer with unequal fx/fy, skew and off-center principal point

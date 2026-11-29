@@ -1,0 +1,68 @@
+GVHMR reproduction status - completed 16/64-frame custom-video experiments
+Official repository: https://github.com/zju3dv/GVHMR
+Commit: ee960bb6e2ea2d381aa97f08e9b71ef320b624b1; branch main
+License: Zhejiang University research/educational/non-profit license; see GVHMR/LICENSE
+Static mode skips SimpleVO and DPVO; optional DPVO submodule is not initialized.
+
+WEIGHTS (official download locations and exact sizes)
+dpvo/dpvo.pth | 14167743 bytes | https://drive.google.com/file/d/1DE5GVftRCfZOTMp8YWF0xkGudDxK0nr0/view
+gvhmr/gvhmr_siga24_release.ckpt | 163508011 bytes | https://drive.google.com/file/d/1c9iCeKFN4Kr6cMPJ9Ss6Jdc3SZFnO5NP/view
+hmr2/epoch=10-step=25000.ckpt | 2709494041 bytes | https://drive.google.com/file/d/1X5hvVqvqI9tvjUCb2oAlZxtgIKD9kvsc/view
+vitpose/vitpose-h-multi-coco.pth | 2549075546 bytes | https://drive.google.com/file/d/1sR8xZD9wrZczdDVo6zKscNLwvarIRhP5/view
+yolo/yolov8x.pt | 136867539 bytes | https://drive.google.com/file/d/1_HGm-lqIH83-M1ML4bAXaqhm_eT2FKo5/view
+SMPLX_NEUTRAL.npz | 108752058 bytes | https://smpl-x.is.tue.mpg.de/
+SMPL_NEUTRAL.pkl | 39001280 bytes | https://smpl.is.tue.mpg.de/
+
+Official Drive downloads currently return quota exceeded for all four required network weights.
+Mirror: https://huggingface.co/camenduru/GVHMR ; file sizes match official Drive; SHA256 values verified against mirror LFS metadata. No official hash is available for independent byte-for-byte verification.
+See logs/downloaded_weights.json for each hash and provenance. SMPL/SMPL-X files copied from existing local projects, not downloaded from an unlicensed mirror.
+
+DATA
+16 frames (original zero-based 368-383) and 64 frames (368-431), full 1280x720 scene, 30 FPS.
+No confirmed calibration for this internet dataset. Initial software test uses official estimate_K and must remain NON_CALIBRATED.
+Real hardware camera K must not be applied to this dataset.
+
+MEMORY PLAN
+Run official tracker, ViTPose-H, HMR2.0a, GVHMR and mesh export in separate processes, storing caches.
+ViTPose batch=1 still evaluates original + flipped sample (effective batch=2); original FP32/weights/input dimensions retained.
+HMR2 default batch=16 is annotated 5GB in source; expose batch=1 and upload only each microbatch.
+Use img_ds=1.0 to retain full source detail; network crops remain official 256x192.
+64-frame main transformer still grows with sequence length (attention O(L^2), activations O(L)); preprocessing GPU batches remain fixed.
+Actual 16-frame and 64-frame runs completed for both athletes without OOM. See resource_summary.json for measured allocation peaks, NVML samples, CUDA free-memory endpoints and stage timings.
+
+K INTERFACE
+JSON fields: K (full 3x3), image_size [W,H], calibration_status measured|estimated, source, image_is_undistorted true, distortion [] or zero residual coefficients, allow_resize optional.
+--intrinsics FILE is mutually exclusive with --f_mm and currently supports static camera only.
+Pure full-image resizing uses diag(W/Wref,H/Href,1) @ K, scaling fx,fy,skew and principal point; crop/rotation needs a separately transformed K.
+Require an undistorted video and K describing that image domain. No silent distortion ignoring.
+Full K is passed to load_data_dict and DemoPL.predict; metadata saved to intrinsics_used.json.
+Box center rays and camera translation/inverse now use full K inverse. Regression tests check original fx=fy equivalence.
+The learned head retains scalar box/fx conditioning. General focal anisotropy is geometrically supported but not empirically validated or retrained.
+ViTPose and HMR2 feature extraction use image crops and bbox coordinates, not an alternate focal length; COCO keypoints are returned to original full-image coordinates.
+
+TRACKING AND COORDINATES
+Tracker.track() returns all IDs. get_one_track() ranks cumulative image area and selects one, despite sort_track_length naming.
+The staged adapter matches two different IDs against previous athlete detections, saves raw observations/missingness and smoothed per-player boxes.
+Each player uses the same full-scene video, same frame IDs and K.
+incam coordinates: camera origin, x right, y down, z forward. Two incam meshes can be combined in that common convention, but metric depth/scale consistency still needs checking.
+global outputs are gravity/heading aligned with per-person initial origin; static postprocessing additionally grounds each track. Do not combine independent global outputs as a common court frame.
+Static R_w2c=identity is an algorithmic no-camera-rotation input, not a measured court extrinsic.
+
+COURT ALIGNMENT PROCEDURE ONLY
+Define court X across width, Y along court, Z up, in metres, with an explicitly chosen origin.
+Obtain K and distortion for this same video. Annotate 6+ distributed line intersections with known court-plane 3D coordinates (minimum 4 non-collinear points).
+Use solvePnPGeneric with IPPE for coplanar points, inspect both pose solutions, positive depths, camera location, and held-out reprojection error; refine with solvePnPRefineLM.
+A plane-to-image homography satisfies H~K[r1 r2 t]; metric court coordinates and known K permit pose recovery. A bare homography is not a full camera calibration.
+OpenCV outputs X_camera=R_court_to_camera X_court+t. To align meshes use X_court=R.T@(X_camera-t).
+Do not fabricate camera extrinsics while dataset K is unconfirmed.
+References: https://docs.opencv.org/4.x/d5/d1f/calib3d_solvePnP.html ; https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html
+
+
+FINAL EXPERIMENT STATUS
+Ubuntu migration to D:\WSL\Ubuntu-22.04 completed; isolated gvhmr environment verified. No pending installation blocker.
+Official sample demo: not separately run.
+Custom full-scene video: both 16 and 64 frames passed for both athletes.
+Continuous full SMPL-X meshes: exported for both tracks, camera and independent global frames.
+Court world alignment: NOT completed; dataset K unknown.
+No 517-frame inference performed.
+See EXPERIMENT_REPORT_ZH.txt, results/clip64/artifact_validation.json and resource_summary.json for acceptance details.

@@ -1,0 +1,65 @@
+﻿ffmpeg-win-x86_64-v7.1.exe : -vsync is deprecated. Use -fps_mode
+所在位置 行:7 字符: 1
++ & $ff -hide_banner -nostdin -n -i $src -vf 'select=between(n\,336\,46 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (-vsync is deprecated. Use -fps_mode:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Passing a number to -vsync is deprecated, use a string argument as described in the manual.
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\毕设\调研阶段\test_MonoTrack\data\TrackNetV2\raw\Shuttlecock-Trajectory-Dataset\T
+est\match1\video\1_05_02.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    encoder         : Lavf58.29.100
+  Duration: 00:00:17.23, start: 0.000000, bitrate: 4262 kb/s
+  Stream #0:0[0x1](und): Video: mpeg4 (Simple Profile) (mp4v / 0x7634706D), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 4261 
+kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (mpeg4 (native) -> h264 (libx264rgb))
+[libx264rgb @ 000002060b4e1680] using SAR=1/1
+[libx264rgb @ 000002060b4e1680] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264rgb @ 000002060b4e1680] profile High 4:4:4 Predictive, level 3.1, 4:4:4, 8-bit
+[libx264rgb @ 000002060b4e1680] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www
+.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=0 mixed_ref=1 me_ra
+nge=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=0 chroma_qp_offset=0 threads=12 lookahead_threads
+=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=1 keyint=250 key
+int_min=25 scenecut=40 intra_refresh=0 rc=cqp mbtree=0 qp=0
+Output #0, mp4, to 'D:\毕设\调研阶段\splm\GVHMR\results\extension_128_f0336_0463_20261129\clip_128_fullscene_lossless.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), rgb24(pc, gbr/unknown/unknown, progressive), 1280x720 [SAR 1:1 DAR
+ 16:9], q=2-31, 30 fps, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 libx264rgb
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   12 fps=0.0 q=0.0 size=    2304KiB time=00:00:11.60 bitrate=1627.1kbits/s speed=22.6x    
+frame=   36 fps= 35 q=0.0 size=    7680KiB time=00:00:12.40 bitrate=5073.8kbits/s speed=12.1x    
+frame=   60 fps= 39 q=0.0 size=   13056KiB time=00:00:13.20 bitrate=8102.7kbits/s speed=8.56x    
+frame=   84 fps= 41 q=0.0 size=   18432KiB time=00:00:14.00 bitrate=10785.4kbits/s speed=6.77x    
+frame=  120 fps= 46 q=-1.0 size=   25600KiB time=00:00:15.20 bitrate=13797.1kbits/s speed=5.86x    
+[out#0/mp4 @ 000002060b4f66c0] video:27560KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing ov
+erhead: 0.006367%
+frame=  128 fps= 47 q=-1.0 Lsize=   27562KiB time=00:00:15.46 bitrate=14598.3kbits/s speed=5.67x    
+[libx264rgb @ 000002060b4e1680] frame I:1     Avg QP: 0.00  size:751302
+[libx264rgb @ 000002060b4e1680] frame P:127   Avg QP: 0.00  size:216298
+[libx264rgb @ 000002060b4e1680] mb I  I16..4: 33.0% 24.6% 42.4%
+[libx264rgb @ 000002060b4e1680] mb P  I16..4:  7.5%  3.9%  2.2%  P16..4: 21.0%  4.1%  7.9%  0.0%  0.0%    skip:53.4%
+[libx264rgb @ 000002060b4e1680] 8x8 transform intra:28.5% inter:48.2%
+[libx264rgb @ 000002060b4e1680] coded y,u,v intra: 79.5% 80.0% 80.3% inter: 22.8% 21.9% 22.4%
+[libx264rgb @ 000002060b4e1680] i16 v,h,dc,p: 25% 74%  1%  0%
+[libx264rgb @ 000002060b4e1680] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 49%  9%  0%  0%  0%  0%  0%  0%
+[libx264rgb @ 000002060b4e1680] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 53%  3%  2%  1%  1%  1%  1%  1%
+[libx264rgb @ 000002060b4e1680] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264rgb @ 000002060b4e1680] ref P L0: 89.8% 10.2%
+[libx264rgb @ 000002060b4e1680] kb/s:52914.56

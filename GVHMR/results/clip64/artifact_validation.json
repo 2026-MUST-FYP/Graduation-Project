@@ -1,0 +1,140 @@
+{
+  "source": {
+    "frames": 64,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "players": {
+    "near": {
+      "finite": true,
+      "mesh_shape": [
+        64,
+        10475,
+        3
+      ],
+      "faces": 20908,
+      "obj_counts": {
+        "incam": 64,
+        "global": 64
+      },
+      "video": {
+        "frames": 64,
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0
+      },
+      "worst_frames_by_reprojection": [
+        {
+          "clip_frame": 0,
+          "original_frame": 368,
+          "mean_px": 7.4268026912913605
+        },
+        {
+          "clip_frame": 3,
+          "original_frame": 371,
+          "mean_px": 6.6862501256606155
+        },
+        {
+          "clip_frame": 2,
+          "original_frame": 370,
+          "mean_px": 6.506845362046185
+        },
+        {
+          "clip_frame": 1,
+          "original_frame": 369,
+          "mean_px": 5.8488598991842835
+        },
+        {
+          "clip_frame": 4,
+          "original_frame": 372,
+          "mean_px": 5.586206772748162
+        }
+      ],
+      "camera_depth_min_median_max_m": [
+        10.106695175170898,
+        10.625954151153564,
+        12.077940940856934
+      ],
+      "root_step_max_frame": 376,
+      "betas_range_max": 0.0
+    },
+    "far": {
+      "finite": true,
+      "mesh_shape": [
+        64,
+        10475,
+        3
+      ],
+      "faces": 20908,
+      "obj_counts": {
+        "incam": 64,
+        "global": 64
+      },
+      "video": {
+        "frames": 64,
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0
+      },
+      "worst_frames_by_reprojection": [
+        {
+          "clip_frame": 59,
+          "original_frame": 427,
+          "mean_px": 2.8734368716969207
+        },
+        {
+          "clip_frame": 60,
+          "original_frame": 428,
+          "mean_px": 2.868425930247587
+        },
+        {
+          "clip_frame": 51,
+          "original_frame": 419,
+          "mean_px": 2.816546496223001
+        },
+        {
+          "clip_frame": 58,
+          "original_frame": 426,
+          "mean_px": 2.7963891870835247
+        },
+        {
+          "clip_frame": 50,
+          "original_frame": 418,
+          "mean_px": 2.7702349494485294
+        }
+      ],
+      "camera_depth_min_median_max_m": [
+        14.83210563659668,
+        15.359941005706787,
+        15.5628080368042
+      ],
+      "root_step_max_frame": 408,
+      "betas_range_max": 0.0
+    }
+  },
+  "same_frame_indices": true,
+  "same_K": true,
+  "combined_videos": {
+    "two_players_camera_overlay.mp4": {
+      "frames": 64,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    "two_players_camera_meshes.mp4": {
+      "frames": 64,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    "original_vs_two_meshes.mp4": {
+      "frames": 64,
+      "width": 2560,
+      "height": 720,
+      "fps": 30.0
+    }
+  },
+  "court_alignment_completed": false,
+  "status": "all checks passed"
+}

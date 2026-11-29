@@ -1,0 +1,88 @@
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu121
+Collecting pytorch3d @ https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py310_cu121_pyt230/pytorch3d-0.7.6-cp310-cp310-linux_x86_64.whl (from -r requirements.txt (line 36))
+  Downloading pytorch3d-0.7.6-cp310-cp310-linux_x86_64.whl (20.5 MB)
+Collecting torch==2.3.0+cu121 (from -r requirements.txt (line 3))
+  Downloading torch-2.3.0%2Bcu121-cp310-cp310-linux_x86_64.whl (781.0 MB)
+Collecting torchvision==0.18.0+cu121 (from -r requirements.txt (line 4))
+  Downloading torchvision-0.18.0%2Bcu121-cp310-cp310-linux_x86_64.whl (7.0 MB)
+Collecting timm==0.9.12 (from -r requirements.txt (line 5))
+  Downloading timm-0.9.12-py3-none-any.whl.metadata (60 kB)
+Collecting lightning==2.3.0 (from -r requirements.txt (line 8))
+  Downloading lightning-2.3.0-py3-none-any.whl.metadata (53 kB)
+Collecting hydra-core==1.3 (from -r requirements.txt (line 9))
+  Downloading hydra_core-1.3.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting hydra-zen (from -r requirements.txt (line 10))
+  Downloading hydra_zen-0.17.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting hydra_colorlog (from -r requirements.txt (line 11))
+  Downloading hydra_colorlog-1.2.0-py3-none-any.whl.metadata (949 bytes)
+Collecting rich (from -r requirements.txt (line 12))
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting numpy==1.23.5 (from -r requirements.txt (line 15))
+  Downloading numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.3 kB)
+Collecting jupyter (from -r requirements.txt (line 16))
+  Downloading jupyter-1.1.1-py2.py3-none-any.whl.metadata (2.0 kB)
+Collecting matplotlib (from -r requirements.txt (line 17))
+  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+Collecting ipdb (from -r requirements.txt (line 18))
+  Downloading ipdb-0.13.13-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: setuptools>=68.0 in /home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages (from -r requirements.txt (line 19)) (69.5.1)
+Collecting black (from -r requirements.txt (line 20))
+  Downloading black-26.10.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (108 kB)
+Collecting tensorboardX (from -r requirements.txt (line 21))
+  Downloading tensorboardx-2.6.5-py3-none-any.whl.metadata (6.6 kB)
+Collecting opencv-python (from -r requirements.txt (line 22))
+  Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting ffmpeg-python (from -r requirements.txt (line 23))
+  Downloading ffmpeg_python-0.2.0-py3-none-any.whl.metadata (1.7 kB)
+Collecting scikit-image (from -r requirements.txt (line 24))
+  Downloading scikit_image-0.25.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (14 kB)
+Collecting termcolor (from -r requirements.txt (line 25))
+  Downloading termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting einops (from -r requirements.txt (line 26))
+  Downloading einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting imageio==2.34.1 (from -r requirements.txt (line 27))
+  Downloading imageio-2.34.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting av==13.0.0 (from -r requirements.txt (line 28))
+  Downloading av-13.0.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.4 kB)
+Collecting joblib (from -r requirements.txt (line 29))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting trimesh (from -r requirements.txt (line 37))
+  Downloading trimesh-5.2.2-py3-none-any.whl.metadata (13 kB)
+Collecting chumpy (from -r requirements.txt (line 38))
+  Downloading chumpy-0.70.tar.gz (50 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [23 lines of output]
+      Traceback (most recent call last):
+        File "<string>", line 9, in <module>
+      ModuleNotFoundError: No module named 'pip'
+      
+      During handling of the above exception, another exception occurred:
+      
+      Traceback (most recent call last):
+        File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+        File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+        File "/tmp/pip-build-env-9zae6j1j/overlay/lib/python3.10/site-packages/setuptools/build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+        File "/tmp/pip-build-env-9zae6j1j/overlay/lib/python3.10/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/tmp/pip-build-env-9zae6j1j/overlay/lib/python3.10/site-packages/setuptools/build_meta.py", line 520, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "/tmp/pip-build-env-9zae6j1j/overlay/lib/python3.10/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+        File "<string>", line 11, in <module>
+      ModuleNotFoundError: No module named 'pip'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'chumpy' when getting requirements to build wheel

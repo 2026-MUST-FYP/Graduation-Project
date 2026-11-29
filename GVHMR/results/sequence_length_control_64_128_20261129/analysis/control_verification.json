@@ -1,0 +1,37 @@
+{
+  "all_pass": true,
+  "players": {
+    "near": {
+      "config_matches_archived_excluding_paths": true,
+      "all_A_input_equals_B_overlap": true,
+      "B_repeat_exact": true,
+      "B_archived_replay_exact": true,
+      "B_mesh_max_abs_vs_archived": 0.0,
+      "B_reprojected_uv_max_abs_vs_archived": 0.0,
+      "topology_same": true,
+      "fixedBshape_analysis_only": true,
+      "pass": true
+    },
+    "far": {
+      "config_matches_archived_excluding_paths": true,
+      "all_A_input_equals_B_overlap": true,
+      "B_repeat_exact": true,
+      "B_archived_replay_exact": true,
+      "B_mesh_max_abs_vs_archived": 0.0,
+      "B_reprojected_uv_max_abs_vs_archived": 0.0,
+      "topology_same": true,
+      "fixedBshape_analysis_only": true,
+      "pass": true
+    }
+  },
+  "method": "Comparison of current B replay against archived B. Config comparison excludes only file/identity paths; original inputs created by exact slice. B output repeat and replay compare all smpl params.",
+  "excluded_config_fields": [
+    "video_name",
+    "video_path",
+    "output_root",
+    "output_dir",
+    "preprocess_dir",
+    "paths",
+    "intrinsics_path"
+  ]
+}

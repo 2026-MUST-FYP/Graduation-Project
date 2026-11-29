@@ -1,0 +1,77 @@
+﻿GVHMR staged reproduction commands (WSL Ubuntu-22.04)
+
+Storage:
+  WSL virtual disk: D:\WSL\Ubuntu-22.04\ext4.vhdx
+  Linux Conda: /home/zp/gvhmr-conda (physically inside D-drive VHDX)
+  Conda environment: gvhmr
+  Project: D:\毕设\调研阶段\splm\GVHMR
+  Official checkout: project/GVHMR
+  No new packages/downloads should be placed on C.
+
+Activate in WSL:
+  source /home/zp/gvhmr-conda/etc/profile.d/conda.sh
+  conda activate gvhmr
+  cd /mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR
+
+Geometry checks:
+  python -m tools.demo.test_intrinsics_adapter
+
+Official single-track demo with explicit K:
+  python -m tools.demo.demo --video ../inputs/clip_16_f0368_0383_fullscene_lossless.mp4 -s --intrinsics ../inputs/intrinsics_ESTIMATED_1280x720.json --preproc-batch-size 1 --img-ds 1.0
+  This retains the official single-track selector and runs all stages in one process.
+  For the measured 4GB experiment use the staged commands below instead.
+
+Staged Windows orchestrator (logs and nvidia-smi sampling saved automatically):
+  C:\Users\hongji\anaconda3\python.exe -X utf8 scripts\run_stages.py --frames 16 --player near
+  C:\Users\hongji\anaconda3\python.exe -X utf8 scripts\run_stages.py --frames 16 --player far --stages pose features predict export
+  Only after reviewing successful 16-frame results:
+  C:\Users\hongji\anaconda3\python.exe -X utf8 scripts\run_stages.py --frames 64 --player near
+  C:\Users\hongji\anaconda3\python.exe -X utf8 scripts\run_stages.py --frames 64 --player far --stages pose features predict export
+  The Windows Python only launches WSL; all model dependencies and inference are in Linux Conda gvhmr.
+  Each stage is a new process. Failed stages stop the chain. Existing caches persist on D.
+
+Single Linux stage (for diagnosis):
+  python -m tools.demo.staged_badminton --stage pose --video ../inputs/clip_16_f0368_0383_fullscene_lossless.mp4 --run-dir ../results/clip16 --player near --batch-size 1 --intrinsics ../inputs/intrinsics_ESTIMATED_1280x720.json
+
+Calibration JSON:
+  K: complete 3x3 upper-triangular pinhole matrix; fx/fy > 0, last row [0,0,1].
+  image_size: [reference width, reference height].
+  calibration_status: measured or estimated.
+  source: calibration file/method/provenance.
+  image_is_undistorted: true for a verified pinhole/undistorted input.
+  distortion: residual distortion of supplied image, must be zero/empty.
+  allow_resize: true only for a confirmed pure full-image resize.
+  A noncalibrated software test may explicitly declare image_is_undistorted=false and distortion_assumption=zero_for_software_test.
+  This does not assert the dataset is undistorted and cannot be used as a calibrated experiment.
+  Cropping or rotation of an image requires a separately transformed K; no unrelated camera K may be used.
+  Example ESTIMATED file is not suitable for hardware-camera calibration.
+
+Artifacts per player (when the relevant stages succeed):
+  preprocess/bbx.pt, bboxes.csv, vitpose.pt, vit_features.pt
+  hmr4d_results.pt (official result structure)
+  smplx_params_incam.npz, smplx_params_global.npz
+  obj_incam/frame_XXXX.obj, obj_global/frame_XXXX.obj
+  meshes_smplx.npz (full 10475-vertex meshes and faces)
+  mesh_overlay.mp4, reprojection_XXXX.jpg, reprojection.npz
+  intrinsics_used.json, quality_metrics.json
+  Per-stage GPU allocation/time JSON and whole-device nvidia-smi samples are at results/clipN.
+  Model outputs do not estimate detailed hand articulation or facial motion; these use SMPL-X defaults.
+
+Status semantics:
+  Environment ready != official sample demo passed != this custom-video passed.
+  A continuous mesh sequence does not imply accurate sports-motion reconstruction.
+  Camera-frame outputs from the two tracks share a coordinate convention and K; relative metric depth remains an inference.
+  Independently grounded global outputs are not a common court frame.
+  Court extrinsics and court-aligned results remain unavailable until this video's calibration is confirmed.
+
+Final combined-camera visualization (after both 64-frame tracks succeed):
+  python -X utf8 -m tools.demo.combine_badminton --run-dir ../results/clip64 --video ../inputs/clip_64_fullscene_lossless.mp4
+  Uses bin_size=0 only for rasterization, after default binning overflowed on the combined SMPL-X scene. Inference/vertices are unchanged.
+
+Artifact checks (run from official checkout in gvhmr):
+  python -X utf8 ../scripts/validate_artifacts.py --run-dir ../results/clip64 --video ../inputs/clip_64_fullscene_lossless.mp4
+
+Final status:
+  Both 16-frame and 64-frame custom-video experiments passed for both athletes.
+  64-frame camera/global OBJ sequences, per-player parameters, overlay videos and combined-camera visualization are exported.
+  Official sample demo not separately run; full 517 frames not run; no court calibration is claimed.

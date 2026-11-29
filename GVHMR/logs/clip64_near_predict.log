@@ -1,0 +1,49 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-X', 'utf8', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'predict', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip64', '--player', 'near', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:212: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py:291: FutureWarning: Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the declared type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+[[36m11/28 14:54:02[0m][[32mINFO[0m] [EnDecoder] Use MM_V1_AMASS_LOCAL_BEDLAM_CAM for statistics![0m
+[[36m11/28 14:54:04[0m][[32mINFO[0m] [PL-Trainer] Loading ckpt type: inputs/checkpoints/gvhmr/gvhmr_siga24_release.ckpt[0m
+{
+  "stage": "predict",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 40852256,
+  "parameter_bytes": 163409024,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "predict_seconds": 1.5620512079999855,
+  "frame_count": 64,
+  "elapsed_seconds": 11.451398734999998,
+  "peak_allocated_bytes": 218324480,
+  "peak_reserved_bytes": 232783872,
+  "free_total_after": [
+    3138125824,
+    4294639616
+  ]
+}

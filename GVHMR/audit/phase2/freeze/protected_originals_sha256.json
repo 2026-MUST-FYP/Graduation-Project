@@ -1,0 +1,2447 @@
+[
+  {
+    "path": "inputs\\clip_16_f0368_0383_fullscene_lossless.mp4",
+    "size": 3732177,
+    "sha256": "a4cae853d229570710d0640f4f288a056c00f84a52416b9c6c57307268d5e95b"
+  },
+  {
+    "path": "inputs\\clip_64_fullscene_lossless.mp4",
+    "size": 14907124,
+    "sha256": "e4b619304169c2db8249e18a830900be3db4585e7da2998ca2a426f8335361c4"
+  },
+  {
+    "path": "inputs\\intrinsics_ESTIMATED_1280x720.json",
+    "size": 560,
+    "sha256": "ed3809347b96fdb7cf8db18c63027f76bc55cd6ce3b48223dd570e0ec3f00f61"
+  },
+  {
+    "path": "inputs\\Miniforge3-Linux-x86_64.sh",
+    "size": 128272241,
+    "sha256": "bbaf16b3897da24c4be50315934ba74848f617b4495982841d6a0a60e0edbbdf"
+  },
+  {
+    "path": "inputs\\prior_bbox_and_blur.csv",
+    "size": 179146,
+    "sha256": "fcd9b7e951569430311f4d775e0a7354f751f1a6fdb4b7822ae59ae94bd85ba8"
+  },
+  {
+    "path": "inputs\\provenance.json",
+    "size": 743,
+    "sha256": "3777452a626042fe36fe81f56fbefa58eea4f4bbe8e93c8915b86fb6a5f0d0aa"
+  },
+  {
+    "path": "results\\clip16\\all_tracks.json",
+    "size": 22802,
+    "sha256": "57331be9e38bad6257e324f13b8489df80176109ff940cb064932918915e8d8e"
+  },
+  {
+    "path": "results\\clip16\\far\\hmr4d_results.pt",
+    "size": 76869,
+    "sha256": "b901afbd0524311e53e4acdb95cc9a2585f360b42ad8b656b646b3a3c423f802"
+  },
+  {
+    "path": "results\\clip16\\far\\intrinsics_used.json",
+    "size": 1303,
+    "sha256": "72c50d9c0596edf9d815aa233ce7b683b584359f06c74ab69402c402defd82bb"
+  },
+  {
+    "path": "results\\clip16\\far\\mesh_overlay.mp4",
+    "size": 279766,
+    "sha256": "1e50f32644ec9ce58f195bfd0b036e62ce5584733b2b2f9bf5e82123e9058af4"
+  },
+  {
+    "path": "results\\clip16\\far\\meshes_smplx.npz",
+    "size": 3723879,
+    "sha256": "1bde523efd0993948e87661f824f7b8f32f3deebfd18371748b7f37936fd2d01"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0368.obj",
+    "size": 704261,
+    "sha256": "85c9c49eb6cac85532d9aa6598669e2f48e522ed51e64781dfdbff0ac872f66b"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0369.obj",
+    "size": 704108,
+    "sha256": "576680ac02f9ee1b61e77fc1da197ea8a8924bd5ef036d2ac695a7e58ef5922a"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0370.obj",
+    "size": 703944,
+    "sha256": "e49005df91a75125a885f63cb918eb077c177888761f6c3029eb39c59f454f60"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0371.obj",
+    "size": 703723,
+    "sha256": "c42b3e9796e488a16a37e1d15ce4a72114a3ffad0a9c300887b6572e104060fa"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0372.obj",
+    "size": 703295,
+    "sha256": "60d75300767b8e0e659d53ee411458ba8496ddfd0f3d0c1830bfa3b2f17a1bee"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0373.obj",
+    "size": 702955,
+    "sha256": "4ed367ccebaa7490b1d61257868ae4d62664fb1829daa96822eb521353092a35"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0374.obj",
+    "size": 702683,
+    "sha256": "12381e8dcc234f35880dd082c7150cb43c47436b5a4948411cb3a96d07040519"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0375.obj",
+    "size": 702083,
+    "sha256": "f53c07e199154bda63c0ea34da66df4e7a474f869bb32acd53fde8717d1002ed"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0376.obj",
+    "size": 700934,
+    "sha256": "80b1e003ed81167c27ece36c3ceefb5e7ed0406abfbdece7eefd6095bbcc641a"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0377.obj",
+    "size": 699839,
+    "sha256": "20e1319f9d3c2bbba55d0b035d9347665bf579e15d90b2aabfa0ad4a23d5d02d"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0378.obj",
+    "size": 697863,
+    "sha256": "f58c3a650f6ffbb991ea5713ec9c0ae6cfbe90d50221db2d9502d96d86ca17fb"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0379.obj",
+    "size": 696682,
+    "sha256": "2d1d4d65655afbf0401643bdeee13d9b937ac5f468455a9c3d16ed6e0e2fe2b6"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0380.obj",
+    "size": 696289,
+    "sha256": "f5b1c499ca1a0e136ff5369b1b84899f1560de27587dbe80dd01652be43e962a"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0381.obj",
+    "size": 696104,
+    "sha256": "5181e4ff8eebb6b6f1ba408014bdc50d1b7bec6f0c97934399f1ceb1af2b7db3"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0382.obj",
+    "size": 696063,
+    "sha256": "8fe17610578733f976dec4e4f92f500949ee0f91635c1d3d983364af11e23efd"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_global\\frame_0383.obj",
+    "size": 696000,
+    "sha256": "8f7e7cf3437b39eb8c35e7da589cd109182c7d351d1444a42b1c5b4fecf4c542"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0368.obj",
+    "size": 709026,
+    "sha256": "9ab5470554871563a4fff4158fb2a368964951ed69672a43d6dc99471514e6b8"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0369.obj",
+    "size": 709155,
+    "sha256": "1573c8e39daa91ae89eccf18eb4f5365b5f2008f1bbdb077f9ced3e1dd3ec660"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0370.obj",
+    "size": 709417,
+    "sha256": "bc7d1728cc84536b17343152b2be6d765f1a9e85e2a59190b5f7de81ccd53092"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0371.obj",
+    "size": 709600,
+    "sha256": "4272ee6612f4616cf15691aaf7c018be595fd6ea950b9b225b0017a9c022d74a"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0372.obj",
+    "size": 709660,
+    "sha256": "42677d1fbcf99ffd8e31995728901f253035541e1f36f8ff5c3339e2e56ad57c"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0373.obj",
+    "size": 709725,
+    "sha256": "cfc0c2b89b997fbffde31a08798aedb1cf20d7a21895d5ca0936c41824971ba0"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0374.obj",
+    "size": 709788,
+    "sha256": "041d7605c29bccb95fa162d9c326408aa4ade042473eaeee9b549ee618d42dbe"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0375.obj",
+    "size": 709861,
+    "sha256": "7cd92e6980fce2d18bc5c8dbfc07df0f21af4e665a03c0ab7c14fd03273a9b96"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0376.obj",
+    "size": 709989,
+    "sha256": "85671e7a97567fdd4f93585bc205524fb2adb7a3939821a054544447a93efa42"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0377.obj",
+    "size": 710107,
+    "sha256": "f058caf5cd41d7233de651ca3f2108be12914c00115712508d774e5de8e3cb60"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0378.obj",
+    "size": 710226,
+    "sha256": "748fb3e0525a46b8b50a895cde126a645917b36d8f20588d67f51b43bfa3f2d5"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0379.obj",
+    "size": 710377,
+    "sha256": "835f2ac62d8b1ae3192f14b2b2123d354ecf9af6170e19f511ab240e2ffc35b0"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0380.obj",
+    "size": 711174,
+    "sha256": "4c30e378be404860dc00a424bcd23814a97a69d7a19a4c6a4d8f5c929812457f"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0381.obj",
+    "size": 713337,
+    "sha256": "2c94f78bb21d266feebac3a0df25aab027b3bf1ce77b4746cb1cb14ff8549004"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0382.obj",
+    "size": 715706,
+    "sha256": "456b48e61bcac371a70771198e67f1e28e6bedc21f8127967543c9a1c1f0bf86"
+  },
+  {
+    "path": "results\\clip16\\far\\obj_incam\\frame_0383.obj",
+    "size": 716494,
+    "sha256": "66a74ab00920db885cc8a8b8d9d3af72ee8b7985ff3932aed50006ea71fd215b"
+  },
+  {
+    "path": "results\\clip16\\far\\preprocess\\bboxes.csv",
+    "size": 1443,
+    "sha256": "71ef33ed7e064d672cdcf356577485220907c5610d2e314f444aac4157b9ff4a"
+  },
+  {
+    "path": "results\\clip16\\far\\preprocess\\bbx.pt",
+    "size": 2892,
+    "sha256": "709cae76448fa85c8e0d0e7d54a3661bba530a85a92efac0af1c50852e74984f"
+  },
+  {
+    "path": "results\\clip16\\far\\preprocess\\vit_features.pt",
+    "size": 66716,
+    "sha256": "2802ccab0967d555666b4d7db716e9a96ae1ea63e07065293df0b08b98d17dea"
+  },
+  {
+    "path": "results\\clip16\\far\\preprocess\\vitpose.pt",
+    "size": 4444,
+    "sha256": "132eaded1fc62126ba1d3b7a7fba06f70ee2b68910272178d21747c6ec853986"
+  },
+  {
+    "path": "results\\clip16\\far\\quality_metrics.json",
+    "size": 737,
+    "sha256": "b47e8d273dacaa1164f88e50eea6193fe5806fd6d6e0ac291e22afe6adce252e"
+  },
+  {
+    "path": "results\\clip16\\far\\reprojection.npz",
+    "size": 6582,
+    "sha256": "61efdeb0712f1fb85647fe2ea0f599dc0f3d192e0829cce13e6d619b9473f029"
+  },
+  {
+    "path": "results\\clip16\\far\\reprojection_0000.jpg",
+    "size": 226069,
+    "sha256": "9e3b7648a0e69f7b2732dbaeec8c9e7db4c1c45f98648377ee0b81eeb1402da1"
+  },
+  {
+    "path": "results\\clip16\\far\\reprojection_0002.jpg",
+    "size": 227927,
+    "sha256": "e5a3d5a6eaeffc5163883dcfe95d93393800df88e8a3686615d7e4502b131f62"
+  },
+  {
+    "path": "results\\clip16\\far\\reprojection_0008.jpg",
+    "size": 226591,
+    "sha256": "a8d6c411b8c62e736d3077a51d11fbc830d7cf8d237e03ae3cf76df39733785d"
+  },
+  {
+    "path": "results\\clip16\\far\\reprojection_0015.jpg",
+    "size": 229684,
+    "sha256": "cc457595c4453852e9c9134455438eb9232badff5dcbc1d1e004f8505888379f"
+  },
+  {
+    "path": "results\\clip16\\far\\smplx_params_global.npz",
+    "size": 5545,
+    "sha256": "77ffd56d9f1873847a89aa3a9b2d9aa38eb773099bad642d243ba1de25f53a2f"
+  },
+  {
+    "path": "results\\clip16\\far\\smplx_params_incam.npz",
+    "size": 5552,
+    "sha256": "e71b8d0b872904c59d035d7f08952daf3a1abb612eb16e5ae7cddc9d166e315f"
+  },
+  {
+    "path": "results\\clip16\\metrics_far_export.json",
+    "size": 1306,
+    "sha256": "f9ebc796a934acc408f97dbb0be787b89461c8572693112edeca7b3b42f957fc"
+  },
+  {
+    "path": "results\\clip16\\metrics_far_features.json",
+    "size": 684,
+    "sha256": "78b837a6ee7a1ba75db288164cdc66085054f42d162ada3b9bb4d876c3a97b7c"
+  },
+  {
+    "path": "results\\clip16\\metrics_far_pose.json",
+    "size": 705,
+    "sha256": "084944ac17131392bcf5643071975203565d808a5e51a27a3945989507fbddfd"
+  },
+  {
+    "path": "results\\clip16\\metrics_far_predict.json",
+    "size": 700,
+    "sha256": "e326156c809da8d4eb7a3b7f72d31f9518db4c483df4232439c3e8dbfb341c7b"
+  },
+  {
+    "path": "results\\clip16\\metrics_near_export.json",
+    "size": 1307,
+    "sha256": "b24f026f2443edfa902001c84c12a8f1152e2ca0262afbba3fce5040e68a79f7"
+  },
+  {
+    "path": "results\\clip16\\metrics_near_features.json",
+    "size": 684,
+    "sha256": "ae3cf16378ec73d1a57f32581741796b0184e980fecd876122cb7f4a11398ad5"
+  },
+  {
+    "path": "results\\clip16\\metrics_near_pose.json",
+    "size": 707,
+    "sha256": "c0e3372fad21cf8ca29449ce3616938f523f4dccd48cd1eb945cae58db5092f5"
+  },
+  {
+    "path": "results\\clip16\\metrics_near_predict.json",
+    "size": 699,
+    "sha256": "8b8b1adaa15506ecaf8cd8cd8a3b7902528b0c123861f82bc1607b60684f3608"
+  },
+  {
+    "path": "results\\clip16\\metrics_near_track.json",
+    "size": 1645,
+    "sha256": "9f8061dd7f955d6133f08af6816408e1fb1350d2280f245a89a78811b0dc696d"
+  },
+  {
+    "path": "results\\clip16\\near\\hmr4d_results.pt",
+    "size": 76869,
+    "sha256": "678bc0252ac9cae1a559b2c6242496169971c7245b77639d0977ef79ac47475b"
+  },
+  {
+    "path": "results\\clip16\\near\\intrinsics_used.json",
+    "size": 1303,
+    "sha256": "72c50d9c0596edf9d815aa233ce7b683b584359f06c74ab69402c402defd82bb"
+  },
+  {
+    "path": "results\\clip16\\near\\mesh_overlay.mp4",
+    "size": 285831,
+    "sha256": "28627f02938c8044f3f3b45b4e2aa08a7bf9e77516916e6c8b86e8517b056e53"
+  },
+  {
+    "path": "results\\clip16\\near\\meshes_smplx.npz",
+    "size": 3737308,
+    "sha256": "ad283b956b79869afb9ff7f8166fe20a25a991c40ec384e8fff0f8851c96f24e"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0368.obj",
+    "size": 701634,
+    "sha256": "348490389e8cac257e7db2ce2266553b676f62cd3d506c2a4eed64251265ba5e"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0369.obj",
+    "size": 701426,
+    "sha256": "d440b1d4a8ede2360ecd27b217e1fbbb6ba2f3f60487903b9690522bd50afe06"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0370.obj",
+    "size": 701052,
+    "sha256": "baedcb75b81ad84bdd4e6ee0a5ba3ced8803852464721acce0577bc9a165ef2d"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0371.obj",
+    "size": 700805,
+    "sha256": "f114ac2888716a4718b32b5ec1f1182e0fded895594144c21a83a7f5f398d9c5"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0372.obj",
+    "size": 700624,
+    "sha256": "dbd922742b16c2227bd4d597b0e09731470da237dce166f4615795856eb76743"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0373.obj",
+    "size": 700089,
+    "sha256": "034b1a74a21482a236a121d0aa5c1e5611c034cdf03df06ae21c68de257932b7"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0374.obj",
+    "size": 699940,
+    "sha256": "2e9603e9332ea20f43ea5c7c9b0c59e4e44683e5c860b4d93f382a4a36c1d726"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0375.obj",
+    "size": 701748,
+    "sha256": "15e0417b98eceae3e4bc3a46ca17b9fed52970150e543f4ce35520292e05803c"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0376.obj",
+    "size": 701858,
+    "sha256": "d10434ce851b942de711446660a477ef76be8bf27f2b07c434d252e565d38c19"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0377.obj",
+    "size": 701625,
+    "sha256": "d2f8b350037b8292e42d812a1715e2dd3803624ad28f4cced85d16c682e720de"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0378.obj",
+    "size": 700232,
+    "sha256": "707d8be0ab4bff93dd1fa04c37fdf00ec2b7cac778b092a91a4136d31ccd659c"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0379.obj",
+    "size": 698343,
+    "sha256": "3abadb8498f1a92b0a3297b2de22a74ec9e05ff8df2f57a629a860f67fb1d122"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0380.obj",
+    "size": 697441,
+    "sha256": "a05df80418e6829558314bb853527315d63e159165bf71346c2162a2ca716008"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0381.obj",
+    "size": 696921,
+    "sha256": "8bf3aa9410c54792d2128bc3b7c3d4b8a214ba0921e79ae163303fa6c956b0d7"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0382.obj",
+    "size": 696633,
+    "sha256": "edd15d7280e12bd5cdeb8d1ac16d3d15e04d5b03c5cb2c4b3c930dfcc67e8088"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_global\\frame_0383.obj",
+    "size": 696774,
+    "sha256": "3c8f16dfdcbe2f9b2cef55500bdeb595c953682a452c02cbbc23b28687aa1574"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0368.obj",
+    "size": 707879,
+    "sha256": "3c39509538baf0e78d6496a0e79a89d7e2b5e18a8e32750d45857d6ac95db6b0"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0369.obj",
+    "size": 707879,
+    "sha256": "2996f46564507a6ad056bad5589d0ae6eb4f3fee76de3d56caf6d09b58d69efd"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0370.obj",
+    "size": 707540,
+    "sha256": "1d8ac11863ddc0c74b608647f2c2cc5bbc4ef2d9745d6eda764c34de6fc49485"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0371.obj",
+    "size": 707127,
+    "sha256": "d8dde49de41d0c6d2c6fd2c1370564516adf79ba18c806614877f74cca010c2a"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0372.obj",
+    "size": 706478,
+    "sha256": "5ad90470e7bbed494ca4bbdb1bc3d59e8b4e98266fe6e9b66c2fec6686258203"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0373.obj",
+    "size": 706396,
+    "sha256": "00d3249561405cf79cb70bd35cc1467de2de877d5b2b4da77dd47b640fe98ca7"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0374.obj",
+    "size": 706331,
+    "sha256": "2eefda805c2b9cf296183d08d230b4ebee6e3543f347324b886b93f8e9df84b5"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0375.obj",
+    "size": 706298,
+    "sha256": "b6dcfb8d2ab53e93b3b99d2e6b8ebf9873a1a7e3ecfc6be2a897cdc570897a4a"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0376.obj",
+    "size": 706325,
+    "sha256": "6b716f0212bb6f6846082315996dfe87d71fe0dc5b3cd7ee0ee9bd8ab1f21c02"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0377.obj",
+    "size": 706947,
+    "sha256": "6fb5531479c6125d030fca9cd6d5c4c59d9ec276fbafa89072b778950648435e"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0378.obj",
+    "size": 707522,
+    "sha256": "cd62dced991b7bb28944f3f88e411c9ecde3b93fb846faffa89960d34fba7295"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0379.obj",
+    "size": 707712,
+    "sha256": "f47234d173024305e2411b051a00de60e34a743915d04dd3250a27ebefc03a69"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0380.obj",
+    "size": 707833,
+    "sha256": "688f80f1988cf333b5eb745491602b7fdac3d0a172d28d3e90692969fe4d62a9"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0381.obj",
+    "size": 707873,
+    "sha256": "0d0e56e5e0293b0573b5f5bab9932a28bed1db073b57c622edaa017e52d4efa6"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0382.obj",
+    "size": 707879,
+    "sha256": "0964c8eec35adf6bb84dab29c47fbecaf9e15506663b26deb18cf5e4164920ca"
+  },
+  {
+    "path": "results\\clip16\\near\\obj_incam\\frame_0383.obj",
+    "size": 707879,
+    "sha256": "024d13775e0ca2ae7537e24c9ad8b27d1d39e778da2b6a376f5ba3af2022d973"
+  },
+  {
+    "path": "results\\clip16\\near\\preprocess\\bboxes.csv",
+    "size": 1410,
+    "sha256": "530bf1b0be457e80ec00c0527d070258b6406bd43150843c73e780cb2f58a495"
+  },
+  {
+    "path": "results\\clip16\\near\\preprocess\\bbx.pt",
+    "size": 2892,
+    "sha256": "8821249ef40d4a057362de219b6a24097d61b33ef741cdd61202c5d64313bdd1"
+  },
+  {
+    "path": "results\\clip16\\near\\preprocess\\vit_features.pt",
+    "size": 66716,
+    "sha256": "e7104a1a088087290e36f3dd2780b471e6f470e27d272bafcea4b781e9ea5ab0"
+  },
+  {
+    "path": "results\\clip16\\near\\preprocess\\vitpose.pt",
+    "size": 4444,
+    "sha256": "afea8efcb6f522d38641e5e9b9d413630bec2ad07c83f6aba677a021a0208b51"
+  },
+  {
+    "path": "results\\clip16\\near\\quality_metrics.json",
+    "size": 737,
+    "sha256": "7bff73caba08a7bc3a0bce9e7ded5d67535e74bb44c261a0f92c9cb7e8765cdb"
+  },
+  {
+    "path": "results\\clip16\\near\\reprojection.npz",
+    "size": 6538,
+    "sha256": "6985612b03e36024c84a7d3b5410f4f2f7c0f41f5ae8fa1f2a3eb528e19e7c8f"
+  },
+  {
+    "path": "results\\clip16\\near\\reprojection_0000.jpg",
+    "size": 227473,
+    "sha256": "52bf8ff092363cf62e00ffa76677fd560913e1c42ead090122419e74e535ad5a"
+  },
+  {
+    "path": "results\\clip16\\near\\reprojection_0002.jpg",
+    "size": 229379,
+    "sha256": "53425e76078efb631a964e1d3bee0f314076a1dff222e099d706222c37c72a9f"
+  },
+  {
+    "path": "results\\clip16\\near\\reprojection_0008.jpg",
+    "size": 227202,
+    "sha256": "3745c102023d403383a4e65ae0a41c50d8f457408753e2c0b0e1c94313bf4114"
+  },
+  {
+    "path": "results\\clip16\\near\\reprojection_0015.jpg",
+    "size": 229872,
+    "sha256": "a8cfa289c1c972ec5fc77265c152546bf025ea3979a302a796c23336deca2c4d"
+  },
+  {
+    "path": "results\\clip16\\near\\smplx_params_global.npz",
+    "size": 5536,
+    "sha256": "115cb546adb050f4da239e5bf749da64dba30e7e415a6fe54d9e50a1c9cd5ab3"
+  },
+  {
+    "path": "results\\clip16\\near\\smplx_params_incam.npz",
+    "size": 5538,
+    "sha256": "8d57b0ce3066d648d340f76b2244ab6194cde55dc4eb25ed99a2f6cd5ea55994"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_far_export.json",
+    "size": 4303,
+    "sha256": "e654d9edadbb9497b000ddea3538afd9c950f1b4ddd5743001ec05f5b332216b"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_far_features.json",
+    "size": 10451,
+    "sha256": "659013b0dfd0ac870e39bed4d041464652c7d568346c1e08b42492f5dfc119ff"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_far_pose.json",
+    "size": 11755,
+    "sha256": "2adeb4eb45a7d85b08e4eaa51fda91abc63b900b5e9694af20e79888e6140021"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_far_predict.json",
+    "size": 6008,
+    "sha256": "8c77855437174f84c21c0499cd83367697d0d8e4981f16838698ca89e9f1c5e9"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_near_export.json",
+    "size": 6133,
+    "sha256": "ef644b135297cd4583a1a2a273e44abc4155b26eaee900147e0c6f1022514958"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_near_features.json",
+    "size": 12615,
+    "sha256": "fd06f05b51dcc479637c4305246a1983c124adb156b6ebb598293fb2fda502f2"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_near_pose.json",
+    "size": 10037,
+    "sha256": "acaa2c2d6c31fc829fa98f635b460aa665acd377a05d93889e64c9e7b679f7ce"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_near_predict.json",
+    "size": 6217,
+    "sha256": "217cf8a7c72981770182046c299f4cd64594c816a7f7cf8a721b3a4c45ef1d3e"
+  },
+  {
+    "path": "results\\clip16\\nvidia_smi_near_track.json",
+    "size": 5807,
+    "sha256": "e5d0c790e909b1976595d85b29b3209f20ac3378bc6aef45ff342c34c849c27a"
+  },
+  {
+    "path": "results\\clip16\\tracking_0000.jpg",
+    "size": 232822,
+    "sha256": "149d608ca9a35c4288d2e3f57b3d09cfff3658443a20ea21d61b325018a666d2"
+  },
+  {
+    "path": "results\\clip16\\tracking_0008.jpg",
+    "size": 232873,
+    "sha256": "2351b8e6c5c13d7212a770618116f99cbfde9a4315a257c0a2a8c98bb922636a"
+  },
+  {
+    "path": "results\\clip16\\tracking_0015.jpg",
+    "size": 235935,
+    "sha256": "f81cfa395a929bff63ed8bf0f6ddbc2ff7199e81c90cd9c9ca1a155969dcd060"
+  },
+  {
+    "path": "results\\clip16\\tracking_overlay.mp4",
+    "size": 286621,
+    "sha256": "d69fe6128842ab2550fe35a0261fc2e9ad3afb83e6e508f0a2809cd41f5c509a"
+  },
+  {
+    "path": "results\\clip16\\tracking_summary.json",
+    "size": 1641,
+    "sha256": "a4854d2151565b0e79432efeba33d704ca742793dfe8ed8216ad7c3bb81114eb"
+  },
+  {
+    "path": "results\\clip64\\all_tracks.json",
+    "size": 93635,
+    "sha256": "e7c306a78fc650588d449ad5f45ba7cd40450a7b286830345c7290cad5b6d561"
+  },
+  {
+    "path": "results\\clip64\\artifact_validation.json",
+    "size": 2969,
+    "sha256": "578f4771d0cc2c68504ff392d960c18e3227113d6c1421dd8f61ff98386b95ed"
+  },
+  {
+    "path": "results\\clip64\\combined_coordinate_check.json",
+    "size": 448,
+    "sha256": "def4c3f11aab6ae2dc9f090be233fbbf34f5ae8a63eec64ea73fc469821a8459"
+  },
+  {
+    "path": "results\\clip64\\far\\hmr4d_results.pt",
+    "size": 285189,
+    "sha256": "6d573973662b5dc589473fa0512855b01fd6d49df85286f55e9b9229d15a5059"
+  },
+  {
+    "path": "results\\clip64\\far\\intrinsics_used.json",
+    "size": 1303,
+    "sha256": "72c50d9c0596edf9d815aa233ce7b683b584359f06c74ab69402c402defd82bb"
+  },
+  {
+    "path": "results\\clip64\\far\\mesh_overlay.mp4",
+    "size": 944637,
+    "sha256": "3805dd7c827d0ea0ed88f2a278692730d17d8d9cbf627de1160986e2549e9f28"
+  },
+  {
+    "path": "results\\clip64\\far\\meshes_smplx.npz",
+    "size": 14183210,
+    "sha256": "dbe53cdc8a7d45bdb17c2685b7f61cbe433f54da1c0a675b653e3a8ec112f65c"
+  },
+  {
+    "path": "results\\clip64\\far\\motion_review_contact_sheet.jpg",
+    "size": 426733,
+    "sha256": "4f7762ac02c2bbc4919652507274c8755ba5a44031003bc10c1c69e3dcca1886"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0368.obj",
+    "size": 704262,
+    "sha256": "b7f015c9eb13df045427321496704628bcf190e4d02ea331e0e3558e092f1b1d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0369.obj",
+    "size": 704108,
+    "sha256": "bd635a8794aa950779ca049509fd734982f5de4208c0d67ca13eb0dde4a6be9d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0370.obj",
+    "size": 703942,
+    "sha256": "0bdb6550adedc2ae3d416ec8a34bccf362f2ffead447569860a660532e49b8f9"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0371.obj",
+    "size": 703780,
+    "sha256": "eec4c52b68bb6e154ca799086ab326d550e5233be4dda6b5ce1f01812f09d614"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0372.obj",
+    "size": 703616,
+    "sha256": "a59a193140a7e5f3b7f9258273246dd9e3641f699a25e47f3e40117730350532"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0373.obj",
+    "size": 702996,
+    "sha256": "5a98f4665445670d2a5655998ee2153183d7f95ef543228aba6215d6d8f7eaac"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0374.obj",
+    "size": 702383,
+    "sha256": "7db491ccc0500c500f7f85d8ff4a069a72a6b5abc9566cbce3016da510104907"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0375.obj",
+    "size": 701653,
+    "sha256": "b3a9635e1ce73d36a4ac5c904732179e823a3d13d8a7fbe2dee910d9458285b5"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0376.obj",
+    "size": 699765,
+    "sha256": "5630269ed3a6daa5fae28ae257e98682c36bfe96317eaca899c4c2c7422de4aa"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0377.obj",
+    "size": 698574,
+    "sha256": "aa255e8816704fc93a75302ad6cbb2139a519e10b7033b02b8d7a5000ea0157e"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0378.obj",
+    "size": 696879,
+    "sha256": "85593972f188caf05ed3f377de23e0bc4fe342a7e2edf8dfa0c3e48954eb78fd"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0379.obj",
+    "size": 695723,
+    "sha256": "c810f317b7a1796f752ac91779573b46da94a47e6f9b5016fffba5ef3ee13201"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0380.obj",
+    "size": 695394,
+    "sha256": "beb4591332b5bdf212290829a2b84afa8eb5fc89ddf3c0e436b1e533ce840056"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0381.obj",
+    "size": 695161,
+    "sha256": "9bc6c9a5b291a6fe4630fc63ebb0bfc67b34311c50a76869e268a48f1e9d1502"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0382.obj",
+    "size": 695100,
+    "sha256": "d709e5a24d38ee31581d137a53ad9481e989c33bf586be807cd2e1ce73de1ef8"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0383.obj",
+    "size": 695116,
+    "sha256": "7566e01b2f724a4ff87980950603903482a889eb7ef7f001de384cbd6a2d9453"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0384.obj",
+    "size": 695223,
+    "sha256": "6c252f633b3c4b5e07066dc740d666b2b815f6fd274ffd72609e39cb175e6c95"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0385.obj",
+    "size": 695079,
+    "sha256": "f9cbbd90bc89ab370c4ec040d9f96f835b4f27bba9c9ef524194cbb6420b5513"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0386.obj",
+    "size": 694969,
+    "sha256": "86160fe98b0d166ec3c6bafe1c5bd3329837f996171267e59181c42e023f538c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0387.obj",
+    "size": 695805,
+    "sha256": "16780037c2c86cb30dfb4ad49793fd5e9ba9dd96f54a5af16b65e1c926445498"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0388.obj",
+    "size": 696366,
+    "sha256": "6e3cb5de3d90f6eee41c7d11f747a889033546d22227e904f74de3cdd2747c9a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0389.obj",
+    "size": 696851,
+    "sha256": "c17fe21ef85e03f2cf0c717d71ce942544e914ef4c780989607b41c8bb48266f"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0390.obj",
+    "size": 697058,
+    "sha256": "56446211ee339cf425eff0aacd1c562f74296bf4e375f4e0f0b42e4d4d707165"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0391.obj",
+    "size": 697130,
+    "sha256": "c38aae045c749a7c1afbe4156aac8a3c5001cda0d514327245255268d641391d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0392.obj",
+    "size": 697180,
+    "sha256": "24a800e1d4b03951816276b66dd6db46d2d0f5fccfe8af4c793ba1deb8257f82"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0393.obj",
+    "size": 697153,
+    "sha256": "a08ce9a52e16e7fe452da83fc1c6fa6ea10705fa4631aabdc2b258fd583cc158"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0394.obj",
+    "size": 697145,
+    "sha256": "097e5ce3932a84f43c150b03eba801b4f600ceb64b91ee810a91089f862cb5a9"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0395.obj",
+    "size": 697165,
+    "sha256": "cf181f55b4f2393571466e293037fe8c01196ac36a14db0a9a11fbb7f9109a83"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0396.obj",
+    "size": 697195,
+    "sha256": "b25fad226dcec61eee706a88c4752f7f617b5d9d7b6fee2b9daefa964146582d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0397.obj",
+    "size": 697238,
+    "sha256": "48017da91222cfb1184892592a007cf249eb7b0f3179f497243a5cf8afbe69a4"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0398.obj",
+    "size": 697227,
+    "sha256": "6b4feb62a5da6354b16d752a0cf634ede0677ee4bcecd83a043b6fd60653ed35"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0399.obj",
+    "size": 697229,
+    "sha256": "899ab68e9bf898d1e6bcd39a8bb8eac34c289f22dd4e0870c46f064be99df328"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0400.obj",
+    "size": 697217,
+    "sha256": "005d8f30e56e560455c1ca153e1a79255b08243d73a2d63032599641cd450bb5"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0401.obj",
+    "size": 697226,
+    "sha256": "1efbbec2787d4d580dba1a3ea4d17d1b85a71ba796d06f566e305bf46eefbae1"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0402.obj",
+    "size": 697214,
+    "sha256": "ffa5182d1d04c5c82479252862dee335a4f6b189344d0f6b2af9a718ff36db4e"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0403.obj",
+    "size": 697190,
+    "sha256": "dcb2c3e194d3ddcdf8480c58308d68a5589be0b73e52fd0db2dd18899ad68ac3"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0404.obj",
+    "size": 697144,
+    "sha256": "8d9a697bd60e932271e64896a88ea27f224223bd8a440a9b808cbd2cc3b80d22"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0405.obj",
+    "size": 697107,
+    "sha256": "fd6c47bfa83f378a6ac05c0ed0b9b179a0ff4e0561eb40e1577299a532ae5766"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0406.obj",
+    "size": 697101,
+    "sha256": "7a7b0eb38aa4a999245b205a9787a21b868e47977f80c08d2ddde99cf13ee38a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0407.obj",
+    "size": 697098,
+    "sha256": "5e942fb69884a31b1de2cc810a5435d85595ca23617ade54b40a5558a44781a3"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0408.obj",
+    "size": 697090,
+    "sha256": "b48431d241f673234d144a6d37e647df81e5d9b9b9d8905b43d0913268e30354"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0409.obj",
+    "size": 697105,
+    "sha256": "af41e8dc303e31aa6593bc108828b6f4430c44a8fdf611cc789f0aec33842b11"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0410.obj",
+    "size": 697134,
+    "sha256": "fe6cc4e92bee545936052926041f54aaa9b00095a3646e565de1c5a35b8ac363"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0411.obj",
+    "size": 697168,
+    "sha256": "442bee4141117bd9072bda50c289a262f6eae5d201bc17e832137559f0d837d2"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0412.obj",
+    "size": 697192,
+    "sha256": "2f960a236a0ae2141bc6f01b3bbcb0f185d1a1525ebe43a1109de185f3732d1d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0413.obj",
+    "size": 697213,
+    "sha256": "6dccc4f1d4a4e20275a29d4a348bba93869301904154193190387bf015ccac4a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0414.obj",
+    "size": 697210,
+    "sha256": "ea26bdebcaadd9f27cf8f6e671007a3095e08b2e09e8bf303834f401a9824598"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0415.obj",
+    "size": 697207,
+    "sha256": "ac41ec00839f7f4bc9443e4d0a92c6cd81c279571e69527cbe045e739612962c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0416.obj",
+    "size": 697204,
+    "sha256": "18664ba6cc360e9a76a034829a0b14eb6cdce085c54a2d7231e20e15f9583ea4"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0417.obj",
+    "size": 697180,
+    "sha256": "6aa49b63c69f7059a2af10549b1f394e1406555ee2deb7ccc5652fd7c51f4435"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0418.obj",
+    "size": 697144,
+    "sha256": "fa56e99ea338211915772d2e5d52ae2943abc7561068b85b2c87800e911f6263"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0419.obj",
+    "size": 697095,
+    "sha256": "a3424a22f2a6846b9a036e1388311f039755027f80aa9589fffa2e6e9c229013"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0420.obj",
+    "size": 697073,
+    "sha256": "81963c61db8160b67eb0c415cf57d369a6675a0117c3d36be332ff98fa60a36d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0421.obj",
+    "size": 697069,
+    "sha256": "682ec2cd13df34ba1f36b049dcb283384539fdd09d7d4bbf120bcf02364df9ba"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0422.obj",
+    "size": 697066,
+    "sha256": "c928014038da118dc8465e6c2ad70a8b0ec1414de26ce91719edf48ec4024cca"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0423.obj",
+    "size": 697061,
+    "sha256": "26d35b91f16e7b977107fabbaadcb92ac5ac677745774a758b808238e92ebb92"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0424.obj",
+    "size": 697058,
+    "sha256": "4acad5206de4c345fc13ee52f0387d34c23a05f803fc534115ac6a3ce1ff152c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0425.obj",
+    "size": 697046,
+    "sha256": "d087d9e463bb61c2e170bff3c81b3ddb7a991f7d189fa879e34a63a3f044c616"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0426.obj",
+    "size": 697037,
+    "sha256": "a17da11e2384b5a2909a72d0b5a0d53e304e9bdad81880a223d6d097d9c94406"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0427.obj",
+    "size": 697029,
+    "sha256": "8b8fa062ddf96dbeb957fce878382872320823fa5cf691b068aab6d390732f70"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0428.obj",
+    "size": 697027,
+    "sha256": "3fb6dfd7bdcfce24b78feb6a1c536c3d907738ac9624bf4ab9637de57135b2cf"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0429.obj",
+    "size": 697014,
+    "sha256": "6c82559f199efbc5c20aa73fccc05e8d627105e1af8375b95cb54806f2634e19"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0430.obj",
+    "size": 696986,
+    "sha256": "e9002eb04a579912aeb7e39e200c3497044c3850548bee75281dad6aba5cdf93"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_global\\frame_0431.obj",
+    "size": 696997,
+    "sha256": "6940df707f273ae3215545d0424d1af6838a271827390148d0ea2a5922abf365"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0368.obj",
+    "size": 709047,
+    "sha256": "00f96b1b529f50714f4a4e01d762163ea6b9a8e6d3a6a32bcc0cab37a698e560"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0369.obj",
+    "size": 709181,
+    "sha256": "87ab0aa9a15e07da5cc4b0099a2d314ec1958728788b2ad31cc953842b1de32a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0370.obj",
+    "size": 709409,
+    "sha256": "db4a97a17f49e8ec27fedddf2f0f05b5f2a3fab92bcadc3ca5adc0de33ed096f"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0371.obj",
+    "size": 709578,
+    "sha256": "462d12410f90e38852748c7c8cfa99a1373ac54bbb86c7c4bff28273c54144e0"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0372.obj",
+    "size": 709645,
+    "sha256": "de3fc269a1bdbcbc38ee87e73698a1ecd0496ec2d9daee1c37c9030d27408186"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0373.obj",
+    "size": 709705,
+    "sha256": "1745851bbae62a6911b4a5dbb977ae5b75a2e5498d10c0f2ec8a3467193e9fdd"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0374.obj",
+    "size": 709768,
+    "sha256": "8a7d7e7eb5d96495b8a3b343447f6cf6ac111b865cfb1a5bf046d344659b950c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0375.obj",
+    "size": 709847,
+    "sha256": "00da74f3ebc0c508a8b0588ca27f60d4494d100c335f8d878892dc7ba05ec609"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0376.obj",
+    "size": 709961,
+    "sha256": "36599f6c20ff25252fe9e21f52ab6e1b4996b9d3fcc0771436a6aa7c2cc58f5c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0377.obj",
+    "size": 710096,
+    "sha256": "3ae87968189cc575cbab91c2678f840defbb384bc5047c09c3e1c72f52bd7305"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0378.obj",
+    "size": 710223,
+    "sha256": "c2db77c2754e91e3408f7826a8ecc1f8dacef0ba9a21a988d6f57c15eb495b5a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0379.obj",
+    "size": 710366,
+    "sha256": "aa94c0be4f59bdff662d9682d5cdae3641d734ceba76e4031b98389a10fe7d8d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0380.obj",
+    "size": 710848,
+    "sha256": "7f51bc58aa51b2de6a868f4354185135d30a950a6ea4728927c82b3f3bef25d8"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0381.obj",
+    "size": 713271,
+    "sha256": "d11eaf53f0389e3b69d188b720bb30ad286a735c42eb52002579ad2d333ca98a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0382.obj",
+    "size": 715471,
+    "sha256": "828536784abc37661f53b2810b0d8e751baba4b92c075b48f7d9c086d576bae0"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0383.obj",
+    "size": 716518,
+    "sha256": "2cb0bbd941fa68d5e6f8e0d9a85fe4b828b6533624697fae2fe169fa8c497fb7"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0384.obj",
+    "size": 716759,
+    "sha256": "1f7893b87e29d7449355a1e731719fac94636673d780352cc903085daf76e539"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0385.obj",
+    "size": 716947,
+    "sha256": "c6872b614b5a6d2c497f8806dcd68f54eec96a035f43e941b3f1f385efc71c02"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0386.obj",
+    "size": 717334,
+    "sha256": "c1cfcae7d87dc840d8174c8ca98d6729075ecae294046986076c81b535333df6"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0387.obj",
+    "size": 717653,
+    "sha256": "55488f9dd86a93090b928a5d71f6122f5c0133ab263a8041cb6f2452013adb61"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0388.obj",
+    "size": 718121,
+    "sha256": "86caf843d800856a7418dc17fe6906c2acb5914f6717e310bc8766a61deef945"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0389.obj",
+    "size": 718354,
+    "sha256": "afc82f26db57462cc41403768397bdbb00809488ae12ad30739caf814aee9a21"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0390.obj",
+    "size": 718354,
+    "sha256": "ae49a363d2fd8c1c3645d486481113edafd7389068d4efeb7c00aa9fed103135"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0391.obj",
+    "size": 718354,
+    "sha256": "148e7655b02f77c0765b95979e42462d6bd4c06e3050e1c8daa1ba867c9a58c5"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0392.obj",
+    "size": 718354,
+    "sha256": "3cd156161002782c5840ee4a7dfd2b3e4ec8259ce55d4619efd969066493cb2f"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0393.obj",
+    "size": 718354,
+    "sha256": "598997f904b36a9b3ae31daec85b2f5b51407dee8513d995ada89147c4efee53"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0394.obj",
+    "size": 718354,
+    "sha256": "8a33eb560794afc940165f8d6127a302913d29f4ebc4dd134dc7ba5e78100b66"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0395.obj",
+    "size": 718354,
+    "sha256": "c4ead736ad19ae5cae6d086c76cbbb9769131856509687e3ab6a46f57bff44c6"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0396.obj",
+    "size": 718354,
+    "sha256": "0b9ece3d9fd7fd7cc6df9ec8bed54ad47d34c424daeefc5a2fa674b9c475d905"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0397.obj",
+    "size": 718354,
+    "sha256": "f562f3c4e9e5eb0f61488da8e6065a8f219301166edea40b21b7eca95e03359d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0398.obj",
+    "size": 718354,
+    "sha256": "c0b995fa8087b6c67087125f40dd91054ce0fae2818fb975233aa7510f675b8d"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0399.obj",
+    "size": 718354,
+    "sha256": "62e07ce032990386a15da11c979344e3fea79ddc23d6cebdb6c4a18adb0433a2"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0400.obj",
+    "size": 718354,
+    "sha256": "1c98052deee54032aa31f2f67221e929679389007693c488f3383041fb2644b9"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0401.obj",
+    "size": 718354,
+    "sha256": "c7efcf9d93d2661f5765507bbd680c3596225d99d55eb57af0c1dff25f446e05"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0402.obj",
+    "size": 718354,
+    "sha256": "7663b31a6db0128d861273d43fc9a627a6ed69833f353b1119fd2bc1e22c0d5e"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0403.obj",
+    "size": 718354,
+    "sha256": "5993271208eee1b2ffb34ee9b9f5a2ae82e39f69f848e52a0930653f608af843"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0404.obj",
+    "size": 718354,
+    "sha256": "04e695acf31816bf3235e0ce11d5d535d37a4fb8c37ddd90168a02e795e80b85"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0405.obj",
+    "size": 718354,
+    "sha256": "f9dd6b9058c8484443cfa5ead25f5ea6c2d7ac3d91523f0b798ee4fe6339a464"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0406.obj",
+    "size": 718354,
+    "sha256": "17f5cd37c85606a750fb66ae3661557b2ca12cf8bcd8502adcf07d3414474083"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0407.obj",
+    "size": 718354,
+    "sha256": "1e92db752a2c168c2acbbc06dbe2497a65bb71da57da7a5d387825bc867dc32a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0408.obj",
+    "size": 718354,
+    "sha256": "5f115af489a25bb8789a7a0a09ffd3a7b461ce83555c2e18423e7b58447a2c0b"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0409.obj",
+    "size": 718354,
+    "sha256": "3172149694b723cbb0f03ce32f6e1455416512d37953ad0d159d808d191e4e61"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0410.obj",
+    "size": 718354,
+    "sha256": "956b251f90126d256d077d15442819bb3ce75d4ecddf6680ccca824e377cc60c"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0411.obj",
+    "size": 718354,
+    "sha256": "6b8e2b877a91a5cbede056f931b55ebaa2e505b5264045bf7b172232338717b2"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0412.obj",
+    "size": 718354,
+    "sha256": "b8202d6423771deb586c7b45eeb335552b6c741bf399e0291f8acea1c455255f"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0413.obj",
+    "size": 718354,
+    "sha256": "de1da8b693ace44261df0c0e91ea0eb057512d48f73ece08169aedac5afce2ba"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0414.obj",
+    "size": 718354,
+    "sha256": "24b725155e6c89f7549741ddcd5ab62db155b02dbab721324c127986fc5ee6eb"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0415.obj",
+    "size": 718354,
+    "sha256": "eb1651d9aaba2027a0d61fd8d9e09951d68a9a7da5cabfecd9efc6f008c8a6cc"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0416.obj",
+    "size": 718354,
+    "sha256": "9ab5edfa449e437329b61dc8d0b3bcaaea1e0685f68eba1a21949d00460e3f69"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0417.obj",
+    "size": 718354,
+    "sha256": "aa801eeeaba7057d3ba67509461823adde9b4f976dfe15706004157f39ac90b8"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0418.obj",
+    "size": 718354,
+    "sha256": "a1a838415073247ab1ab3115ab12ac803f43563e67d9d9408bdafc885d5f0d31"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0419.obj",
+    "size": 718354,
+    "sha256": "e2c2e0a7f72e2bb0afd562122f79e72dc5e80301320e0b27331d9c29183b97ee"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0420.obj",
+    "size": 718354,
+    "sha256": "50d5b7cc7e5628f2fc0f86b1a1c28a425d9f8e9a9b7b10fb8f6f53fb0c5bcaee"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0421.obj",
+    "size": 718354,
+    "sha256": "dd65b1d0f8d11f65afe2ce5755b3548950c88584e6126e861d1ce891829a2dd4"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0422.obj",
+    "size": 718354,
+    "sha256": "d0e80465df21ff46f0d137cfa3a0f924d5ebf625aff594fc3c06ded3d4267dd6"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0423.obj",
+    "size": 718354,
+    "sha256": "c8f265b9b4d6c6ecf8c0454a7e8c9c973e9d4561ce64f1fd1954e9da495608c5"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0424.obj",
+    "size": 718354,
+    "sha256": "27e8549a1ae2108c7972469ab3a674ca37594d8adaab913cb81027ad6005b831"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0425.obj",
+    "size": 718354,
+    "sha256": "31879dc5ad054ab3e53a9ab05667845763a118737ebcf483c002f678e5e99045"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0426.obj",
+    "size": 718354,
+    "sha256": "4bc38ea688fcc9ca3ffbe8cd57b6bf7751f4facb281c0dbf51535f51dd7dd400"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0427.obj",
+    "size": 718354,
+    "sha256": "68bae2b010df32fa09a3f62a2c8d5172980e29db37483c77bcd69dd1b9250cf9"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0428.obj",
+    "size": 718354,
+    "sha256": "71cc966f19a9a78b21bcfa28c11ef5a2a5311c7005396d9138bb108342b73fb9"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0429.obj",
+    "size": 718354,
+    "sha256": "fb4d3841438f14ae476066a2e3eb0336846e7d57cba5b0a0f1b3eb9a7127ba36"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0430.obj",
+    "size": 718354,
+    "sha256": "fc0916d0fc9395b27cf69c9367706c2b25fae6aa9b6c8e112635b07c5203234a"
+  },
+  {
+    "path": "results\\clip64\\far\\obj_incam\\frame_0431.obj",
+    "size": 718354,
+    "sha256": "945b412216679e0bbed4c64b3912a271f3037fa9d373bcd31010cf9790ae030b"
+  },
+  {
+    "path": "results\\clip64\\far\\preprocess\\bboxes.csv",
+    "size": 5611,
+    "sha256": "9409b378ace4bcf4b445224daab72e29a26c0e34b7c460c8c0d48f097126f533"
+  },
+  {
+    "path": "results\\clip64\\far\\preprocess\\bbx.pt",
+    "size": 5388,
+    "sha256": "5b826bd7d7bf6a373ed1053508d5283501d4b8bc1c925ea9b9486cc2a8b297b5"
+  },
+  {
+    "path": "results\\clip64\\far\\preprocess\\vit_features.pt",
+    "size": 263324,
+    "sha256": "1ba0587b2d01ea1b49b5effcea678cc996db6a05ff1954650a487bb7eb18b70a"
+  },
+  {
+    "path": "results\\clip64\\far\\preprocess\\vitpose.pt",
+    "size": 14236,
+    "sha256": "f375fe1154d235ccb2455963374adee5d9de9d7778fad137ff7fd79a2853c15a"
+  },
+  {
+    "path": "results\\clip64\\far\\quality_metrics.json",
+    "size": 736,
+    "sha256": "551d8e291a1faaa045cf0a4f2e9a41f037b4a77d7782a70e33a84fb28553c216"
+  },
+  {
+    "path": "results\\clip64\\far\\reprojection.npz",
+    "size": 23890,
+    "sha256": "4dbabce2c984c957600aeca26c96efb41486522caaf96dc4a50daa046330df52"
+  },
+  {
+    "path": "results\\clip64\\far\\reprojection_0000.jpg",
+    "size": 226063,
+    "sha256": "86f020141b848b5665c8a5d383828dcedf0cb9caaae62bd4907fcd4ced536ca7"
+  },
+  {
+    "path": "results\\clip64\\far\\reprojection_0002.jpg",
+    "size": 227858,
+    "sha256": "a85fc0633c378d915167890e7409f17c964260d8d11f66581af4c59855f011d8"
+  },
+  {
+    "path": "results\\clip64\\far\\reprojection_0032.jpg",
+    "size": 224637,
+    "sha256": "8d56c9bfacd2816c2f913f307a5a6b91e8e955aab18ab783df310121befa7583"
+  },
+  {
+    "path": "results\\clip64\\far\\reprojection_0063.jpg",
+    "size": 227691,
+    "sha256": "a2167a7b138245c72e2511a42ce107dad85a017989f77343b0bdd5c9b9b93a23"
+  },
+  {
+    "path": "results\\clip64\\far\\smplx_params_global.npz",
+    "size": 18085,
+    "sha256": "d78d6ce392bd708977d1ba10299afded4ae02e4683844da741d20cd81c4158b6"
+  },
+  {
+    "path": "results\\clip64\\far\\smplx_params_incam.npz",
+    "size": 18092,
+    "sha256": "61af71c4865d677d4c28057fe42dd267f05b0286916256fd983d4d7de6a0e635"
+  },
+  {
+    "path": "results\\clip64\\far\\worst_reprojection_0059.jpg",
+    "size": 231984,
+    "sha256": "c357f95241ff0a854a285a09822aeb0f4f36e5cb377982ca53dd53bf23ff8663"
+  },
+  {
+    "path": "results\\clip64\\metrics_far_export.json",
+    "size": 1295,
+    "sha256": "e5b3f290d7aff25cc552eac59a3aab175bd51f75acf3afb9bf284bff2d8699af"
+  },
+  {
+    "path": "results\\clip64\\metrics_far_features.json",
+    "size": 672,
+    "sha256": "745e939a908364d8a2949b2c45a35f8303313776dfc26e3a8e8e424337e8a626"
+  },
+  {
+    "path": "results\\clip64\\metrics_far_pose.json",
+    "size": 695,
+    "sha256": "c399109ab2f5fa9e9269cddd2c8c3c97dae463eb8eaa3ec98d21a43512f71020"
+  },
+  {
+    "path": "results\\clip64\\metrics_far_predict.json",
+    "size": 688,
+    "sha256": "72b04d353040cacc026c684a58de0802782df7bdb0833b1af3ef05895fe54cd1"
+  },
+  {
+    "path": "results\\clip64\\metrics_near_export.json",
+    "size": 1295,
+    "sha256": "d1c69f313a5fa970f792530204303aa37d7e3e23c944195b8918261ef1ae74a0"
+  },
+  {
+    "path": "results\\clip64\\metrics_near_features.json",
+    "size": 673,
+    "sha256": "f3b08ed0df0c4560e56559fd663a332e5bb5acb2232a522141081a60e5a3034a"
+  },
+  {
+    "path": "results\\clip64\\metrics_near_pose.json",
+    "size": 690,
+    "sha256": "d6ee0ec1fe02ffbe1d8a885438149334173b92936139dcdcf284a7b4868658b2"
+  },
+  {
+    "path": "results\\clip64\\metrics_near_predict.json",
+    "size": 690,
+    "sha256": "7c4c8b2de42c07a6548b474447bbb5332bd40f5e5619f71026ca539e2368ab7c"
+  },
+  {
+    "path": "results\\clip64\\metrics_near_track.json",
+    "size": 1627,
+    "sha256": "dec9ccb1a1775173df74d416f003f511f346605f7aa8424e3d7106ce0610d94e"
+  },
+  {
+    "path": "results\\clip64\\near\\hmr4d_results.pt",
+    "size": 285189,
+    "sha256": "a4574aee7641474c7e3581ee3e4f9f4d1b1a7f4e073347b5ff87d1bc95bd643f"
+  },
+  {
+    "path": "results\\clip64\\near\\intrinsics_used.json",
+    "size": 1303,
+    "sha256": "72c50d9c0596edf9d815aa233ce7b683b584359f06c74ab69402c402defd82bb"
+  },
+  {
+    "path": "results\\clip64\\near\\mesh_overlay.mp4",
+    "size": 974742,
+    "sha256": "aac3f5ca34c201b905cf2cb715b9b8b6d4631db7753ba453b880410c217a92e7"
+  },
+  {
+    "path": "results\\clip64\\near\\meshes_smplx.npz",
+    "size": 14168108,
+    "sha256": "d5fabb0b325ff8a5f93e5c43d49546185974cbf47689eea2505eb5d4a0288592"
+  },
+  {
+    "path": "results\\clip64\\near\\motion_review_contact_sheet.jpg",
+    "size": 335206,
+    "sha256": "ce025b04b2ba78b184e89cde60e000fda264ed585d52e4f96f6422382853b064"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0368.obj",
+    "size": 701714,
+    "sha256": "c024b2897742778901be879b4a8ff2ec745b64efa709647c147657b97c1b44ab"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0369.obj",
+    "size": 701605,
+    "sha256": "6bf5a860ac4b8a76284d99bb289cca9f56c820c566a32a197e62a9c1145570f5"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0370.obj",
+    "size": 701535,
+    "sha256": "23fe4dcefbc68cd25e6894e5b002a86e8c945e822b4d154963ff20339597a925"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0371.obj",
+    "size": 701368,
+    "sha256": "f91cab96e42fd3b1c148365b4be0ef2857f5d3d56e07a46e05f906d5c0b6c68f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0372.obj",
+    "size": 701127,
+    "sha256": "8fe7bc9656b91862ee8e793f3ee4c7c029f458ee081841b953c1e607c9ce65db"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0373.obj",
+    "size": 700515,
+    "sha256": "fe0029c56b3873c9a35eb63a274bb6d4f54474bad90756a908b1a0acca239015"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0374.obj",
+    "size": 700055,
+    "sha256": "1651847b22238abc22d4c03ce2cc853dec801bd75c6e28fec25faf762713d033"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0375.obj",
+    "size": 701776,
+    "sha256": "6e151032b0aa3920279ebe13ae910746cbfbf968adbc9eff93375db3ab3f3284"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0376.obj",
+    "size": 701786,
+    "sha256": "422510631d91d64dc7fb6c6bf26fe97d990c07f39c94d1845d3e6b754eba63f1"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0377.obj",
+    "size": 700474,
+    "sha256": "c1b42cd2c89eb108311a874781762cfcc337d1d453fe07de412ad9e767405287"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0378.obj",
+    "size": 698892,
+    "sha256": "97358cb28fb8e2149c86f4a248c18a4eb121e9ef0a0db10c4e115ed891bdc058"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0379.obj",
+    "size": 697618,
+    "sha256": "86ea2bf926d2a8803b22b9db70307a77b8acd9b1c8e7c29b0fd41cfdda4c1a1b"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0380.obj",
+    "size": 697400,
+    "sha256": "9690bf464a37ab3c7f8f487b1eadd9d4221212b2d3bb2db2c97154027617c5ad"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0381.obj",
+    "size": 696932,
+    "sha256": "4aba59867bb7ebc5da488e14bf9907c8f303d279d77f7862fa39a8f0129d8c64"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0382.obj",
+    "size": 697218,
+    "sha256": "b76b9a6c05046d04b0a2e58b29ed4b19ddadcdc8ff60ccf6cbc22224bf56fd0b"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0383.obj",
+    "size": 697317,
+    "sha256": "8501c350d65a95a8231ac21179e9152859d650eba82b5027f6b40af3878ec521"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0384.obj",
+    "size": 697296,
+    "sha256": "1f6e644ad3eb54429b30310664cd19d7cf4cc5714a8fc88b7d1b9c0a8ef1eccc"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0385.obj",
+    "size": 697146,
+    "sha256": "4d9b68eb5b8896d66e662706d92e801210d57a319470eccc68855e39376deb08"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0386.obj",
+    "size": 696487,
+    "sha256": "1ea1e3a8984e0f9992e2ebd197cb456903f97dab4a2d9cfad5a4c0445ad1a035"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0387.obj",
+    "size": 695841,
+    "sha256": "81e21f5ba67be9831b621d178de8d32984800e89882f5e7a9bdb8b72e8062b02"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0388.obj",
+    "size": 694774,
+    "sha256": "dc52d19343bc42358baf275e9289afb785287772337a26a96f6ba90e73d2cdc9"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0389.obj",
+    "size": 692518,
+    "sha256": "d920b4533ffeedc418d46c43f831beb205a6c6664c4e28967121e9d77ed099bb"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0390.obj",
+    "size": 689909,
+    "sha256": "04209bf3bdb867db9ae2b535ecbb585ce01d6e3dc913bbff7491dd3690f4b81b"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0391.obj",
+    "size": 689577,
+    "sha256": "c9210eba7d34ebebcd1e46e1905f9033405c8ee80a6887d8a91a3cbe899d49cd"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0392.obj",
+    "size": 689181,
+    "sha256": "defef60536f21e7ea27e0975178efda78493f1ee9a9211b8cb12337c22036b92"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0393.obj",
+    "size": 688873,
+    "sha256": "13099555cca3ac0eafee7708009b430f2dcc03188e6806f2f512d4bad9048c9c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0394.obj",
+    "size": 688263,
+    "sha256": "1ccbb3efdc6131b703014306e760e529e965d0fdb01c921b1e40ff469fd43e1c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0395.obj",
+    "size": 687373,
+    "sha256": "31520a27d2d68791593e224ce73305ea62f4cec032b07eeddef80f5bb9eabcb0"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0396.obj",
+    "size": 686992,
+    "sha256": "547bb0966338befb84e55d1f3a2fa9b0319072461bf449b336e69a073e0aaff8"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0397.obj",
+    "size": 686930,
+    "sha256": "d2961680e32099fa79e608a43f7df6c694f14c12f346ce367e95a4f0e28581ad"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0398.obj",
+    "size": 686930,
+    "sha256": "669f3ab732db131fd4400d3009b6193aeb8a29b6938b3a813d78979029fc5ccb"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0399.obj",
+    "size": 686930,
+    "sha256": "354d1477411ca4c9448d23e4b584ef66d25fdf129ec712feea2c15a9e7894dc1"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0400.obj",
+    "size": 686930,
+    "sha256": "e80bcf2d47f51d937eb9d067f5243a5b3eb88490dc832a958bf63f26318c8b30"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0401.obj",
+    "size": 686930,
+    "sha256": "6af19d1ba8ded5754cfe45519bb9fdcb6dc0a8ed33ca63821ba13e71d51b3c0c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0402.obj",
+    "size": 686930,
+    "sha256": "0303b3273033ef635825ff6fdf5dae6684dc73624f7fa98cabd22ce860390005"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0403.obj",
+    "size": 686930,
+    "sha256": "4db3ad90a834ee7bce0eeef8cee0801d352890854f9054dbefb77d7350e1abdb"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0404.obj",
+    "size": 686930,
+    "sha256": "e836a234fd2069f63a714df547a060da3107d939c65b2374f286bb5018793b2a"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0405.obj",
+    "size": 686930,
+    "sha256": "d11648df21739d103df2965d119d0d5990e6ab80f86a9174f7a90eff48bcf195"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0406.obj",
+    "size": 686930,
+    "sha256": "4765492b532ba5f7b8c3d8b8c3faabfdc4bc3e1d21612dbfedc6dcaf472b3409"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0407.obj",
+    "size": 686930,
+    "sha256": "bfb0569518ebc650611ac4e8a349b4d42e9c87086f8de09981b5da53c3f141c1"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0408.obj",
+    "size": 686930,
+    "sha256": "0955da9399b05b3fc3da0528296b98c10f3a395d516880fad54b311b7e828fe5"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0409.obj",
+    "size": 686930,
+    "sha256": "be558710e529e8bca6c5b33c1f79632ce103ebbf982e1ba48703fcf768873d1f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0410.obj",
+    "size": 686930,
+    "sha256": "580bf4ca31e4078602955b268801b735229f0db027417dfe44eab39bd5f25bc6"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0411.obj",
+    "size": 686930,
+    "sha256": "59b665e98bcba7a82ea87bce148b458bc48e69230479414268db53dc52e895e3"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0412.obj",
+    "size": 686930,
+    "sha256": "80e63687f7c2657d7cf9ae091aa702a5327e48a4511fb7e2645d4229acaa0da5"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0413.obj",
+    "size": 686930,
+    "sha256": "6a580def596f7e6487239acdb81d25454c69b714abe9a187e19c04786b532a25"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0414.obj",
+    "size": 686930,
+    "sha256": "1d7b2c77defbea7e516de9e200318d2d53390e218c4d8d79092d5231871d50ed"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0415.obj",
+    "size": 686930,
+    "sha256": "ed63ddd156dddbf2ae85d3c21aae1b0aa598af185b0e5cd1a3c69c9d909cab50"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0416.obj",
+    "size": 686930,
+    "sha256": "ee7fbb45ad6920c4dd1c627475b50e127e651fd07a9cafdd889f61f12367b080"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0417.obj",
+    "size": 686930,
+    "sha256": "1468aa691fca7b7141d7042e3fb5246c0674b06b6b2a3355660617c3aab0d798"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0418.obj",
+    "size": 686930,
+    "sha256": "50d9a47194e546775ebb9d191c9d234d5b31ab3eb2cb7b4d9a131b1345f084fe"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0419.obj",
+    "size": 686930,
+    "sha256": "5db36c756afc1f32bf30b9e3d44c80313dc432831c22b4b70c9e49a061dc3d30"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0420.obj",
+    "size": 686930,
+    "sha256": "7ad489bc8dd2d3d41061fef82ffcc0f1c824d294a0f2c9df19e24efe0eea431f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0421.obj",
+    "size": 686930,
+    "sha256": "c4ca9f9810cb3aa9fd49d7b54b9a9fdc9573b868e53c1eec2092994fcb2afe49"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0422.obj",
+    "size": 686930,
+    "sha256": "c2a0dbc0e946464044bb6b7b5387d7a9a6252958c3a0e90214c366507d6c0c3f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0423.obj",
+    "size": 686930,
+    "sha256": "7caa92fd3bef4f0b2eb19d9084f0709c22155798b2a55ab5b5fa7bc5af501457"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0424.obj",
+    "size": 686930,
+    "sha256": "6bb9144e9812a9aeedd86435cf3d84d1e7c2fb9ab15a540776efc581d80d26d9"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0425.obj",
+    "size": 686930,
+    "sha256": "035b511ba4c8dfe52bef6fbe041bafdbc982cc512ee31a613ce897b8058bbdea"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0426.obj",
+    "size": 686930,
+    "sha256": "2351878c919ba8dbf9904985bf469649a5fee5d5add3d941f034e5496d8ccc2d"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0427.obj",
+    "size": 686930,
+    "sha256": "dd73e00be841166901ad9d51f17d423e63d9e1b4dc501edf8a9c63fa4fcb457e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0428.obj",
+    "size": 686930,
+    "sha256": "a02202608a092d82d266aa6df95c55d53d8948a541bf6070b1a390b491642094"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0429.obj",
+    "size": 686930,
+    "sha256": "2406176aada28996c1367f484e3f548aa14360947e2348a4ea4bb3de2b410a2b"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0430.obj",
+    "size": 686930,
+    "sha256": "7d33ab1ddd41dff2fadf89579c65c8d9526c32372e3dc38bceb7e761a37da057"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_global\\frame_0431.obj",
+    "size": 686930,
+    "sha256": "5a9ebc8e5568719efd3f9b38a08dcbb8c5b347f5ea811156b83bb14abc0e9b97"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0368.obj",
+    "size": 706961,
+    "sha256": "7e21a10ae6542def91f8672f860ce69a944116f227fe1b837ff09544fc6d93ae"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0369.obj",
+    "size": 706865,
+    "sha256": "6923816245d378138bc78881ed710b41f8adb06c1df5aa8f03df705fb39d2348"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0370.obj",
+    "size": 706546,
+    "sha256": "ae8371d42a445710b8bfea6fe7ea9f6485a7767620907d75b19b22be5a609e69"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0371.obj",
+    "size": 705981,
+    "sha256": "9257d0cae60682abf86e8fcd36a2b2a883eedcb82c1beb595da032974e8d576e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0372.obj",
+    "size": 706418,
+    "sha256": "7b56907f482685f7335b6b5784395fdcbfe7cdf866014dc7e864bac55e16135e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0373.obj",
+    "size": 706347,
+    "sha256": "b211a1509afcb75fe243c7aac04f55d12d572140310c44497acd2add1d0caaa7"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0374.obj",
+    "size": 706252,
+    "sha256": "84fde0bc51293298cdf9259b6011fa12d0c1556f13ec1412e17e1ed363dc8a2f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0375.obj",
+    "size": 705935,
+    "sha256": "71835362d2eb8b746fc0721a017c704a9ac42416aa495f8c1d1bc6e40805da8f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0376.obj",
+    "size": 704122,
+    "sha256": "1432b7216a59c67f513768b0aea81b1c585971f281d1fac543a70a2fd5780539"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0377.obj",
+    "size": 705381,
+    "sha256": "1c7d3cb1fb41982661305b64a50cc5bd70c7ab6c14b5ff766ab99e7d77e886c6"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0378.obj",
+    "size": 707122,
+    "sha256": "0159f4c8d411845a35f9c52a4e3dec8b071349194242e972082c5a9ec7114f07"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0379.obj",
+    "size": 707595,
+    "sha256": "8681f964efff61c7208ae3148374699a1afdea4355ea55635efde4c518ba542a"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0380.obj",
+    "size": 707704,
+    "sha256": "28dbe702464378fd8c06b3cd32bcea7cd2a905472239bfae83b1898b74232c08"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0381.obj",
+    "size": 707648,
+    "sha256": "408418fd0892031190970a9472e9ccc7e01800d0d05ccad78b15cda36d98f028"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0382.obj",
+    "size": 707668,
+    "sha256": "98d0b252b8754e401a5428fb1c0cbeac4b4f68d5645ffd19f5db058c7dcad63d"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0383.obj",
+    "size": 707591,
+    "sha256": "6a63276ba32645dba883032e83929a9f1c759ae2c6819d72e3fe93e4836d3c21"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0384.obj",
+    "size": 707507,
+    "sha256": "d024bc93636081373d8f34fc492d087ef66ff7d813c1523081ec37d6e84dd76e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0385.obj",
+    "size": 707562,
+    "sha256": "661d18bd1dc808d12c97356359e170ce4a9cf56d123dfc55d974a77e2f4736db"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0386.obj",
+    "size": 707631,
+    "sha256": "3fb4108d986aa5215368fa7ff414857f2a69b7733e5617bb2dde942eb96c89ac"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0387.obj",
+    "size": 707622,
+    "sha256": "443663a30a326e883126cfa65d133f12b5df284b82e746691b1b6793d7468461"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0388.obj",
+    "size": 707568,
+    "sha256": "68da8993365fe3f89a67490a3ffef0c338852e620b5e587b776bcfd583ba7c31"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0389.obj",
+    "size": 707613,
+    "sha256": "e3aa1134ba2899bd40df94dda1324c60d94c7b82966cda32df3184df2069381a"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0390.obj",
+    "size": 707775,
+    "sha256": "dbb26642ddb4051c919316abc1728dca767b882d6ed5501289b5e4e3f0381dbb"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0391.obj",
+    "size": 707879,
+    "sha256": "09454ee500ae557ff368143bec7941ea6580aea3d8e3a679ad996527227bed0c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0392.obj",
+    "size": 707879,
+    "sha256": "d4da553fdd032baef514d89a672d565538b6e49d46cb95f9ee2c98fb0a0d6ed4"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0393.obj",
+    "size": 707879,
+    "sha256": "35eff01fd7afbd3771e7a17c234f93cb84a14fb07c8a0cb9871056ae993954d9"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0394.obj",
+    "size": 707879,
+    "sha256": "5ebdf1659ca241133ad83358ac446479c1613b6543eae047b06c3e3f3198c3cf"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0395.obj",
+    "size": 707879,
+    "sha256": "0ccc03c1e5bc3a2146dea329674eab63d81441e9b883955edbfd3805ca129768"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0396.obj",
+    "size": 707879,
+    "sha256": "28238f8dcc36793a7832d21151d2b3c3c48ded0514ccc057819be2be700dd082"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0397.obj",
+    "size": 707879,
+    "sha256": "d35dfc21fc6d229304dd4f79bafacbfef042edf293174c71a60432d1aff5895c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0398.obj",
+    "size": 707879,
+    "sha256": "9c2d7dd54bdcccc60ebd3a3cc18bbb6ba8142267142fc745f35fc9b63739a4cc"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0399.obj",
+    "size": 707879,
+    "sha256": "79bd5190e75d9d2b80c7b1dbe754883e491fa7cbef4cf568f907beda3a8e8536"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0400.obj",
+    "size": 707879,
+    "sha256": "387fe2f9574fd8192c6407aafd3fdc4471ac148086b22a1189f0ab0a9b3b26cb"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0401.obj",
+    "size": 707879,
+    "sha256": "dedbe698bdb0024ed7f7674c81127d1ffc548af4aa0519a937325a444e16b940"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0402.obj",
+    "size": 707879,
+    "sha256": "57a30f5dab70fb943db05c70293fa6c26e7a49795c10638b19d3a67eeeb791d6"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0403.obj",
+    "size": 707879,
+    "sha256": "c1e5e6397714cd84ffcce1dcc9dbef024d68440d130d485da43ad5b2fbedf3c4"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0404.obj",
+    "size": 707879,
+    "sha256": "c82bd267aac07e5d9833d8ca031493b97318a325bab64901fc2cdad9591fbcc9"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0405.obj",
+    "size": 707879,
+    "sha256": "a887fb64f67d7c1c82b7eb49aecd4c762e04dd2be4c711b2ce85fd0fff71e964"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0406.obj",
+    "size": 707879,
+    "sha256": "7e2682ce9111c49e1b0df3b49a49654b27cea38a936a7ad3990eeb3fcf64113b"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0407.obj",
+    "size": 707879,
+    "sha256": "884e30134143fe6a9470cac8a48ae2ca6f4089a59dd6ff27f3922549486f838f"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0408.obj",
+    "size": 707879,
+    "sha256": "c301195dd4c4dc09ee8056bb397038d83014f6062dd8084282a361f7467c530c"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0409.obj",
+    "size": 707879,
+    "sha256": "c1cb74f7605ba4b0d7e9f7f5a1410c67e0fc698a97be31a1a513d834e13c8e64"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0410.obj",
+    "size": 707879,
+    "sha256": "333bc59768c7441bd0906c028432239ac5af22a17b97466c3e192938d0634415"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0411.obj",
+    "size": 707879,
+    "sha256": "694c0d8e61c313eeae9138bec8f09094121c291432b9788f61618740e4d703ab"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0412.obj",
+    "size": 707879,
+    "sha256": "8d7932769db55d95bad0fd70797acfc3ef832e624cafbf22007f8ffcaca683a8"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0413.obj",
+    "size": 707879,
+    "sha256": "3b95232e68bb5a1af853e7fc877d1622f42fa5d450f8c23a24365adb7f832075"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0414.obj",
+    "size": 707879,
+    "sha256": "ca300554b278ea461098cc464223dd298752c52d66a698ca69f1e3c63fb3ab51"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0415.obj",
+    "size": 707879,
+    "sha256": "e7ead9347f98f92e9aaae24cca098000f8469fd716665e5bd86e703937a84152"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0416.obj",
+    "size": 707962,
+    "sha256": "f0c9f0b22017faafb22e5057f0200174586a04a304e4e29d889c87506f896b8e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0417.obj",
+    "size": 708063,
+    "sha256": "cf03292b6e7aa16ba5cfc7d9e8fe417d3b7e761ebf7bdf0615545638c1ba90ae"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0418.obj",
+    "size": 708129,
+    "sha256": "89d800c5a0a999203f1014edae0becc45aa50c613b3d619465494de640875a12"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0419.obj",
+    "size": 708194,
+    "sha256": "2443d919d77cf0b36e88992e165ef57e989b17bb7a09d22774435df1fb9466d6"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0420.obj",
+    "size": 708253,
+    "sha256": "c79b079d554472ed20f8b83e04cb61028c7b8887d10a86204b3f1b0dd9d3a532"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0421.obj",
+    "size": 708426,
+    "sha256": "c20b049d8042351ffd569af6ce1b075fea1fb6da92cce2ee46f827e9de7e69f3"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0422.obj",
+    "size": 708513,
+    "sha256": "e2bf1521bd0382e3f3a0d35c6d6e6f7607907b719643e211079635ec17ba9868"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0423.obj",
+    "size": 708689,
+    "sha256": "62edf8e181686f3fd14c0afaf8fc77e5b9b5655c7cb744b4055fca8b6ef35f67"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0424.obj",
+    "size": 708674,
+    "sha256": "9f685307daa4a681d538f43da1924f45fb5639865e6a6c8eb18657712f17ba0e"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0425.obj",
+    "size": 708506,
+    "sha256": "c665a47e90a86e72fe604d556d017470283362607786056fc29682f967617cd9"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0426.obj",
+    "size": 708263,
+    "sha256": "0a0a911d437d92c352741c86ce0765b7f433419fd7c038f02953b4b8f3dca677"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0427.obj",
+    "size": 708201,
+    "sha256": "3c99fb5c4d9147614e7012c5328ffcf064722821271cd7b56c4bbcf7f4dbdae8"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0428.obj",
+    "size": 708200,
+    "sha256": "3869e82b89e8a5fc1c283be89883c17ace43aca135f335379779a8a9e5807202"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0429.obj",
+    "size": 708227,
+    "sha256": "04f880530e4d99e7edfc9992c2e6c8ebfb7fb37f62b4f2b8e8a059241b0a33e1"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0430.obj",
+    "size": 708332,
+    "sha256": "ff31a5c9c56533234d5ea5fb6256f115953d7adbdf9ed229d1a9efb50cbc4877"
+  },
+  {
+    "path": "results\\clip64\\near\\obj_incam\\frame_0431.obj",
+    "size": 709101,
+    "sha256": "32c1f1a31ed72aa47e7e8d6dcc33fbbae688bbd28b9a2ebc11cba4e4363de34a"
+  },
+  {
+    "path": "results\\clip64\\near\\preprocess\\bboxes.csv",
+    "size": 5547,
+    "sha256": "122067e5b93b63ba201d4617fadf601b6b4afe558d22605889eeb83794899be5"
+  },
+  {
+    "path": "results\\clip64\\near\\preprocess\\bbx.pt",
+    "size": 5388,
+    "sha256": "8f879993f23ad2043c3c6d6cc9d24421c653e4c83c05804670033fa466d2096f"
+  },
+  {
+    "path": "results\\clip64\\near\\preprocess\\vit_features.pt",
+    "size": 263324,
+    "sha256": "e4de9851b07895741a0bd2ec04e370bc64ba886f34d3ae08d7fca091e704461a"
+  },
+  {
+    "path": "results\\clip64\\near\\preprocess\\vitpose.pt",
+    "size": 14236,
+    "sha256": "b4a05f2ece747c5bb7ab32f5695fa8f419eacdb29ce52cc25ec6592519283533"
+  },
+  {
+    "path": "results\\clip64\\near\\quality_metrics.json",
+    "size": 735,
+    "sha256": "91d9940528de4acde0f45e362e70c3a8eef2465590d32875988f384d74ea5e82"
+  },
+  {
+    "path": "results\\clip64\\near\\reprojection.npz",
+    "size": 23885,
+    "sha256": "12d0a8497964e4a51af543613d531015dfedf5b63bdf28eccb8c750e03edebcd"
+  },
+  {
+    "path": "results\\clip64\\near\\reprojection_0000.jpg",
+    "size": 227792,
+    "sha256": "57b0474ece0bfc395def28247fa4f12346ee9d6bbd546e5b54e5b510f2f4e2c1"
+  },
+  {
+    "path": "results\\clip64\\near\\reprojection_0002.jpg",
+    "size": 229567,
+    "sha256": "2fcabd30bb3eda5c024ffef434630a242356c959cc90395f00d880ef4ca890d2"
+  },
+  {
+    "path": "results\\clip64\\near\\reprojection_0032.jpg",
+    "size": 225060,
+    "sha256": "e82282c65a9c3fecf6fd2d862291e7cabc3e291266ce4660ac5645102f5d30b9"
+  },
+  {
+    "path": "results\\clip64\\near\\reprojection_0063.jpg",
+    "size": 227841,
+    "sha256": "48124b6e3906c89c92b4c13be0babbf0decf18a60944093f088290aeb5f98efc"
+  },
+  {
+    "path": "results\\clip64\\near\\smplx_params_global.npz",
+    "size": 18102,
+    "sha256": "1d2cdc43e5a31326a469566e1d90c5643dbd085b7972ec21fc92cd7a41188c9c"
+  },
+  {
+    "path": "results\\clip64\\near\\smplx_params_incam.npz",
+    "size": 18099,
+    "sha256": "86822b98ab8db429eba66a115d611ea65908305b390eefa00cafeccfe2989f3c"
+  },
+  {
+    "path": "results\\clip64\\near\\worst_reprojection_0000.jpg",
+    "size": 225524,
+    "sha256": "be124af8f3a1752c8298edeb82dafefa0908fe399f7ef761c4295ead35166c0b"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_combine64.json",
+    "size": 17906,
+    "sha256": "87602ff1b66608c57392b43289e970ba2243e87d672dbb7035c7665bf6fea411"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_far_export.json",
+    "size": 9003,
+    "sha256": "a9d9c230ba0962ae0c9cc5ba0a1403acb767ca797474a29e27c219af398f38fb"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_far_features.json",
+    "size": 13021,
+    "sha256": "db871867c1d03b81faec42e8442159efbc1344c81aa731e126526d8ba9b083f6"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_far_pose.json",
+    "size": 15529,
+    "sha256": "1e0782a2eed7a593e836c186a9c72ed669d57c7bfb6bd48295f8df174c9a24c0"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_far_predict.json",
+    "size": 3959,
+    "sha256": "75f7acb3912522ca3f0830d5ffad79153359a6037d740a2277c46070e35f5578"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_near_export.json",
+    "size": 8895,
+    "sha256": "7ffa7effe4ba64ecc535c3dd6a538e9e901bea7f477e8ae30c36e2ea519c3efa"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_near_features.json",
+    "size": 13353,
+    "sha256": "60941ee127c9f61c80e4753737f6828e85421052691b1a86a25473b5329bf721"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_near_pose.json",
+    "size": 13726,
+    "sha256": "f845d08c146aff5855d7c61f2c637112e8b48cf8dfa0fcd36461454ac616d975"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_near_predict.json",
+    "size": 3850,
+    "sha256": "1fc3f83e678548aadbf6a031c105a4a0b046d583fe14a620f5e34b8feb5c3be5"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_near_track.json",
+    "size": 8301,
+    "sha256": "e769714d91c49b5e8cc9aff2f9bd173c675ae412a57602bc80af9e9357bfa14a"
+  },
+  {
+    "path": "results\\clip64\\nvidia_smi_validate64.json",
+    "size": 4919,
+    "sha256": "f43659e35dded185239a39362a2a70c433a18e95b248522e567b54c53d779728"
+  },
+  {
+    "path": "results\\clip64\\original_vs_two_meshes.mp4",
+    "size": 1801644,
+    "sha256": "91976f3b01b1c0153e5c1783c3a108be44a24059697b592cf35d467565a2bb64"
+  },
+  {
+    "path": "results\\clip64\\tracking_0000.jpg",
+    "size": 232822,
+    "sha256": "149d608ca9a35c4288d2e3f57b3d09cfff3658443a20ea21d61b325018a666d2"
+  },
+  {
+    "path": "results\\clip64\\tracking_0032.jpg",
+    "size": 230948,
+    "sha256": "29653ffe7ea27c90431ad486d1dd5bdbbc1e120d796330a85a3fbdba24a23cf9"
+  },
+  {
+    "path": "results\\clip64\\tracking_0063.jpg",
+    "size": 234293,
+    "sha256": "5367ea0989d25661fde3edf81fb7f2f4e56a0b257fa044fd9da34f8087ec434c"
+  },
+  {
+    "path": "results\\clip64\\tracking_overlay.mp4",
+    "size": 975327,
+    "sha256": "552a61c87ecd58b2f1fc9002cdce4d31d9dec867011e1c926aa084945961b591"
+  },
+  {
+    "path": "results\\clip64\\tracking_summary.json",
+    "size": 1678,
+    "sha256": "89a5078ed0bd281a69a461160e3934a9b1f32f147f6f1effd7f7e6af4ead6f40"
+  },
+  {
+    "path": "results\\clip64\\two_players_0000.jpg",
+    "size": 228950,
+    "sha256": "cf4af3f6d481c53c5d506fccab08149db90e91efecccb9ceebea6ba7200cadc7"
+  },
+  {
+    "path": "results\\clip64\\two_players_0002.jpg",
+    "size": 230686,
+    "sha256": "f0cbb44a9d80d3527432f3eda09692a8b9c19a9c329339a3899879d030c00ca8"
+  },
+  {
+    "path": "results\\clip64\\two_players_0032.jpg",
+    "size": 227112,
+    "sha256": "bdb2b297955825c8e788a57801a81ed7e2edadc2f256344e129876b9f5ab026e"
+  },
+  {
+    "path": "results\\clip64\\two_players_0063.jpg",
+    "size": 229748,
+    "sha256": "b617a7bcecad91fc834d54999dcfb7da6ccafdd85b0a800d60438f84d5c3a872"
+  },
+  {
+    "path": "results\\clip64\\two_players_camera_meshes.mp4",
+    "size": 156480,
+    "sha256": "ae1b30236c3163ca9e0e37d3a8b94cb23b6c9659ec2d72f3e69ca97979f44659"
+  },
+  {
+    "path": "results\\clip64\\two_players_camera_meshes.npz",
+    "size": 13838156,
+    "sha256": "09a18148d76d1d084a59965d3246039202c369f568129deb4c84683a46ede44f"
+  },
+  {
+    "path": "results\\clip64\\two_players_camera_overlay.mp4",
+    "size": 928048,
+    "sha256": "30102f27f41c263a711ac36c626e40d28a7d647cf36677c2ceb75e57c696ae19"
+  },
+  {
+    "path": "results\\clip64\\visual_review.txt",
+    "size": 2124,
+    "sha256": "68db2aa3391528147fdca90276c1ab26984165263d779e9fd49b9bbb6cec8447"
+  },
+  {
+    "path": "scripts\\annotate_memory_metrics.py",
+    "size": 821,
+    "sha256": "d939e32115b0382ab3504007ae758373a3f4fa829434a2afceedfd9263f7f3fe"
+  },
+  {
+    "path": "scripts\\apply_adapters.py",
+    "size": 3046,
+    "sha256": "118ac823b8f43305eb568a48e50602612061336dbec6e0a0e9980c29a35d0695"
+  },
+  {
+    "path": "scripts\\bootstrap_conda.py",
+    "size": 1395,
+    "sha256": "1d9b7944f4d58ec699eece9fa929c0f59acec0bdf2aaa43834a756027d569074"
+  },
+  {
+    "path": "scripts\\check_environment.py",
+    "size": 797,
+    "sha256": "3ea8833068b23dd273b2a3715082b445750890b5fc1c939d58e61c9e1ffeb22b"
+  },
+  {
+    "path": "scripts\\check_network_clone.py",
+    "size": 1229,
+    "sha256": "87a22d1f04e2e13f409c77ea4e3b3f7e5480150656b4b8671945982a8d9b0473"
+  },
+  {
+    "path": "scripts\\check_syntax.py",
+    "size": 419,
+    "sha256": "e495238030be15f16af3b6a9c92c08b32f24109f8273ea25298a11b1f55189c3"
+  },
+  {
+    "path": "scripts\\configure_test_intrinsics.py",
+    "size": 1358,
+    "sha256": "90d96a96897c06f4396e4b6e88b6ca76c8d699efcbb16049b1242755a06d97c3"
+  },
+  {
+    "path": "scripts\\diagnose_disk.py",
+    "size": 766,
+    "sha256": "47d917f9f5237121175bdd517e62cbac39cae5d3c70abef88c6b373393274987"
+  },
+  {
+    "path": "scripts\\download_mirror.py",
+    "size": 2178,
+    "sha256": "15d56b89ce2b4f6ebbe208ad1d726f2348bf4a81031400699aee1b358e10a24a"
+  },
+  {
+    "path": "scripts\\download_weights.py",
+    "size": 2776,
+    "sha256": "2b91fb2540e7be751cec609c20a9a9c8dda0be6aaab1cd968b4e671590a4f275"
+  },
+  {
+    "path": "scripts\\extend_validation.py",
+    "size": 886,
+    "sha256": "f7713b51577eb207e4a6298ae248445f0f7a122e5fadf1c02d31c25d0d2d2e7f"
+  },
+  {
+    "path": "scripts\\finalize_audit.py",
+    "size": 11609,
+    "sha256": "1b0e11b61103ba82f0db7faf289b33705d86745aff15c0e0ad31da3ad21d5d41"
+  },
+  {
+    "path": "scripts\\fix_combined_report.py",
+    "size": 1032,
+    "sha256": "319b5d8fa269832d9600458176c3a445121bc710cc1bc81c69d9a1827d9e3f6f"
+  },
+  {
+    "path": "scripts\\fix_download.py",
+    "size": 510,
+    "sha256": "ef62bdb23da532a9c74a779456b63fbd0731d4e447d4bb2550bd99371caf7c6b"
+  },
+  {
+    "path": "scripts\\fix_export.py",
+    "size": 584,
+    "sha256": "4331b675c388b9765edfc478d0c7b0ee92292ebbbcc9dff966682aef2510b48a"
+  },
+  {
+    "path": "scripts\\fix_hydra_unicode.py",
+    "size": 1523,
+    "sha256": "008e9136fbc8cce6e756dd53b7f13a09e38f5bab7e54b7a02e4be1809afad58a"
+  },
+  {
+    "path": "scripts\\fix_json_encoding.py",
+    "size": 627,
+    "sha256": "3a5984df78a158f96860aecc4a6d690daf6023b6a406c49a48b09521c0250c2a"
+  },
+  {
+    "path": "scripts\\freeze_environment.py",
+    "size": 1077,
+    "sha256": "da131ba6e30668b1f169e1bbe6500ff642ce2fcf5d081dcce04ac6b48e1f6bb2"
+  },
+  {
+    "path": "scripts\\inspect_body_model.py",
+    "size": 665,
+    "sha256": "5a84497d716e0fe593b518b6c0cfa87b510c2c05fa4587e0de6376789ae1ee13"
+  },
+  {
+    "path": "scripts\\install_deps.py",
+    "size": 743,
+    "sha256": "d23dece5525000914520308e05bd823d7b335ddf2aa511223c8731ab3a9ab80d"
+  },
+  {
+    "path": "scripts\\install_deps_retry.py",
+    "size": 882,
+    "sha256": "5f5717345afb05e66c3e07800d98a787af6c441f38ddcf8a2f4d4fdf5b1fe2dc"
+  },
+  {
+    "path": "scripts\\inventory.py",
+    "size": 2665,
+    "sha256": "b017a0f7916988aa47eba2f03bad30cf0bdd268816bc8b3c943118814cd698b1"
+  },
+  {
+    "path": "scripts\\migrate_wsl.py",
+    "size": 1819,
+    "sha256": "7017a42738c1426ea9b34af87de225ef2777238679a5ef95f7a1e8e0ed3a3906"
+  },
+  {
+    "path": "scripts\\patch_demo.py",
+    "size": 3064,
+    "sha256": "a9ca5307b7a94ef8a76170ff74c9651047724b469df3e93007a5773d0e6eb5a1"
+  },
+  {
+    "path": "scripts\\prepare_inputs.py",
+    "size": 1301,
+    "sha256": "3186e52b8a55731188e1eb5e5b466aa221647e0e63c6cb1c6c7ed3c3491ab881"
+  },
+  {
+    "path": "scripts\\probe_download.py",
+    "size": 692,
+    "sha256": "24c556a406225af3a5d823347fc822ad06befe957cc89ac15258f4444cf1913e"
+  },
+  {
+    "path": "scripts\\rebuild_environment.py",
+    "size": 1169,
+    "sha256": "ae34d4694bfd08d03d4362b482a3a926a137d0dda21a6669c26c7273ecbedb26"
+  },
+  {
+    "path": "scripts\\run_acceptance.py",
+    "size": 1419,
+    "sha256": "e8fd82418689c83638079f7a71582b83e63328629e03f65e6c4a75eca34f882d"
+  },
+  {
+    "path": "scripts\\run_stages.py",
+    "size": 2132,
+    "sha256": "7d7707289c5b9b9f155f8e9fcd61a4d6a6627ab1b60066837fb5b9a0a86f01b4"
+  },
+  {
+    "path": "scripts\\save_audit.py",
+    "size": 5943,
+    "sha256": "fe2c82a5ae187bdfe88b0e4023434cc26188afa0595ccdc623320ab9574c3e10"
+  },
+  {
+    "path": "scripts\\summarize_resources.py",
+    "size": 2776,
+    "sha256": "333a4ac8a0a4b59bbf0eca3f37dd7d1fbcaff991270aa5c9120688681b64cc6a"
+  },
+  {
+    "path": "scripts\\test_geometry.py",
+    "size": 597,
+    "sha256": "f92367b3572de7ff23c4be0e95d0a86aacc72f2ac5128f5b6a7e63fd9e0fb0ef"
+  },
+  {
+    "path": "scripts\\validate_artifacts.py",
+    "size": 4755,
+    "sha256": "f3e7d3f2a33d0a5030719125cd24a19667e56a7d99ade3bd4e8f77cda501053d"
+  },
+  {
+    "path": "scripts\\verify_migration.py",
+    "size": 1206,
+    "sha256": "5793b5b346793518e060c8033856b2e6cf309fa028e685c683bc6050c2b0823b"
+  }
+]

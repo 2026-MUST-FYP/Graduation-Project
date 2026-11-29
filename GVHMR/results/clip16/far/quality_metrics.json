@@ -1,0 +1,19 @@
+{
+  "frame_count": 16,
+  "body_pose_finite": true,
+  "betas_temporal_std_max": 1.1920928955078125e-07,
+  "betas_range_max": 0.0,
+  "betas_note": "official network averages shape over sequence at inference",
+  "root_step_m_median_max": [
+    0.061505746096372604,
+    0.12139080464839935
+  ],
+  "reprojection_vs_ViTPose_not_ground_truth": {
+    "visible_joint_count": 272,
+    "mean_px": 2.277622938156128,
+    "median_px": 1.7964279651641846,
+    "p95_px": 6.313102865219115
+  },
+  "coordinate_frame": "incam: camera origin, x right, y down, z forward; global: per-track gravity/heading origin, NOT court coordinates",
+  "hand_face_note": "GVHMR estimates body pose/shape/root; detailed hands and facial motion use body-model defaults"
+}

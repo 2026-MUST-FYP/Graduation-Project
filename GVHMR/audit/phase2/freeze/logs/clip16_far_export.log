@@ -1,0 +1,42 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-X', 'utf8', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'export', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'far', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+{
+  "stage": "export",
+  "player": "far",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "vertex_count": 10475,
+  "face_count": 20908,
+  "frame_count": 16,
+  "body_pose_finite": true,
+  "betas_temporal_std_max": 1.1920928955078125e-07,
+  "betas_range_max": 0.0,
+  "betas_note": "official network averages shape over sequence at inference",
+  "root_step_m_median_max": [
+    0.061505746096372604,
+    0.12139080464839935
+  ],
+  "reprojection_vs_ViTPose_not_ground_truth": {
+    "visible_joint_count": 272,
+    "mean_px": 2.277622938156128,
+    "median_px": 1.7964279651641846,
+    "p95_px": 6.313102865219115
+  },
+  "coordinate_frame": "incam: camera origin, x right, y down, z forward; global: per-track gravity/heading origin, NOT court coordinates",
+  "hand_face_note": "GVHMR estimates body pose/shape/root; detailed hands and facial motion use body-model defaults",
+  "elapsed_seconds": 13.543996552999943,
+  "peak_allocated_bytes": 89001984,
+  "peak_reserved_bytes": 94371840,
+  "free_total_after": [
+    3240886272,
+    4294639616
+  ]
+}

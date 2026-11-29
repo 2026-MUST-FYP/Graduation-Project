@@ -1,0 +1,9 @@
+﻿{
+  "status": "PASS",
+  "players": [
+    "near",
+    "far"
+  ],
+  "all_overlap_inputs_exact": true,
+  "weights_verified": 6
+}

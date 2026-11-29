@@ -1,0 +1,90 @@
+{
+  "v_template": {
+    "shape": [
+      10475,
+      3
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "f": {
+    "shape": [
+      20908,
+      3
+    ],
+    "dtype": "uint32",
+    "finite": true
+  },
+  "shapedirs": {
+    "shape": [
+      10475,
+      3,
+      400
+    ],
+    "dtype": "float64",
+    "finite": true
+  },
+  "posedirs": {
+    "shape": [
+      10475,
+      3,
+      486
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "J_regressor": {
+    "shape": [
+      55,
+      10475
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "weights": {
+    "shape": [
+      10475,
+      55
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "kintree_table": {
+    "shape": [
+      2,
+      55
+    ],
+    "dtype": "int64",
+    "finite": true
+  },
+  "hands_componentsl": {
+    "shape": [
+      45,
+      45
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "hands_componentsr": {
+    "shape": [
+      45,
+      45
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "hands_meanl": {
+    "shape": [
+      45
+    ],
+    "dtype": "float32",
+    "finite": true
+  },
+  "hands_meanr": {
+    "shape": [
+      45
+    ],
+    "dtype": "float32",
+    "finite": true
+  }
+}

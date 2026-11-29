@@ -1,0 +1,15 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'export', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'near', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+Traceback (most recent call last):
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py", line 214, in <module>
+    if __name__=='__main__': main()
+  File "/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py", line 211, in main
+    dump(args.run_dir/f'metrics_{args.player}_{args.stage}.json',metrics)
+  File "/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py", line 10, in dump
+    Path(path).write_text(json.dumps(value, indent=2, ensure_ascii=False))
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/pathlib.py", line 1155, in write_text
+    return f.write(data)
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 98-99: ordinal not in range(128)

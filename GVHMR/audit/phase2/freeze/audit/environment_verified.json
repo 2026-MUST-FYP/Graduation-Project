@@ -1,0 +1,17 @@
+{
+  "wsl_vhdx": "D:\\WSL\\Ubuntu-22.04\\ext4.vhdx",
+  "linux_conda_prefix": "/home/zp/gvhmr-conda/envs/gvhmr",
+  "physical_env_drive": "D",
+  "free_disk_gib": {
+    "C:/": 18.895828247070312,
+    "D:/": 58.7275276184082
+  },
+  "official_commit": "ee960bb6e2ea2d381aa97f08e9b71ef320b624b1",
+  "python": "3.10.22",
+  "torch": "2.3.0+cu121",
+  "torchvision": "0.18.0+cu121",
+  "pytorch3d": "0.7.6",
+  "geometry_tests_passed": true,
+  "near16_mesh_passed": true,
+  "calibrated_experiment": false
+}

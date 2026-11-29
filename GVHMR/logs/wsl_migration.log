@@ -1,0 +1,6 @@
+COMMAND ['wsl', '--terminate', 'Ubuntu-22.04']
+操作成功完成。 
+EXIT 0 SECONDS 0.23
+COMMAND ['wsl', '--manage', 'Ubuntu-22.04', '--move', 'D:\\WSL\\Ubuntu-22.04']
+操作成功完成。 
+EXIT 0 SECONDS 58.97

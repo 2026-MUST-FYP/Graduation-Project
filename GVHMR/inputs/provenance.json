@@ -1,0 +1,21 @@
+{
+  "calibration_status": "NON_CALIBRATED",
+  "original_start_frame_zero_based": 368,
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "original_frames": 517,
+  "source": "D:\\毕设\\调研阶段\\splm\\OnlineHMR\\inputs\\clip_f0368_0431\\clip_64_fullscene_lossless.mp4",
+  "clips": [
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\inputs\\clip_64_fullscene_lossless.mp4",
+      "frames": 64,
+      "sha256": "e4b619304169c2db8249e18a830900be3db4585e7da2998ca2a426f8335361c4"
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\inputs\\clip_16_f0368_0383_fullscene_lossless.mp4",
+      "frames": 16,
+      "sha256": "a4cae853d229570710d0640f4f288a056c00f84a52416b9c6c57307268d5e95b"
+    }
+  ]
+}

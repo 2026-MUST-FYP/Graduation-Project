@@ -1,0 +1,19 @@
+id,feature,u,v,X_m,Y_m,Z_m,source_frame,source,nominal_pixel_uncertainty,review_required,line_edge_or_center,world_geometry_status
+P01,doubles_UL,392.0,255.0,0.0,13.4,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P02,doubles_UR,911.0,285.0,6.1,13.4,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P03,doubles_LL,45.0,660.0,0.0,0.0,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P04,doubles_LR,818.0,716.0,6.1,0.0,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P05,far_short_left,300.0,363.0,0.0,8.68,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P06,far_short_right,886.0,398.0,6.1,8.68,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P07,near_short_left,201.0,480.0,0.0,4.720000000000001,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P08,near_short_right,858.0,523.0,6.1,4.720000000000001,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P09,left_pole_base,251.0,414.0,0.0,6.7,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P10,right_pole_base,873.0,450.0,6.1,6.7,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P11,far_baseline_center,650.0,270.0,3.05,13.4,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+P12,near_baseline_center,426.0,687.0,3.05,0.0,0.0,29,existing independent visual picks,4.0,True,unspecified in existing labels; must refine,"nominal standard line locations, not precision surveyed points"
+L01,near_singles_left,105.0,663.0,0.46,0,0,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration
+L02,far_singles_left,431.0,257.0,0.46,13.4,0,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration
+L03,far_singles_right,870.0,283.0,5.64,13.4,0,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration
+L04,near_singles_right,758.0,709.0,5.64,0,0,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration
+L05,left_pole_top,254.0,265.0,0,6.7,1.55,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration
+L06,right_pole_top,880.0,302.0,6.1,6.7,1.55,29,legacy court.out; singles identity is a documented hypothesis,,True,unspecified; pole axis/top needs review,hypothesis; never verified calibration

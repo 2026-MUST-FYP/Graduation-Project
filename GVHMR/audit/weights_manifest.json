@@ -1,0 +1,58 @@
+[
+  {
+    "name": "dpvo/dpvo.pth",
+    "file_id": "1DE5GVftRCfZOTMp8YWF0xkGudDxK0nr0",
+    "url": "https://drive.google.com/file/d/1DE5GVftRCfZOTMp8YWF0xkGudDxK0nr0/view",
+    "size_bytes": 14167743,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": false
+  },
+  {
+    "name": "gvhmr/gvhmr_siga24_release.ckpt",
+    "file_id": "1c9iCeKFN4Kr6cMPJ9Ss6Jdc3SZFnO5NP",
+    "url": "https://drive.google.com/file/d/1c9iCeKFN4Kr6cMPJ9Ss6Jdc3SZFnO5NP/view",
+    "size_bytes": 163508011,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true
+  },
+  {
+    "name": "hmr2/epoch=10-step=25000.ckpt",
+    "file_id": "1X5hvVqvqI9tvjUCb2oAlZxtgIKD9kvsc",
+    "url": "https://drive.google.com/file/d/1X5hvVqvqI9tvjUCb2oAlZxtgIKD9kvsc/view",
+    "size_bytes": 2709494041,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true
+  },
+  {
+    "name": "vitpose/vitpose-h-multi-coco.pth",
+    "file_id": "1sR8xZD9wrZczdDVo6zKscNLwvarIRhP5",
+    "url": "https://drive.google.com/file/d/1sR8xZD9wrZczdDVo6zKscNLwvarIRhP5/view",
+    "size_bytes": 2549075546,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true
+  },
+  {
+    "name": "yolo/yolov8x.pt",
+    "file_id": "1_HGm-lqIH83-M1ML4bAXaqhm_eT2FKo5",
+    "url": "https://drive.google.com/file/d/1_HGm-lqIH83-M1ML4bAXaqhm_eT2FKo5/view",
+    "size_bytes": 136867539,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true
+  },
+  {
+    "name": "SMPLX_NEUTRAL.npz",
+    "url": "https://smpl-x.is.tue.mpg.de/",
+    "size_bytes": 108752058,
+    "source": "existing local licensed model candidate; compatibility to verify",
+    "local_path": "D:\\毕设\\调研阶段\\splm\\MUC\\models\\smplx\\SMPLX_NEUTRAL.npz",
+    "required_static": true
+  },
+  {
+    "name": "SMPL_NEUTRAL.pkl",
+    "url": "https://smpl.is.tue.mpg.de/",
+    "size_bytes": 39001280,
+    "source": "existing local licensed model candidate; compatibility to verify",
+    "local_path": "D:\\毕设\\调研阶段\\splm\\DMMR\\DMMR\\models\\smpl\\SMPL_NEUTRAL.pkl",
+    "required_static": true
+  }
+]

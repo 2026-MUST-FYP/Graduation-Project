@@ -1,0 +1,95 @@
+pipeline:
+  _target_: hmr4d.model.gvhmr.pipeline.gvhmr_pipeline.Pipeline
+  args_denoiser3d:
+    _target_: hmr4d.network.gvhmr.relative_transformer.NetworkEncoderRoPE
+    output_dim: 151
+    max_len: 120
+    cliffcam_dim: 3
+    cam_angvel_dim: 6
+    imgseq_dim: 1024
+    latent_dim: 512
+    num_layers: 12
+    num_heads: 8
+    mlp_ratio: 4.0
+    pred_cam_dim: 3
+    static_conf_dim: 6
+    dropout: 0.1
+    avgbeta: true
+  args:
+    endecoder_opt:
+      _target_: hmr4d.model.gvhmr.utils.endecoder.EnDecoder
+      stats_name: MM_V1_AMASS_LOCAL_BEDLAM_CAM
+      noise_pose_k: 10
+    normalize_cam_angvel: true
+    weights: null
+    static_conf: null
+ckpt_path: inputs/checkpoints/gvhmr/gvhmr_siga24_release.ckpt
+video_name: near
+output_root: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16
+output_dir: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near
+preprocess_dir: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess
+video_path: /mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4
+static_cam: true
+verbose: false
+use_dpvo: false
+f_mm: null
+paths:
+  bbx: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/bbx.pt
+  bbx_xyxy_video_overlay: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/bbx_xyxy_video_overlay.mp4
+  vit_features: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/vit_features.pt
+  vitpose: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/vitpose.pt
+  vitpose_video_overlay: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/vitpose_video_overlay.mp4
+  hmr4d_results: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/hmr4d_results.pt
+  incam_video: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/1_incam.mp4
+  global_video: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/2_global.mp4
+  incam_global_horiz_video: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/near_3_incam_global_horiz.mp4
+  slam: /mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16/near/preprocess/slam_results.pt
+intrinsics_path: /mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json
+preproc_batch_size: 1
+img_ds: 1.0
+model:
+  _target_: hmr4d.model.gvhmr.gvhmr_pl_demo.DemoPL
+  pipeline:
+    _target_: hmr4d.model.gvhmr.pipeline.gvhmr_pipeline.Pipeline
+    args_denoiser3d:
+      _target_: hmr4d.network.gvhmr.relative_transformer.NetworkEncoderRoPE
+      output_dim: 151
+      max_len: 120
+      cliffcam_dim: 3
+      cam_angvel_dim: 6
+      imgseq_dim: 1024
+      latent_dim: 512
+      num_layers: 12
+      num_heads: 8
+      mlp_ratio: 4.0
+      pred_cam_dim: 3
+      static_conf_dim: 6
+      dropout: 0.1
+      avgbeta: true
+    args:
+      endecoder_opt:
+        _target_: hmr4d.model.gvhmr.utils.endecoder.EnDecoder
+        stats_name: MM_V1_AMASS_LOCAL_BEDLAM_CAM
+        noise_pose_k: 10
+      normalize_cam_angvel: true
+      weights: null
+      static_conf: null
+network:
+  _target_: hmr4d.network.gvhmr.relative_transformer.NetworkEncoderRoPE
+  output_dim: 151
+  max_len: 120
+  cliffcam_dim: 3
+  cam_angvel_dim: 6
+  imgseq_dim: 1024
+  latent_dim: 512
+  num_layers: 12
+  num_heads: 8
+  mlp_ratio: 4.0
+  pred_cam_dim: 3
+  static_conf_dim: 6
+  dropout: 0.1
+  avgbeta: true
+endecoder:
+  _target_: hmr4d.model.gvhmr.utils.endecoder.EnDecoder
+  stats_name: MM_V1_AMASS_LOCAL_BEDLAM_CAM
+  noise_pose_k: 10

@@ -1,0 +1,7 @@
+{
+  "source": "C:\\Users\\hongji\\AppData\\Local\\Packages\\CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc\\LocalState",
+  "destination": "D:\\WSL\\Ubuntu-22.04",
+  "vhd_bytes": 16473128960,
+  "user_authorized": true,
+  "method": "wsl --manage Ubuntu-22.04 --move"
+}

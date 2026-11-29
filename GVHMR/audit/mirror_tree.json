@@ -1,0 +1,176 @@
+[
+  {
+    "type": "directory",
+    "oid": "9bf61ccb4e14e44153c35651ee172bcbda71989b",
+    "size": 0,
+    "path": "dpvo"
+  },
+  {
+    "type": "directory",
+    "oid": "7e8bb8caaf55a2df17b5cc6e03e53b1683f96483",
+    "size": 0,
+    "path": "gvhmr"
+  },
+  {
+    "type": "directory",
+    "oid": "9b6bfeb5513c9c58b620cf84314d1b07e41f4cc9",
+    "size": 0,
+    "path": "hmr2"
+  },
+  {
+    "type": "directory",
+    "oid": "753d42bd8dbdf775d7effdd7723a6910c5c3e0b4",
+    "size": 0,
+    "path": "preproc_data"
+  },
+  {
+    "type": "directory",
+    "oid": "a2acd3db218d8651f969907cb7b343b07a5cd0cc",
+    "size": 0,
+    "path": "vitpose"
+  },
+  {
+    "type": "directory",
+    "oid": "b250e05cb8f050da930734ed7d421ce2c8935cbf",
+    "size": 0,
+    "path": "yolo"
+  },
+  {
+    "type": "file",
+    "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "size": 1519,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "25b16864668c8625f38021d17cc534258ff6297f",
+    "size": 14167743,
+    "lfs": {
+      "oid": "30d02dc2b88a321cf99aad8e4ea1152a44d791b5b65bf95ad036922819c0ff12",
+      "size": 14167743,
+      "pointerSize": 133
+    },
+    "xetHash": "26a153c51914c19b5eabf4562f848dcb109cae68fabe008de26fe423c31c98a0",
+    "path": "dpvo/dpvo.pth"
+  },
+  {
+    "type": "file",
+    "oid": "20649d00dc1c5900648594b95de4eef78f7a27ec",
+    "size": 163508011,
+    "lfs": {
+      "oid": "4fae7da2de388d5da3514cb27a2d003f364dacb280e9cf88972b710e589c6b91",
+      "size": 163508011,
+      "pointerSize": 134
+    },
+    "xetHash": "5f6c5642c9b116c7c0671747259a277cd3971f1c868697cc425cb65d7137403b",
+    "path": "gvhmr/gvhmr_siga24_release.ckpt"
+  },
+  {
+    "type": "file",
+    "oid": "46b527a17ee53d47a16caf15c3d61c878a4790be",
+    "size": 2709494041,
+    "lfs": {
+      "oid": "2dcf79638109781d1ae5f5c44fee5f55bc83291c210653feead9b7f04fa6f20e",
+      "size": 2709494041,
+      "pointerSize": 135
+    },
+    "xetHash": "99ca5474f86ce91675903c907a9f70bb2b11176bb5ebe5fd1f396fbed95145f8",
+    "path": "hmr2/epoch=10-step=25000.ckpt"
+  },
+  {
+    "type": "file",
+    "oid": "86789c8dace769621eadbe6636272bdf5b45c7e5",
+    "size": 388384435,
+    "lfs": {
+      "oid": "350eb3a6e5eb3351a4578beb5fe254baeda85113aaac07b507e2698822a50ba5",
+      "size": 388384435,
+      "pointerSize": 134
+    },
+    "xetHash": "eb61c1199564899d1035de343956808bc7198c47b0a3a75ce2392ccdf9022793",
+    "path": "preproc_data/3DPW_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "81523fc38f11d6799d41ffd2701d3cfb0555d911",
+    "size": 1710718630,
+    "lfs": {
+      "oid": "e8ffc1643e6672928afd0c5b6f2b35467c14e26b098ac66c8980a79f6ae84723",
+      "size": 1710718630,
+      "pointerSize": 135
+    },
+    "xetHash": "1939a88b7784e22421a3baaf21da5264d8eecc0f61d547deb80236dea8c8fa53",
+    "path": "preproc_data/AMASS_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "133675e5197f7ea1fa9ad76a9ff2473832135ffb",
+    "size": 21069046288,
+    "lfs": {
+      "oid": "1b40e91df0f95d2b50108b1a336a7632a497603d02a6d2039a84ca924101548e",
+      "size": 21069046288,
+      "pointerSize": 136
+    },
+    "xetHash": "bd7cdb88ca82f09a0485f9f5edbf54b432b5447577085dfa35d5fdc3cb1b2eb9",
+    "path": "preproc_data/BEDLAM_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "743ca29da454b5576fb6f0198d43dca5095d7141",
+    "size": 511561664,
+    "lfs": {
+      "oid": "b9c10df84cce8f445eab8012b34025dce8dec00c5c70b3cd2504edeae5711165",
+      "size": 511561664,
+      "pointerSize": 134
+    },
+    "xetHash": "465893d9a92f2f41a3735de46b094df641bc0807fce64f41873a2a7f18ae5e74",
+    "path": "preproc_data/EMDB_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "a5745d3e5da9e45ca82b7b44d20eebce45849665",
+    "size": 3022581043,
+    "lfs": {
+      "oid": "70975e9e662e4eca6f713687e29798bd6bf0c0216e1938826907824470e83892",
+      "size": 3022581043,
+      "pointerSize": 135
+    },
+    "xetHash": "52a771f6774d4e8863b2018a59d8e32cc5f382b7bc83952c0cfc23c14cfab9e5",
+    "path": "preproc_data/H36M_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "34d89dcbde6638c000ad38f35c0933c2316261fb",
+    "size": 454219419,
+    "lfs": {
+      "oid": "a36ab30f21a590944848ac9ddc199d93b3db2392522ba70ea6c7042b55c611da",
+      "size": 454219419,
+      "pointerSize": 134
+    },
+    "xetHash": "487d802beb27ee772ff831d23ebd8112d2a453371662c4318c7000c618223f43",
+    "path": "preproc_data/RICH_hmr4d_support.tar.gz"
+  },
+  {
+    "type": "file",
+    "oid": "2072ac0591d04aacf4c55af4104d31ee5eb604cd",
+    "size": 2549075546,
+    "lfs": {
+      "oid": "50e33f4077ef2a6bcfd7110c58742b24c5859b7798fb0eedd6d2215e0a8980bc",
+      "size": 2549075546,
+      "pointerSize": 135
+    },
+    "xetHash": "8690dd34c50b65e62c647adcb26fe7ed9e7ef1a4fc80e221c75fc0828e822751",
+    "path": "vitpose/vitpose-h-multi-coco.pth"
+  },
+  {
+    "type": "file",
+    "oid": "a0510bf3bb96a465f97b81dab2dd2f437e2cccbe",
+    "size": 136867539,
+    "lfs": {
+      "oid": "c4d5a3f000d771762f03fc8b57ebd0aae324aeaefdd6e68492a9c4470f2d1e8b",
+      "size": 136867539,
+      "pointerSize": 134
+    },
+    "xetHash": "d1f571399439be1b86dd637265477bde2738e974720ebbcaa46ef8102fb11786",
+    "path": "yolo/yolov8x.pt"
+  }
+]

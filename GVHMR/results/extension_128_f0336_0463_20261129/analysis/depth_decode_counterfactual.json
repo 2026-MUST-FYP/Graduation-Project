@@ -1,0 +1,34 @@
+{
+  "old64_near": {
+    "z_before": 10.294963014765955,
+    "z_after": 10.106695323609504,
+    "actual_delta": -0.18826769115645092,
+    "scale_only_holding_bbox_before": -0.2256261035804492,
+    "bbox_only_holding_scale_before": 0.038195511540408233,
+    "note": "counterfactual terms cannot simply be added exactly due to interaction; neither is proven error"
+  },
+  "old64_far": {
+    "z_before": 15.10279347474358,
+    "z_after": 14.832104899982928,
+    "actual_delta": -0.27068857476065133,
+    "scale_only_holding_bbox_before": -1.0265902195061969,
+    "bbox_only_holding_scale_before": 0.8110302345601106,
+    "note": "counterfactual terms cannot simply be added exactly due to interaction; neither is proven error"
+  },
+  "new128_near": {
+    "z_before": 10.41704591136221,
+    "z_after": 10.205312103415409,
+    "actual_delta": -0.21173380794680163,
+    "scale_only_holding_bbox_before": -0.2509513724764574,
+    "bbox_only_holding_scale_before": 0.04018565523609752,
+    "note": "counterfactual terms cannot simply be added exactly due to interaction; neither is proven error"
+  },
+  "new128_far": {
+    "z_before": 15.077343144841814,
+    "z_after": 14.818883190056631,
+    "actual_delta": -0.2584599547851827,
+    "scale_only_holding_bbox_before": -1.0132985222939777,
+    "bbox_only_holding_scale_before": 0.8092238333092823,
+    "note": "counterfactual terms cannot simply be added exactly due to interaction; neither is proven error"
+  }
+}

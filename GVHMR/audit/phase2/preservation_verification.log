@@ -1,0 +1,13 @@
+﻿{
+  "protected_original_files_checked": 489,
+  "originals_changed": [],
+  "snapshot_copy_mismatch": [],
+  "source_files_changed": [],
+  "same_git_commit": true,
+  "patch_reverse_check_exit": 0,
+  "inference_executed": false,
+  "existing_results_overwritten": false,
+  "real_camera_extrinsics_generated": false,
+  "AB_experiment_executed": false,
+  "status": "PASS"
+}

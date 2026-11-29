@@ -1,0 +1,5 @@
+GVHMR/inputs/*.mp4 filter=lfs diff=lfs merge=lfs -text
+GVHMR/results/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+GVHMR/results/**/*.npz filter=lfs diff=lfs merge=lfs -text
+GVHMR/results/**/*.obj filter=lfs diff=lfs merge=lfs -text
+GVHMR/results/**/*.png filter=lfs diff=lfs merge=lfs -text

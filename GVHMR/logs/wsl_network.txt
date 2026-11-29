@@ -1,0 +1,4 @@
+https://conda.anaconda.org/conda-forge/linux-64/repodata.json.zst 200
+https://download.pytorch.org/whl/cu121/torch/ 200
+https://pypi.org/simple/numpy/ 200
+uid 1000 home /home/zp

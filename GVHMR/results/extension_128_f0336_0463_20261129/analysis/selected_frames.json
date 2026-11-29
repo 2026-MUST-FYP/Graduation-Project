@@ -1,0 +1,40 @@
+{
+  "frames": [
+    336,
+    350,
+    373,
+    375,
+    376,
+    386,
+    400,
+    407,
+    408,
+    423,
+    453,
+    458
+  ],
+  "labels": {
+    "336": "sequence start",
+    "350": "context",
+    "365": "pre-swing",
+    "373": "overhead action",
+    "375": "near anomaly before",
+    "376": "near anomaly after",
+    "386": "far knee change",
+    "400": "racket action",
+    "407": "far anomaly before",
+    "408": "far anomaly after",
+    "423": "near knee change",
+    "453": "far root max / inspect",
+    "458": "bbox overlap / inspect"
+  },
+  "columns": [
+    "raw full scene",
+    "near overlay with 2D joints",
+    "far overlay with 2D joints",
+    "both camera mesh overlays",
+    "near white-background crop",
+    "far white-background crop"
+  ],
+  "interpretation": "white views are individually rendered camera projection crops, not independently rotated viewpoints; actions described as candidates for manual review; no assumed mutual occlusion"
+}

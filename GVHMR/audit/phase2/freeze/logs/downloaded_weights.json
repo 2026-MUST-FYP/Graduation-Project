@@ -1,0 +1,62 @@
+[
+  {
+    "name": "smplx/SMPLX_NEUTRAL.npz",
+    "local_source": "D:\\\u6bd5\u8bbe\\\u8c03\u7814\u9636\u6bb5\\splm\\MUC\\models\\smplx\\SMPLX_NEUTRAL.npz",
+    "size_bytes": 108752058,
+    "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+  },
+  {
+    "name": "smpl/SMPL_NEUTRAL.pkl",
+    "local_source": "D:\\\u6bd5\u8bbe\\\u8c03\u7814\u9636\u6bb5\\splm\\DMMR\\DMMR\\models\\smpl\\SMPL_NEUTRAL.pkl",
+    "size_bytes": 39001280,
+    "sha256": "98e65c74ad9b998783132f00880d1025a8d64b158e040e6ef13a557e5098bc42"
+  },
+  {
+    "name": "gvhmr/gvhmr_siga24_release.ckpt",
+    "file_id": "1c9iCeKFN4Kr6cMPJ9Ss6Jdc3SZFnO5NP",
+    "url": "https://drive.google.com/file/d/1c9iCeKFN4Kr6cMPJ9Ss6Jdc3SZFnO5NP/view",
+    "size_bytes": 163508011,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true,
+    "download_url": "https://huggingface.co/camenduru/GVHMR/resolve/main/gvhmr/gvhmr_siga24_release.ckpt?download=true",
+    "mirror_sha256": "4fae7da2de388d5da3514cb27a2d003f364dacb280e9cf88972b710e589c6b91",
+    "sha256": "4fae7da2de388d5da3514cb27a2d003f364dacb280e9cf88972b710e589c6b91",
+    "provenance_status": "third_party_mirror_size_matches_official_Drive; SHA256_verified_against_mirror_LFS; official_hash_unavailable"
+  },
+  {
+    "name": "hmr2/epoch=10-step=25000.ckpt",
+    "file_id": "1X5hvVqvqI9tvjUCb2oAlZxtgIKD9kvsc",
+    "url": "https://drive.google.com/file/d/1X5hvVqvqI9tvjUCb2oAlZxtgIKD9kvsc/view",
+    "size_bytes": 2709494041,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true,
+    "download_url": "https://huggingface.co/camenduru/GVHMR/resolve/main/hmr2/epoch=10-step=25000.ckpt?download=true",
+    "mirror_sha256": "2dcf79638109781d1ae5f5c44fee5f55bc83291c210653feead9b7f04fa6f20e",
+    "sha256": "2dcf79638109781d1ae5f5c44fee5f55bc83291c210653feead9b7f04fa6f20e",
+    "provenance_status": "third_party_mirror_size_matches_official_Drive; SHA256_verified_against_mirror_LFS; official_hash_unavailable"
+  },
+  {
+    "name": "vitpose/vitpose-h-multi-coco.pth",
+    "file_id": "1sR8xZD9wrZczdDVo6zKscNLwvarIRhP5",
+    "url": "https://drive.google.com/file/d/1sR8xZD9wrZczdDVo6zKscNLwvarIRhP5/view",
+    "size_bytes": 2549075546,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true,
+    "download_url": "https://huggingface.co/camenduru/GVHMR/resolve/main/vitpose/vitpose-h-multi-coco.pth?download=true",
+    "mirror_sha256": "50e33f4077ef2a6bcfd7110c58742b24c5859b7798fb0eedd6d2215e0a8980bc",
+    "sha256": "50e33f4077ef2a6bcfd7110c58742b24c5859b7798fb0eedd6d2215e0a8980bc",
+    "provenance_status": "third_party_mirror_size_matches_official_Drive; SHA256_verified_against_mirror_LFS; official_hash_unavailable"
+  },
+  {
+    "name": "yolo/yolov8x.pt",
+    "file_id": "1_HGm-lqIH83-M1ML4bAXaqhm_eT2FKo5",
+    "url": "https://drive.google.com/file/d/1_HGm-lqIH83-M1ML4bAXaqhm_eT2FKo5/view",
+    "size_bytes": 136867539,
+    "source": "official INSTALL.md Drive folder",
+    "required_static": true,
+    "download_url": "https://huggingface.co/camenduru/GVHMR/resolve/main/yolo/yolov8x.pt?download=true",
+    "mirror_sha256": "c4d5a3f000d771762f03fc8b57ebd0aae324aeaefdd6e68492a9c4470f2d1e8b",
+    "sha256": "c4d5a3f000d771762f03fc8b57ebd0aae324aeaefdd6e68492a9c4470f2d1e8b",
+    "provenance_status": "third_party_mirror_size_matches_official_Drive; SHA256_verified_against_mirror_LFS; official_hash_unavailable"
+  }
+]

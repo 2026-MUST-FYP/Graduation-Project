@@ -1,0 +1,61 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'track', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'near', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+YoloV8 Tracking:   0%|          | 0/16 [00:00<?, ?it/s]YoloV8 Tracking:   6%|▋         | 1/16 [00:01<00:20,  1.35s/it]YoloV8 Tracking:  12%|█▎        | 2/16 [00:01<00:08,  1.62it/s]YoloV8 Tracking:  25%|██▌       | 4/16 [00:01<00:03,  3.49it/s]YoloV8 Tracking:  31%|███▏      | 5/16 [00:01<00:02,  4.30it/s]YoloV8 Tracking:  44%|████▍     | 7/16 [00:01<00:01,  6.05it/s]YoloV8 Tracking:  56%|█████▋    | 9/16 [00:02<00:00,  7.43it/s]YoloV8 Tracking:  69%|██████▉   | 11/16 [00:02<00:00,  8.52it/s]YoloV8 Tracking:  81%|████████▏ | 13/16 [00:02<00:00,  9.17it/s]YoloV8 Tracking:  94%|█████████▍| 15/16 [00:02<00:00,  9.73it/s]YoloV8 Tracking: 100%|██████████| 16/16 [00:02<00:00,  5.85it/s]
+{
+  "stage": "track",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 68229648,
+  "parameter_bytes": 272918592,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "selected_tracks": {
+    "near": {
+      "track_id": 1,
+      "detected_frames": 16,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        218.75604248046875,
+        228.72593688964844,
+        242.440673828125
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    },
+    "far": {
+      "track_id": 2,
+      "detected_frames": 16,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        132.55763244628906,
+        148.1879425048828,
+        151.0769805908203
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    }
+  },
+  "elapsed_seconds": 13.894204533999982,
+  "peak_allocated_bytes": 567538176,
+  "peak_reserved_bytes": 618659840,
+  "free_total_after": [
+    2754347008,
+    4294639616
+  ]
+}

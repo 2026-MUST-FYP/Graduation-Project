@@ -1,0 +1,28 @@
+﻿wsl : Traceback (most recent call last):
+所在位置 行:24 字符: 1
++ wsl -d Ubuntu-22.04 --cd '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR' -- /home/z ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/scripts/inspect_temporal_events.py", line 10, in <module>
+    (out/'additional_diagnostics.json').write_text(json.dumps(extra,indent=2),encoding='utf-8')
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

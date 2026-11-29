@@ -1,0 +1,36 @@
+{
+  "source": "/mnt/d/毕设/调研阶段/test_MonoTrack/data/TrackNetV2/raw/Shuttlecock-Trajectory-Dataset/Test/match1/video/1_05_02.mp4",
+  "sha256": "e8c8fd00dead44dfee36bfbcaa555bc630f04cb043cafae45dab24b292b886b4",
+  "local_working_video_sha256": "e8c8fd00dead44dfee36bfbcaa555bc630f04cb043cafae45dab24b292b886b4",
+  "clip": "/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4",
+  "comparison": [
+    {
+      "clip_frame": 0,
+      "original_frame": 368,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 2,
+      "original_frame": 370,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 32,
+      "original_frame": 400,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 63,
+      "original_frame": 431,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    }
+  ],
+  "dataset_page": "https://hackmd.io/Nf8Rh1NrSrqNUzmO0sQKZw",
+  "identified_dataset_item": "Test/match1/video/1_05_02.mp4",
+  "dataset_description": "Test match 1: Jonatan Christie vs CHOU Tien Chen, 2019 Australian International Semi-Finals (as named by dataset authors)",
+  "true_intrinsics_found": false
+}

@@ -1,0 +1,35 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'pose', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'near', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+ViTPose:   0%|          | 0/16 [00:00<?, ?it/s]ViTPose:   6%|▋         | 1/16 [00:00<00:08,  1.77it/s]ViTPose:  12%|█▎        | 2/16 [00:00<00:06,  2.27it/s]ViTPose:  19%|█▉        | 3/16 [00:01<00:05,  2.49it/s]ViTPose:  25%|██▌       | 4/16 [00:01<00:04,  2.61it/s]ViTPose:  31%|███▏      | 5/16 [00:01<00:04,  2.68it/s]ViTPose:  38%|███▊      | 6/16 [00:02<00:03,  2.73it/s]ViTPose:  44%|████▍     | 7/16 [00:02<00:03,  2.76it/s]ViTPose:  50%|█████     | 8/16 [00:03<00:02,  2.78it/s]ViTPose:  56%|█████▋    | 9/16 [00:03<00:02,  2.79it/s]ViTPose:  62%|██████▎   | 10/16 [00:03<00:02,  2.77it/s]ViTPose:  69%|██████▉   | 11/16 [00:04<00:01,  2.78it/s]ViTPose:  75%|███████▌  | 12/16 [00:04<00:01,  2.78it/s]ViTPose:  81%|████████▏ | 13/16 [00:04<00:01,  2.79it/s]ViTPose:  88%|████████▊ | 14/16 [00:05<00:00,  2.80it/s]ViTPose:  94%|█████████▍| 15/16 [00:05<00:00,  2.81it/s]ViTPose: 100%|██████████| 16/16 [00:05<00:00,  2.84it/s]ViTPose: 100%|██████████| 16/16 [00:05<00:00,  2.72it/s]
+{
+  "stage": "pose",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 637208849,
+  "parameter_bytes": 2548835396,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "flip_test": true,
+  "output_shape": [
+    16,
+    17,
+    3
+  ],
+  "elapsed_seconds": 34.230276253000056,
+  "peak_allocated_bytes": 2674080256,
+  "peak_reserved_bytes": 2749366272,
+  "free_total_after": [
+    623640576,
+    4294639616
+  ]
+}

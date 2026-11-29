@@ -1,0 +1,33 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'features', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'near', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+HMR2 Feature:   0%|          | 0/16 [00:00<?, ?it/s]HMR2 Feature:   6%|▋         | 1/16 [00:00<00:05,  2.60it/s]HMR2 Feature:  12%|█▎        | 2/16 [00:00<00:04,  3.20it/s]HMR2 Feature:  19%|█▉        | 3/16 [00:00<00:03,  3.50it/s]HMR2 Feature:  25%|██▌       | 4/16 [00:01<00:03,  3.67it/s]HMR2 Feature:  31%|███▏      | 5/16 [00:01<00:02,  3.72it/s]HMR2 Feature:  38%|███▊      | 6/16 [00:01<00:02,  3.77it/s]HMR2 Feature:  44%|████▍     | 7/16 [00:01<00:02,  3.82it/s]HMR2 Feature:  50%|█████     | 8/16 [00:02<00:02,  3.85it/s]HMR2 Feature:  56%|█████▋    | 9/16 [00:02<00:01,  3.87it/s]HMR2 Feature:  62%|██████▎   | 10/16 [00:02<00:01,  3.89it/s]HMR2 Feature:  69%|██████▉   | 11/16 [00:02<00:01,  3.89it/s]HMR2 Feature:  75%|███████▌  | 12/16 [00:03<00:01,  3.92it/s]HMR2 Feature:  81%|████████▏ | 13/16 [00:03<00:00,  3.92it/s]HMR2 Feature:  88%|████████▊ | 14/16 [00:03<00:00,  3.92it/s]HMR2 Feature:  94%|█████████▍| 15/16 [00:03<00:00,  3.91it/s]HMR2 Feature: 100%|██████████| 16/16 [00:04<00:00,  3.92it/s]HMR2 Feature: 100%|██████████| 16/16 [00:04<00:00,  3.79it/s]
+{
+  "stage": "features",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 670459037,
+  "parameter_bytes": 2681836148,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "output_shape": [
+    16,
+    1024
+  ],
+  "elapsed_seconds": 44.20384410700001,
+  "peak_allocated_bytes": 2799808512,
+  "peak_reserved_bytes": 2881486848,
+  "free_total_after": [
+    491520000,
+    4294639616
+  ]
+}

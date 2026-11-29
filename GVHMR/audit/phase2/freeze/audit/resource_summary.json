@@ -1,0 +1,371 @@
+{
+  "units": "MiB = 2^20 bytes; nvidia-smi whole-device usage includes driver/desktop/other processes; polled with a 0.25 s sleep plus query overhead, may miss brief spikes. CUDA mem_get_info endpoint totals differ from Windows NVML on this WSL/WDDM system; preserve both, do not interpret either as an exact physical VRAM peak. PyTorch allocated/reserved are allocator peaks. https://docs.nvidia.com/cuda/wsl-user-guide/",
+  "rows": [
+    {
+      "clip": "clip16",
+      "player": "far",
+      "stage": "export",
+      "status": "success",
+      "parameters": null,
+      "parameter_bytes": null,
+      "parameter_dtypes": null,
+      "worker_seconds": 13.543996552999943,
+      "subprocess_seconds": 16.511251211166382,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 84.87890625,
+      "torch_peak_reserved_MiB": 90.0,
+      "whole_GPU_peak_MiB": 268.0,
+      "nvidia_smi_samples": 39,
+      "cuda_free_after_MiB": 3090.75,
+      "cuda_total_minus_free_after_MiB": 1004.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "far",
+      "stage": "features",
+      "status": "success",
+      "parameters": 670459037,
+      "parameter_bytes": 2681836148,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 36.264367203999996,
+      "subprocess_seconds": 39.08798003196716,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2670.10546875,
+      "torch_peak_reserved_MiB": 2748.0,
+      "whole_GPU_peak_MiB": 2890.0,
+      "nvidia_smi_samples": 96,
+      "cuda_free_after_MiB": 468.75,
+      "cuda_total_minus_free_after_MiB": 3626.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "far",
+      "stage": "pose",
+      "status": "success",
+      "parameters": 637208849,
+      "parameter_bytes": 2548835396,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 37.16524627300009,
+      "subprocess_seconds": 44.612504959106445,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2550.20166015625,
+      "torch_peak_reserved_MiB": 2622.0,
+      "whole_GPU_peak_MiB": 2764.0,
+      "nvidia_smi_samples": 108,
+      "cuda_free_after_MiB": 594.75,
+      "cuda_total_minus_free_after_MiB": 3500.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "far",
+      "stage": "predict",
+      "status": "success",
+      "parameters": 40852256,
+      "parameter_bytes": 163409024,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 19.776216368000064,
+      "subprocess_seconds": 22.830732822418213,
+      "model_predict_seconds": 2.0088672279999855,
+      "torch_peak_allocated_MiB": 206.8681640625,
+      "torch_peak_reserved_MiB": 220.0,
+      "whole_GPU_peak_MiB": 364.0,
+      "nvidia_smi_samples": 55,
+      "cuda_free_after_MiB": 2994.75,
+      "cuda_total_minus_free_after_MiB": 1100.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "near",
+      "stage": "export",
+      "status": "success",
+      "parameters": null,
+      "parameter_bytes": null,
+      "parameter_dtypes": null,
+      "worker_seconds": 14.580755004000025,
+      "subprocess_seconds": 22.747550010681152,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 87.41455078125,
+      "torch_peak_reserved_MiB": 94.0,
+      "whole_GPU_peak_MiB": 272.0,
+      "nvidia_smi_samples": 56,
+      "cuda_free_after_MiB": 3086.75,
+      "cuda_total_minus_free_after_MiB": 1008.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "near",
+      "stage": "features",
+      "status": "success",
+      "parameters": 670459037,
+      "parameter_bytes": 2681836148,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 44.20384410700001,
+      "subprocess_seconds": 47.510234355926514,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2670.10546875,
+      "torch_peak_reserved_MiB": 2748.0,
+      "whole_GPU_peak_MiB": 2890.0,
+      "nvidia_smi_samples": 116,
+      "cuda_free_after_MiB": 468.75,
+      "cuda_total_minus_free_after_MiB": 3626.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "near",
+      "stage": "pose",
+      "status": "success",
+      "parameters": 637208849,
+      "parameter_bytes": 2548835396,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 34.230276253000056,
+      "subprocess_seconds": 37.16449546813965,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2550.20166015625,
+      "torch_peak_reserved_MiB": 2622.0,
+      "whole_GPU_peak_MiB": 2764.0,
+      "nvidia_smi_samples": 92,
+      "cuda_free_after_MiB": 594.75,
+      "cuda_total_minus_free_after_MiB": 3500.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "near",
+      "stage": "predict",
+      "status": "success",
+      "parameters": 40852256,
+      "parameter_bytes": 163409024,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 16.21507529200005,
+      "subprocess_seconds": 23.8732807636261,
+      "model_predict_seconds": 2.619196124000041,
+      "torch_peak_allocated_MiB": 206.8681640625,
+      "torch_peak_reserved_MiB": 220.0,
+      "whole_GPU_peak_MiB": 364.0,
+      "nvidia_smi_samples": 57,
+      "cuda_free_after_MiB": 2994.75,
+      "cuda_total_minus_free_after_MiB": 1100.9375
+    },
+    {
+      "clip": "clip16",
+      "player": "near",
+      "stage": "track",
+      "status": "success",
+      "parameters": 68229648,
+      "parameter_bytes": 272918592,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 13.894204533999982,
+      "subprocess_seconds": 21.133939027786255,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 541.24658203125,
+      "torch_peak_reserved_MiB": 590.0,
+      "whole_GPU_peak_MiB": 732.0,
+      "nvidia_smi_samples": 53,
+      "cuda_free_after_MiB": 2626.75,
+      "cuda_total_minus_free_after_MiB": 1468.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "far",
+      "stage": "export",
+      "status": "success",
+      "parameters": null,
+      "parameter_bytes": null,
+      "parameter_dtypes": null,
+      "worker_seconds": 31.802338352999982,
+      "subprocess_seconds": 34.825695276260376,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 85.45947265625,
+      "torch_peak_reserved_MiB": 110.0,
+      "whole_GPU_peak_MiB": 288.0,
+      "nvidia_smi_samples": 82,
+      "cuda_free_after_MiB": 3070.75,
+      "cuda_total_minus_free_after_MiB": 1024.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "far",
+      "stage": "features",
+      "status": "success",
+      "parameters": 670459037,
+      "parameter_bytes": 2681836148,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 46.72998548800001,
+      "subprocess_seconds": 50.4435338973999,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2670.10546875,
+      "torch_peak_reserved_MiB": 2748.0,
+      "whole_GPU_peak_MiB": 2890.0,
+      "nvidia_smi_samples": 119,
+      "cuda_free_after_MiB": 468.75,
+      "cuda_total_minus_free_after_MiB": 3626.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "far",
+      "stage": "pose",
+      "status": "success",
+      "parameters": 637208849,
+      "parameter_bytes": 2548835396,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 57.442159171000014,
+      "subprocess_seconds": 66.66766881942749,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2550.20166015625,
+      "torch_peak_reserved_MiB": 2622.0,
+      "whole_GPU_peak_MiB": 2764.0,
+      "nvidia_smi_samples": 142,
+      "cuda_free_after_MiB": 594.75,
+      "cuda_total_minus_free_after_MiB": 3500.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "far",
+      "stage": "predict",
+      "status": "success",
+      "parameters": 40852256,
+      "parameter_bytes": 163409024,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 11.781720125999982,
+      "subprocess_seconds": 14.995116472244263,
+      "model_predict_seconds": 1.858543682000004,
+      "torch_peak_allocated_MiB": 208.21044921875,
+      "torch_peak_reserved_MiB": 222.0,
+      "whole_GPU_peak_MiB": 366.0,
+      "nvidia_smi_samples": 36,
+      "cuda_free_after_MiB": 2992.75,
+      "cuda_total_minus_free_after_MiB": 1102.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "near",
+      "stage": "export",
+      "status": "success",
+      "parameters": null,
+      "parameter_bytes": null,
+      "parameter_dtypes": null,
+      "worker_seconds": 31.076489857999974,
+      "subprocess_seconds": 34.15236568450928,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 87.43505859375,
+      "torch_peak_reserved_MiB": 114.0,
+      "whole_GPU_peak_MiB": 292.0,
+      "nvidia_smi_samples": 81,
+      "cuda_free_after_MiB": 3066.75,
+      "cuda_total_minus_free_after_MiB": 1028.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "near",
+      "stage": "features",
+      "status": "success",
+      "parameters": 670459037,
+      "parameter_bytes": 2681836148,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 47.44052151299998,
+      "subprocess_seconds": 51.03882074356079,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2670.10546875,
+      "torch_peak_reserved_MiB": 2748.0,
+      "whole_GPU_peak_MiB": 2890.0,
+      "nvidia_smi_samples": 122,
+      "cuda_free_after_MiB": 468.75,
+      "cuda_total_minus_free_after_MiB": 3626.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "near",
+      "stage": "pose",
+      "status": "success",
+      "parameters": 637208849,
+      "parameter_bytes": 2548835396,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 48.007867318,
+      "subprocess_seconds": 51.589295625686646,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 2550.20166015625,
+      "torch_peak_reserved_MiB": 2622.0,
+      "whole_GPU_peak_MiB": 2764.0,
+      "nvidia_smi_samples": 125,
+      "cuda_free_after_MiB": 594.75,
+      "cuda_total_minus_free_after_MiB": 3500.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "near",
+      "stage": "predict",
+      "status": "success",
+      "parameters": 40852256,
+      "parameter_bytes": 163409024,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 11.451398734999998,
+      "subprocess_seconds": 14.546499490737915,
+      "model_predict_seconds": 1.5620512079999855,
+      "torch_peak_allocated_MiB": 208.21044921875,
+      "torch_peak_reserved_MiB": 222.0,
+      "whole_GPU_peak_MiB": 366.0,
+      "nvidia_smi_samples": 35,
+      "cuda_free_after_MiB": 2992.75,
+      "cuda_total_minus_free_after_MiB": 1102.9375
+    },
+    {
+      "clip": "clip64",
+      "player": "near",
+      "stage": "track",
+      "status": "success",
+      "parameters": 68229648,
+      "parameter_bytes": 272918592,
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "worker_seconds": 22.0448382,
+      "subprocess_seconds": 32.13027095794678,
+      "model_predict_seconds": null,
+      "torch_peak_allocated_MiB": 541.24658203125,
+      "torch_peak_reserved_MiB": 590.0,
+      "whole_GPU_peak_MiB": 732.0,
+      "nvidia_smi_samples": 76,
+      "cuda_free_after_MiB": 2626.75,
+      "cuda_total_minus_free_after_MiB": 1468.9375
+    }
+  ],
+  "totals": {
+    "clip16": {
+      "all_stages_success": true,
+      "sum_subprocess_seconds": 275.47196865081787,
+      "max_whole_GPU_MiB": 2890.0,
+      "max_torch_allocated_MiB": 2670.10546875
+    },
+    "clip64": {
+      "all_stages_success": true,
+      "sum_subprocess_seconds": 350.38926696777344,
+      "max_whole_GPU_MiB": 2890.0,
+      "max_torch_allocated_MiB": 2670.10546875
+    }
+  }
+}

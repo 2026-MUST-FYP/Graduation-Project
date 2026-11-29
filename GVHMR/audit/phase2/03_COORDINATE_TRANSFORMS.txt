@@ -1,0 +1,49 @@
+﻿GVHMR 坐标系及球场转换说明
+
+1. 当前保存的数据
+near/far 的 smplx_params_incam.npz 与 meshes_smplx.npz 的 vertices_incam 使用相机原点，x 向图像右、y 向图像下、z 沿光轴向前。同一帧号、同一个完整 K、相同原始图像域及 SMPL-X 数值单位；两条轨迹没有按人物裁成独立视频。
+各人的 shape 和深度由单目人体先验独立预测；“同一坐标约定”不等于“真实相对距离已标定”。
+SMPL-X 的 transl 是参数化模型的平移项，并不一般等于输出 pelvis 关节坐标。保存关节中 pelvis-transl 的变化约为浮点误差，反映由 shape 决定的静止骨盆偏移。需要真实骨盆轨迹时应使用 joints_incam[:,0]。
+
+2. GVHMR 的 World-frame
+官方 get_smpl_params_w_Rt_v2 由重力相关根朝向、相机旋转输入、局部根速度形成全局朝向并积分平移，初始平移从零开始，最终转为 +Y 向上的约定。
+静态模式令输入相机旋转增量为单位旋转，并不测量相机相对于球场的 R/t。pp_static_joint_cam 使用首帧根朝向建立临时 camera→global 关系，对相机平移进行平滑辅助、修正全局平移、处理静止关节，并按序列最小关节 y 落地；随后 process_ik 调整身体姿态。
+来源：freeze/working_source/hmr4d/model/gvhmr/pipeline/gvhmr_pipeline.py（forward 与 get_smpl_params_w_Rt_v2）；hmr4d/model/gvhmr/utils/postprocess.py（pp_static_joint_cam）；hmr4d/utils/geo/hmr_global.py。
+因此每个人的 global 输出有独立重力/朝向估计、轨迹积分与落地处理，不共享真实球场原点。近远两人 global 根平移不能直接放在一起作为球场站位。
+
+3. 保存结果的数值核验
+对每帧使用已保存的根旋转建立 Q_t=R_global,t R_camera,t^T，再通过对应顶点求 d_t，使 V_global,t≈Q_t V_camera,t+d_t。
+逐帧刚体拟合残差最大约 1e-6 模型 m，两空间 body_pose 完全相同，符合“同一帧是同一人体、仅根位姿不同”。
+但 Q_t 相对首帧的最大变化 near≈5.839°、far≈7.637°；若整段固定使用首帧 Q_0,d_0，最大顶点偏差 near≈0.595、far≈0.579 模型 m。这说明当前两组输出之间不满足一个精确的全时段固定变换，即使输入选了静态相机模式。
+d_t 本身的最大变化 near≈1.131、far≈1.902 模型 m，受旋转误差与人体距原点较远共同影响，不能解释为相机真实移动。
+quality/*_camera_to_saved_global_diagnostic_ONLY.npz 只记录上述“两个已保存结果之间的逐帧拟合关系”，不是相机外参，更不是球场标定结果。
+
+4. 建议的球场右手坐标系
+原点：近端左侧双打外角。X：指向近端右角；Y：指向远端底线；Z：向上；单位 m。
+已知独立 K/d 与米制场地控制点后，OpenCV 求得相机外参定义为：
+  X_cam = R_court_to_cam X_court + t_court_to_cam
+其中 R 是 det=+1 的正交矩阵。相机中心在球场系为：
+  C_court = -R_court_to_cam^T t_court_to_cam
+对 near/far 的每一个 Camera-frame 顶点使用同一组固定外参：
+  X_court = R_court_to_cam^T (X_cam - t_court_to_cam)
+齐次矩阵为：
+  T_court_to_cam = [ R, t ; 0 0 0, 1 ]
+  T_cam_to_court = [ R^T, -R^T t ; 0 0 0, 1 ]
+建议直接转换顶点与关节，这是最不易混淆 SMPL-X 根偏移的方式。不要再额外按人平移到原点或各自强行落地，否则会破坏共同相机关系。
+
+5. 若需要转换 SMPL-X 参数
+令 Q=R_court_to_cam^T、d=-Q t_court_to_cam，J0(beta) 为模型未施加根旋转时的 shaped pelvis 偏移。保持 body_pose 与 betas 不变：
+  R_root,court = Q R_root,cam
+  transl_court = Q (transl_cam + J0) + d - J0
+再将 R_root,court 转回 axis-angle。不要直接把 transl 当 pelvis 点来旋转而忽略 J0；应重新导出验证后的 Mesh 与直接变换顶点逐点比较。本阶段没有执行这项转换或生成球场 Mesh。
+
+6. 尺度歧义与可验证范围
+从二维透视看，同一相机中的三维点和深度整体缩放可保留投影。SMPL-X 人体尺寸/形状先验给出模型中的米制约定，但不提供当前两名运动员真实身高和绝对深度的测量。
+独立真实 K 可减少焦距与深度混淆；有真实尺寸的场地控制点可确定相机相对球场的米制位姿。它们仍不能自动证明单目预测的人体尺度和深度正确，尤其在人物形状/姿态存在误差时。
+要验证共同空间，应使用独立脚底接触点、人体尺度资料或额外三维观测，检查真实相对站位、地面高度和时间连续性。不能通过为每个人单独缩放/平移让其“贴地”后，再声称这是无额外拟合的 GVHMR 结果。
+平面 Homography 仅适用于 Z=0 的点；不能把身体所有顶点的二维投影通过 H^-1 变成完整三维人体，也不能把挥拍手腕当作地面点。
+
+7. 当前状态
+可以：共同 Camera-frame 下比较/显示两人；分析每人独立 global 运动；在独立标定准备好后应用同一固定 T_cam_to_court。
+尚不能：声称球场外参已知、以 global 当球场坐标、报告真实跳跃高度/速度、证明两人米制距离正确。
+OpenCV 外参定义参考：https://docs.opencv.org/4.x/d5/d1f/calib3d_solvePnP.html

@@ -1,0 +1,21 @@
+﻿{
+  "status": "PLANNED_NOT_RUN_BLOCKED_MISSING_INDEPENDENT_K",
+  "video_sha256": "e4b619304169c2db8249e18a830900be3db4585e7da2998ca2a426f8335361c4",
+  "original_frame_range_inclusive_zero_based": [368,431],
+  "frame_count":64,
+  "image_size":[1280,720],
+  "fps":30,
+  "track_ids":{"near":1,"far":2},
+  "A_K":[[1468.6047800548656,0,640],[0,1468.6047800548656,360],[0,0,1]],
+  "B_K":null,
+  "B_distortion":null,
+  "B_calibration_provenance":null,
+  "same_video_and_cache_hashes_required":true,
+  "same_model_source_weights_and_precision_required":true,
+  "independent_real_K_required_for_B":true,
+  "current_MonoTrack_candidate_allowed_as_B":false,
+  "common_verified_court_extrinsics_for_evaluation":true,
+  "separate_rectified_pair_required_if_video_domain_changes":true,
+  "original_results_overwrite_allowed":false,
+  "execution_authorized_in_this_phase":false
+}

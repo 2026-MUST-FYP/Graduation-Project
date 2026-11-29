@@ -1,0 +1,13 @@
+feature,world_X,world_Y,pixel_X,pixel_Y,world_Z,frame,nominal_pick_uncertainty_px
+doubles_UL,0.0,0.0,392,255,0.0,29,4.0
+doubles_UR,6.1,0.0,911,285,0.0,29,4.0
+doubles_LL,0.0,13.4,45,660,0.0,29,4.0
+doubles_LR,6.1,13.4,818,716,0.0,29,4.0
+far_short_left,0.0,4.72,300,363,0.0,29,4.0
+far_short_right,6.1,4.72,886,398,0.0,29,4.0
+near_short_left,0.0,8.68,201,480,0.0,29,4.0
+near_short_right,6.1,8.68,858,523,0.0,29,4.0
+left_pole_base,0.0,6.7,251,414,0.0,29,4.0
+right_pole_base,6.1,6.7,873,450,0.0,29,4.0
+far_baseline_center,3.05,0.0,650,270,0.0,29,4.0
+near_baseline_center,3.05,13.4,426,687,0.0,29,4.0

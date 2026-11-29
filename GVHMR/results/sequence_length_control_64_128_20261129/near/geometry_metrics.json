@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 17.31940547900004,
+  "peak_allocated_bytes": 85343744,
+  "peak_reserved_bytes": 88080384,
+  "vertices": 10475,
+  "faces": 20908,
+  "fixed_beta_note": "A-shaped B betas is post-hoc forward kinematics only; preserves A root and body poses including original shape-influenced IK, not a fixed-shape model inference."
+}

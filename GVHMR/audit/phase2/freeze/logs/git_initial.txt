@@ -1,0 +1,10 @@
+git rev-parse HEAD
+ee960bb6e2ea2d381aa97f08e9b71ef320b624b1
+
+git branch --show-current
+main
+
+git status --short
+
+git submodule status
+-c0c5a104c9c58663aa9be62c3f125d5b52874f3e third-party/DPVO

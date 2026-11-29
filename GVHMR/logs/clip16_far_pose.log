@@ -1,0 +1,35 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-X', 'utf8', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'pose', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16', '--player', 'far', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+ViTPose:   0%|          | 0/16 [00:00<?, ?it/s]ViTPose:   6%|▋         | 1/16 [00:00<00:12,  1.19it/s]ViTPose:  12%|█▎        | 2/16 [00:01<00:07,  1.82it/s]ViTPose:  19%|█▉        | 3/16 [00:01<00:05,  2.18it/s]ViTPose:  25%|██▌       | 4/16 [00:01<00:04,  2.41it/s]ViTPose:  31%|███▏      | 5/16 [00:02<00:04,  2.56it/s]ViTPose:  38%|███▊      | 6/16 [00:02<00:03,  2.66it/s]ViTPose:  44%|████▍     | 7/16 [00:02<00:03,  2.72it/s]ViTPose:  50%|█████     | 8/16 [00:03<00:02,  2.77it/s]ViTPose:  56%|█████▋    | 9/16 [00:03<00:02,  2.80it/s]ViTPose:  62%|██████▎   | 10/16 [00:03<00:02,  2.82it/s]ViTPose:  69%|██████▉   | 11/16 [00:04<00:01,  2.84it/s]ViTPose:  75%|███████▌  | 12/16 [00:04<00:01,  2.84it/s]ViTPose:  81%|████████▏ | 13/16 [00:05<00:01,  2.82it/s]ViTPose:  88%|████████▊ | 14/16 [00:05<00:00,  2.83it/s]ViTPose:  94%|█████████▍| 15/16 [00:05<00:00,  2.83it/s]ViTPose: 100%|██████████| 16/16 [00:06<00:00,  2.83it/s]ViTPose: 100%|██████████| 16/16 [00:06<00:00,  2.63it/s]
+{
+  "stage": "pose",
+  "player": "far",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 637208849,
+  "parameter_bytes": 2548835396,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "flip_test": true,
+  "output_shape": [
+    16,
+    17,
+    3
+  ],
+  "elapsed_seconds": 37.16524627300009,
+  "peak_allocated_bytes": 2674080256,
+  "peak_reserved_bytes": 2749366272,
+  "free_total_after": [
+    623640576,
+    4294639616
+  ]
+}

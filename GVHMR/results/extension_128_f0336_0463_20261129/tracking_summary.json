@@ -1,0 +1,79 @@
+{
+  "frame_count": 128,
+  "width": 1280,
+  "height": 720,
+  "selected_ids": {
+    "near": 1,
+    "far": 2
+  },
+  "selection_scores": {
+    "near": {
+      "1": 0.9296335130436891,
+      "2": 0.004749833479702049,
+      "3": 0.0,
+      "7": 0.0,
+      "5": 0.0,
+      "9": 0.0,
+      "8": 0.0,
+      "4": 0.0,
+      "6": 0.0,
+      "10": 0.0
+    },
+    "far": {
+      "1": 0.0043351549811209,
+      "2": 0.9209169596192097,
+      "3": 0.0,
+      "7": 0.0,
+      "5": 0.0,
+      "9": 0.0,
+      "8": 0.0,
+      "4": 0.0,
+      "6": 0.0,
+      "10": 0.0
+    }
+  },
+  "all_track_lengths": {
+    "1": 128,
+    "2": 128,
+    "3": 128,
+    "4": 128,
+    "5": 128,
+    "6": 128,
+    "7": 128,
+    "8": 128,
+    "9": 128,
+    "10": 19
+  },
+  "players": {
+    "near": {
+      "track_id": 1,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        163.93511962890625,
+        200.4442901611328,
+        242.27569580078125
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    },
+    "far": {
+      "track_id": 2,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        128.62173461914062,
+        150.30284881591797,
+        174.59915161132812
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    }
+  }
+}

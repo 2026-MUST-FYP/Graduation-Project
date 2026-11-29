@@ -1,0 +1,18 @@
+{
+  "windows_disks": {
+    "C:/": {
+      "total": 254820773888,
+      "used": 254820773888,
+      "free": 0
+    },
+    "D:/": {
+      "total": 377750548480,
+      "used": 290347515904,
+      "free": 87403032576
+    }
+  },
+  "df": "/bin/bash: line 1: /usr/bin/df: Input/output error\n",
+  "processes": "/bin/bash: line 1: /usr/bin/ps: Input/output error\n",
+  "mount": "/bin/bash: line 1: /usr/bin/findmnt: Input/output error\n",
+  "dmesg": "/bin/bash: line 1: /usr/bin/dmesg: Input/output error\n"
+}

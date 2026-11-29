@@ -1,0 +1,36 @@
+﻿{
+  "near": {
+    "global_root_step_median_p95_max": [
+      0.048934392628793635,
+      0.08154522607269162,
+      0.08458925874558955
+    ],
+    "global_root_max_step_frame_pair": [
+      415,
+      416
+    ],
+    "global_mean_vertex_step_median_p95_max": [
+      0.06093842497086403,
+      0.08356247396122328,
+      0.09585435807459483
+    ],
+    "beta_equals_camera": true
+  },
+  "far": {
+    "global_root_step_median_p95_max": [
+      0.03248278568624618,
+      0.07432423574349876,
+      0.0781016521607378
+    ],
+    "global_root_max_step_frame_pair": [
+      395,
+      396
+    ],
+    "global_mean_vertex_step_median_p95_max": [
+      0.03833136931247754,
+      0.08801647226075587,
+      0.09098767075120665
+    ],
+    "beta_equals_camera": true
+  }
+}

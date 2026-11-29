@@ -1,0 +1,41 @@
+{
+  "stage": "export",
+  "player": "far",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "vertex_count": 10475,
+  "face_count": 20908,
+  "frame_count": 64,
+  "body_pose_finite": true,
+  "betas_temporal_std_max": 4.76837158203125e-07,
+  "betas_range_max": 0.0,
+  "betas_note": "official network averages shape over sequence at inference",
+  "root_step_m_median_max": [
+    0.06467285007238388,
+    0.27352243661880493
+  ],
+  "reprojection_vs_ViTPose_not_ground_truth": {
+    "visible_joint_count": 1088,
+    "mean_px": 2.4474904537200928,
+    "median_px": 1.9758267402648926,
+    "p95_px": 6.594434642791735
+  },
+  "coordinate_frame": "incam: camera origin, x right, y down, z forward; global: per-track gravity/heading origin, NOT court coordinates",
+  "hand_face_note": "GVHMR estimates body pose/shape/root; detailed hands and facial motion use body-model defaults",
+  "elapsed_seconds": 31.802338352999982,
+  "peak_allocated_bytes": 89610752,
+  "peak_reserved_bytes": 115343360,
+  "free_total_after": [
+    3219914752,
+    4294639616
+  ]
+}

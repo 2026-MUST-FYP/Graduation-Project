@@ -1,0 +1,24 @@
+{
+  "stage": "predict",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_16_f0368_0383_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "error",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "error": "OverrideParseException('LexerNoViableAltException: output_root=/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16\\n                                              ^\\nSee https://hydra.cc/docs/1.2/advanced/override_grammar/basic for details')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py\", line 201, in main\n    elif args.stage=='predict': predict(args,metrics)\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 115, in decorate_context\n    return func(*args, **kwargs)\n  File \"/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py\", line 122, in predict\n    cfg=config(args); data=load_data_dict(cfg)\n  File \"/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR/tools/demo/staged_badminton.py\", line 90, in config\n    cfg=compose(config_name='demo',overrides=[f'video_name={args.player}',f'output_root={args.run_dir.as_posix()}','static_cam=true','preproc_batch_size=1','img_ds=1.0'])\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/compose.py\", line 34, in compose\n    cfg = gh.hydra.compose_config(\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/hydra.py\", line 594, in compose_config\n    cfg = self.config_loader.load_configuration(\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py\", line 142, in load_configuration\n    return self._load_configuration_impl(\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py\", line 244, in _load_configuration_impl\n    parsed_overrides, caching_repo = self._parse_overrides_and_create_caching_repo(\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py\", line 228, in _parse_overrides_and_create_caching_repo\n    parsed_overrides = parser.parse_overrides(overrides=overrides)\n  File \"/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/override_parser/overrides_parser.py\", line 96, in parse_overrides\n    raise OverrideParseException(\nhydra.errors.OverrideParseException: LexerNoViableAltException: output_root=/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip16\n                                              ^\nSee https://hydra.cc/docs/1.2/advanced/override_grammar/basic for details\n",
+  "elapsed_seconds": 8.063681607000035,
+  "peak_allocated_bytes": 0,
+  "peak_reserved_bytes": 0,
+  "free_total_after": [
+    3450601472,
+    4294639616
+  ]
+}

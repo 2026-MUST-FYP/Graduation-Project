@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/data/TrackNetV2/real_rally_work/real_rally_001/manifest.json",
+    "sha256": "35a5aa164e54f64110145c131f288f21aeeaf00ffb66da69d86d88e1c127dad0",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/manifest.json"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/data/TrackNetV2/real_rally_work/real_rally_001/court.out",
+    "sha256": "b593ef8ca5bf007fd69137cf760cdb4e1109cc8b09c11ac8dc7605fc95d0cb17",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/court.out"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/calibration_audit.json",
+    "sha256": "9337abd3b4a33b0bd994ee23ee27401bb74cabfe175f4b55532564ee6d8e6ab1",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/calibration_audit.json"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/calibration_candidates.npz",
+    "sha256": "b12748259d4030f352415af00bc3a2bea5c92b17a991e20abb4f026cd35026e1",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/calibration_candidates.npz"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/independent_visual_check_points.csv",
+    "sha256": "c0331c0fdb13e64b14329b2be578955bc110470cd1b0aca9b62a097f9af8b515",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/independent_visual_check_points.csv"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/heldout_calibration_errors.csv",
+    "sha256": "e5d1fbca9dfca2da0ebd6f817109292b776681bf5083880864a1b965298f8f43",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/heldout_calibration_errors.csv"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/pole_2px_sensitivity.csv",
+    "sha256": "9408babca55ab90a2cc5f164c3a0eb78293692fe929219918c3ad1940c4411f8",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/pole_2px_sensitivity.csv"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/REPORT.md",
+    "sha256": "16fc36d0c8b6b715c331fca24ba3582e479026da94fe4731fc7fd61e90e38ce4",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/REPORT.md"
+  },
+  {
+    "path": "/mnt/d/毕设/调研阶段/test_MonoTrack/monotrack/diagnostics/real_rally_001_calibration_time_validation/video_and_frame_index_audit.json",
+    "sha256": "adb32cc0cf1952d0798fc5abf084c26996c7999ee79e66b096ae1264164a1136",
+    "copied_to": "/mnt/d/毕设/调研阶段/splm/GVHMR/audit/phase2/camera/source_evidence/video_and_frame_index_audit.json"
+  }
+]

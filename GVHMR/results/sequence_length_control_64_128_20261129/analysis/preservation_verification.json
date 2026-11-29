@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "source_128_cache_files": [
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\near\\preprocess\\bbx.pt",
+      "expected_sha256": "280a453704f236f349883596878f72d3f531fb20792e7dcfe1cff110f672f05a",
+      "actual_sha256": "280a453704f236f349883596878f72d3f531fb20792e7dcfe1cff110f672f05a",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\near\\preprocess\\vitpose.pt",
+      "expected_sha256": "cbdec2c8509941c09a80ed19a26bce23ee2e046902fa0736093d6ab3d6fda9af",
+      "actual_sha256": "cbdec2c8509941c09a80ed19a26bce23ee2e046902fa0736093d6ab3d6fda9af",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\near\\preprocess\\vit_features.pt",
+      "expected_sha256": "43338f9df7b7e84817d68b4c2955c8b167c0033b452e4569cd0c13ccfc8e6602",
+      "actual_sha256": "43338f9df7b7e84817d68b4c2955c8b167c0033b452e4569cd0c13ccfc8e6602",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\near\\hmr4d_results.pt",
+      "expected_sha256": "6c71a75c04f10f93af62fac394c92486ddd2f8a0b68582dd57fb8b0d8d1a7dfd",
+      "actual_sha256": "6c71a75c04f10f93af62fac394c92486ddd2f8a0b68582dd57fb8b0d8d1a7dfd",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\far\\preprocess\\bbx.pt",
+      "expected_sha256": "d617c97ac7317e12a1ac66e514aa81e6a429cd9c5e4878f4bcde476292ff7637",
+      "actual_sha256": "d617c97ac7317e12a1ac66e514aa81e6a429cd9c5e4878f4bcde476292ff7637",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\far\\preprocess\\vitpose.pt",
+      "expected_sha256": "bab0be18568b4878e8e1563d84b6d48979d46b2943735cc16d3e34b9f031fc9b",
+      "actual_sha256": "bab0be18568b4878e8e1563d84b6d48979d46b2943735cc16d3e34b9f031fc9b",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\far\\preprocess\\vit_features.pt",
+      "expected_sha256": "5910be70f9b082a32882d0d08920b3c9e38d03ec964dd5ae911978938bb59713",
+      "actual_sha256": "5910be70f9b082a32882d0d08920b3c9e38d03ec964dd5ae911978938bb59713",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\extension_128_f0336_0463_20261129\\far\\hmr4d_results.pt",
+      "expected_sha256": "2935cf512fef44d39df8d06abfc69d1f1bd7372169eee87fff41b07ffcd2379f",
+      "actual_sha256": "2935cf512fef44d39df8d06abfc69d1f1bd7372169eee87fff41b07ffcd2379f",
+      "match": true
+    }
+  ],
+  "selected_old64_result_files": [
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\far\\hmr4d_results.pt",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\far\\meshes_smplx.npz",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\far\\smplx_params_incam.npz",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\near\\hmr4d_results.pt",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\near\\meshes_smplx.npz",
+      "match": true
+    },
+    {
+      "path": "D:\\毕设\\调研阶段\\splm\\GVHMR\\results\\clip64\\near\\smplx_params_incam.npz",
+      "match": true
+    }
+  ],
+  "changed": [],
+  "note": "selected 128 source cache and old 64 result hashes checked; no claim of rehashing every historical file after this run"
+}

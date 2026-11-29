@@ -1,0 +1,62 @@
+{
+  "near": {
+    "root_max_step_frame_pair": [
+      375,
+      376
+    ],
+    "root_max_step_xyz_model_m": [
+      -0.0033113807439804077,
+      -0.0521237850189209,
+      -0.18826770782470703
+    ],
+    "root_acceleration_max_at_frame": 377,
+    "max_edge_relative_change": {
+      "frame_pair": [
+        417,
+        418
+      ],
+      "vertex_ids": [
+        3509,
+        3510
+      ],
+      "before_model_m": 0.0010415716827736688,
+      "after_model_m": 0.0031142276698186743,
+      "absolute_change_model_m": 0.0020726559870450053,
+      "nearest_saved_body_joint_id": 1
+    },
+    "edge_absolute_change_p99_model_m": 0.0009853132618869713,
+    "edge_absolute_change_max_model_m": 0.007470710501069629,
+    "edge_relative_change_p99_when_previous_length_gt_5mm": 0.06868667832108205,
+    "pelvis_rest_offset_variation_model_m": 1.1920928955078125e-07
+  },
+  "far": {
+    "root_max_step_frame_pair": [
+      407,
+      408
+    ],
+    "root_max_step_xyz_model_m": [
+      0.03514432907104492,
+      -0.01753222942352295,
+      -0.2706880569458008
+    ],
+    "root_acceleration_max_at_frame": 409,
+    "max_edge_relative_change": {
+      "frame_pair": [
+        390,
+        391
+      ],
+      "vertex_ids": [
+        6912,
+        6913
+      ],
+      "before_model_m": 0.0007625781471274954,
+      "after_model_m": 0.0012597152544425846,
+      "absolute_change_model_m": 0.0004971371073150892,
+      "nearest_saved_body_joint_id": 17
+    },
+    "edge_absolute_change_p99_model_m": 0.0006302250322599588,
+    "edge_absolute_change_max_model_m": 0.006172320644124244,
+    "edge_relative_change_p99_when_previous_length_gt_5mm": 0.03746591239598853,
+    "pelvis_rest_offset_variation_model_m": 1.1920928955078125e-07
+  }
+}

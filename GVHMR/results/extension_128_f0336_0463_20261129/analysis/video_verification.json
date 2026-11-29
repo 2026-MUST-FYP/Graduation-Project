@@ -1,0 +1,44 @@
+{
+  "clip_128_fullscene_lossless.mp4": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  },
+  "two_players_camera_overlay.mp4": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  },
+  "two_players_camera_meshes.mp4": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  },
+  "original_vs_two_meshes.mp4": {
+    "width": 2560,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  },
+  "near/mesh_overlay.mp4": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  },
+  "far/mesh_overlay.mp4": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "decoded_frames": 128,
+    "pass": true
+  }
+}

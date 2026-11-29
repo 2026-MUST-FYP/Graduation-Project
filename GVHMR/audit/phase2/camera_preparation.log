@@ -1,0 +1,33 @@
+﻿{
+  "correspondences": 18,
+  "ground_fit_median_px": 1.231332011379311,
+  "ground_loo_median_px": 2.3306438929015494,
+  "true_K_found": false,
+  "no_PnP_run": true,
+  "frame_identity": [
+    {
+      "clip_frame": 0,
+      "original_frame": 368,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 2,
+      "original_frame": 370,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 32,
+      "original_frame": 400,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    },
+    {
+      "clip_frame": 63,
+      "original_frame": 431,
+      "decoded_BGR_max_abs_diff": 0,
+      "decoded_BGR_mean_abs_diff": 0.0
+    }
+  ]
+}

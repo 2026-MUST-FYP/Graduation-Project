@@ -1,0 +1,35 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-X', 'utf8', '-u', '-m', 'tools.demo.staged_badminton', '--stage', 'pose', '--video', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4', '--run-dir', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/clip64', '--player', 'far', '--prior', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/prior_bbox_and_blur.csv', '--intrinsics', '/mnt/d/毕设/调研阶段/splm/GVHMR/inputs/intrinsics_ESTIMATED_1280x720.json']
+ViTPose:   0%|          | 0/64 [00:00<?, ?it/s]ViTPose:   2%|▏         | 1/64 [00:00<00:54,  1.15it/s]ViTPose:   3%|▎         | 2/64 [00:01<00:34,  1.79it/s]ViTPose:   5%|▍         | 3/64 [00:01<00:27,  2.18it/s]ViTPose:   6%|▋         | 4/64 [00:01<00:24,  2.44it/s]ViTPose:   8%|▊         | 5/64 [00:02<00:22,  2.60it/s]ViTPose:   9%|▉         | 6/64 [00:02<00:21,  2.71it/s]ViTPose:  11%|█         | 7/64 [00:02<00:20,  2.79it/s]ViTPose:  12%|█▎        | 8/64 [00:03<00:19,  2.84it/s]ViTPose:  14%|█▍        | 9/64 [00:03<00:19,  2.88it/s]ViTPose:  16%|█▌        | 10/64 [00:03<00:18,  2.91it/s]ViTPose:  17%|█▋        | 11/64 [00:04<00:18,  2.91it/s]ViTPose:  19%|█▉        | 12/64 [00:04<00:18,  2.89it/s]ViTPose:  20%|██        | 13/64 [00:04<00:17,  2.87it/s]ViTPose:  22%|██▏       | 14/64 [00:05<00:17,  2.86it/s]ViTPose:  23%|██▎       | 15/64 [00:05<00:17,  2.85it/s]ViTPose:  25%|██▌       | 16/64 [00:06<00:16,  2.85it/s]ViTPose:  27%|██▋       | 17/64 [00:06<00:16,  2.85it/s]ViTPose:  28%|██▊       | 18/64 [00:06<00:16,  2.85it/s]ViTPose:  30%|██▉       | 19/64 [00:07<00:15,  2.85it/s]ViTPose:  31%|███▏      | 20/64 [00:07<00:15,  2.85it/s]ViTPose:  33%|███▎      | 21/64 [00:07<00:15,  2.84it/s]ViTPose:  34%|███▍      | 22/64 [00:08<00:14,  2.87it/s]ViTPose:  36%|███▌      | 23/64 [00:08<00:14,  2.90it/s]ViTPose:  38%|███▊      | 24/64 [00:08<00:13,  2.91it/s]ViTPose:  39%|███▉      | 25/64 [00:09<00:13,  2.92it/s]ViTPose:  41%|████      | 26/64 [00:09<00:12,  2.93it/s]ViTPose:  42%|████▏     | 27/64 [00:09<00:12,  2.92it/s]ViTPose:  44%|████▍     | 28/64 [00:10<00:12,  2.94it/s]ViTPose:  45%|████▌     | 29/64 [00:10<00:11,  2.94it/s]ViTPose:  47%|████▋     | 30/64 [00:10<00:11,  2.94it/s]ViTPose:  48%|████▊     | 31/64 [00:11<00:11,  2.95it/s]ViTPose:  50%|█████     | 32/64 [00:11<00:10,  2.95it/s]ViTPose:  52%|█████▏    | 33/64 [00:11<00:10,  2.95it/s]ViTPose:  53%|█████▎    | 34/64 [00:12<00:10,  2.91it/s]ViTPose:  55%|█████▍    | 35/64 [00:12<00:10,  2.89it/s]ViTPose:  56%|█████▋    | 36/64 [00:12<00:09,  2.88it/s]ViTPose:  58%|█████▊    | 37/64 [00:13<00:09,  2.87it/s]ViTPose:  59%|█████▉    | 38/64 [00:13<00:09,  2.86it/s]ViTPose:  61%|██████    | 39/64 [00:13<00:08,  2.85it/s]ViTPose:  62%|██████▎   | 40/64 [00:14<00:08,  2.84it/s]ViTPose:  64%|██████▍   | 41/64 [00:14<00:08,  2.84it/s]ViTPose:  66%|██████▌   | 42/64 [00:15<00:07,  2.83it/s]ViTPose:  67%|██████▋   | 43/64 [00:15<00:07,  2.83it/s]ViTPose:  69%|██████▉   | 44/64 [00:15<00:07,  2.84it/s]ViTPose:  70%|███████   | 45/64 [00:16<00:06,  2.85it/s]ViTPose:  72%|███████▏  | 46/64 [00:16<00:06,  2.87it/s]ViTPose:  73%|███████▎  | 47/64 [00:16<00:05,  2.88it/s]ViTPose:  75%|███████▌  | 48/64 [00:17<00:05,  2.88it/s]ViTPose:  77%|███████▋  | 49/64 [00:17<00:05,  2.89it/s]ViTPose:  78%|███████▊  | 50/64 [00:17<00:04,  2.90it/s]ViTPose:  80%|███████▉  | 51/64 [00:18<00:04,  2.90it/s]ViTPose:  81%|████████▏ | 52/64 [00:18<00:04,  2.90it/s]ViTPose:  83%|████████▎ | 53/64 [00:18<00:03,  2.91it/s]ViTPose:  84%|████████▍ | 54/64 [00:19<00:03,  2.91it/s]ViTPose:  86%|████████▌ | 55/64 [00:19<00:03,  2.91it/s]ViTPose:  88%|████████▊ | 56/64 [00:19<00:02,  2.91it/s]ViTPose:  89%|████████▉ | 57/64 [00:20<00:02,  2.90it/s]ViTPose:  91%|█████████ | 58/64 [00:20<00:02,  2.90it/s]ViTPose:  92%|█████████▏| 59/64 [00:20<00:01,  2.90it/s]ViTPose:  94%|█████████▍| 60/64 [00:21<00:01,  2.88it/s]ViTPose:  95%|█████████▌| 61/64 [00:21<00:01,  2.87it/s]ViTPose:  97%|█████████▋| 62/64 [00:21<00:00,  2.86it/s]ViTPose:  98%|█████████▊| 63/64 [00:22<00:00,  2.85it/s]ViTPose: 100%|██████████| 64/64 [00:22<00:00,  2.85it/s]ViTPose: 100%|██████████| 64/64 [00:22<00:00,  2.83it/s]
+{
+  "stage": "pose",
+  "player": "far",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/inputs/clip_64_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 637208849,
+  "parameter_bytes": 2548835396,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "flip_test": true,
+  "output_shape": [
+    64,
+    17,
+    3
+  ],
+  "elapsed_seconds": 57.442159171000014,
+  "peak_allocated_bytes": 2674080256,
+  "peak_reserved_bytes": 2749366272,
+  "free_total_after": [
+    623640576,
+    4294639616
+  ]
+}

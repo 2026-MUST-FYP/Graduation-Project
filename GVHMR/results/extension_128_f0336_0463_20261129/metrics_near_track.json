@@ -1,0 +1,59 @@
+{
+  "stage": "track",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/毕设/调研阶段/splm/GVHMR/results/extension_128_f0336_0463_20261129/clip_128_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 68229648,
+  "parameter_bytes": 272918592,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "selected_tracks": {
+    "near": {
+      "track_id": 1,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        163.93511962890625,
+        200.4442901611328,
+        242.27569580078125
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    },
+    "far": {
+      "track_id": 2,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        128.62173461914062,
+        150.30284881591797,
+        174.59915161132812
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    }
+  },
+  "elapsed_seconds": 35.601767288,
+  "peak_allocated_bytes": 567538176,
+  "peak_reserved_bytes": 618659840,
+  "free_total_after": [
+    2754347008,
+    4294639616
+  ]
+}

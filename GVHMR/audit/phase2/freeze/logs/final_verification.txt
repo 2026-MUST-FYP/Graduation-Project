@@ -1,0 +1,9 @@
+﻿Source patch verification:
+  git apply --reverse --check audit/source_changes.patch (absolute path, run in official checkout)
+  Exit code: 0. All tracked modifications and five new source/test files are represented.
+
+Combined rasterization:
+  First attempt emitted coarse bin overflow warnings; preserved in logs/diagnostic_combine64_raster_overflow.log.
+  Re-render with existing Renderer(bin_size=0) succeeded; final logs/combine64.log contains no overflow warning.
+  Single-player export logs had no rasterization overflow.
+  Final artifact_validation.json checks every OBJ and all output video dimensions/FPS/frame counts.

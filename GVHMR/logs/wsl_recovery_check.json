@@ -1,0 +1,19 @@
+{
+  "filesystem": {
+    "exit": 0,
+    "output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sdd       1007G   10G  946G   2% /\n/dev/sdd       1007G   10G  946G   2% /\n/dev/sdd       1007G   10G  946G   2% /\n"
+  },
+  "gpu": {
+    "exit": 0,
+    "output": "Sat Nov 28 09:48:22 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.102.01             Driver Version: 581.57         CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1650        On  |   00000000:01:00.0 Off |                  N/A |\n| N/A   61C    P0             16W /   50W |      13MiB /   4096MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A              37      G   /Xwayland                             N/A      |\n+-----------------------------------------------------------------------------------------+\n"
+  },
+  "python": {
+    "exit": 0,
+    "output": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]\ntest\n"
+  },
+  "pip": {
+    "exit": 1,
+    "output": "networkx 3.4.2 is not supported on this platform\nnvidia-cublas-cu12 12.1.3.1 is not supported on this platform\nnvidia-cuda-cupti-cu12 12.1.105 is not supported on this platform\nnvidia-cuda-nvrtc-cu12 12.1.105 is not supported on this platform\nnvidia-cuda-runtime-cu12 12.1.105 is not supported on this platform\nnvidia-cufft-cu12 11.0.2.54 is not supported on this platform\nnvidia-curand-cu12 10.3.2.106 is not supported on this platform\nnvidia-nccl-cu12 2.20.5 is not supported on this platform\nnvidia-nvjitlink-cu12 12.9.86 is not supported on this platform\nnvidia-nvtx-cu12 12.1.105 is not supported on this platform\nopencv-python 4.11.0.86 is not supported on this platform\noverrides 7.7.0 is not supported on this platform\npackaging 24.2 is not supported on this platform\npandocfilters 1.5.1 is not supported on this platform\nparso 0.8.7 is not supported on this platform\npathspec 1.1.1 is not supported on this platform\npexpect 4.9.0 is not supported on this platform\npillow 12.3.0 is not supported on this platform\nplatformdirs 4.12.4 is not supported on this platform\nportalocker 4.4.2 is not supported on this platform\nprometheus-client 0.26.0 is not supported on this platform\npropcache 0.5.4 is not supported on this platform\nprotobuf 7.36.2 is not supported on this platform\n"
+  },
+  "Ubuntu_base_path": "D:\\WSL\\Ubuntu-22.04"
+}

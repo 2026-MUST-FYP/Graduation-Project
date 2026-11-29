@@ -1,0 +1,50 @@
+[
+  {
+    "player": "near",
+    "stage": "pose",
+    "returncode": 0,
+    "subprocess_seconds": 106.86497429991141
+  },
+  {
+    "player": "near",
+    "stage": "features",
+    "returncode": 0,
+    "subprocess_seconds": 92.14988939999603
+  },
+  {
+    "player": "near",
+    "stage": "predict",
+    "returncode": 0,
+    "subprocess_seconds": 27.79707910004072
+  },
+  {
+    "player": "near",
+    "stage": "export",
+    "returncode": 0,
+    "subprocess_seconds": 88.76892019994557
+  },
+  {
+    "player": "far",
+    "stage": "pose",
+    "returncode": 0,
+    "subprocess_seconds": 91.64441410009749
+  },
+  {
+    "player": "far",
+    "stage": "features",
+    "returncode": 0,
+    "subprocess_seconds": 103.79877860005945
+  },
+  {
+    "player": "far",
+    "stage": "predict",
+    "returncode": 0,
+    "subprocess_seconds": 29.599050799850374
+  },
+  {
+    "player": "far",
+    "stage": "export",
+    "returncode": 0,
+    "subprocess_seconds": 89.99557489994913
+  }
+]

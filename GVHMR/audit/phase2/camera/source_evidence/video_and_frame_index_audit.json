@@ -1,0 +1,26 @@
+{
+  "video": {
+    "frames": 517,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720
+  },
+  "files": {
+    "trajectory.csv": {
+      "rows": 517,
+      "zero_based_contiguous": true
+    },
+    "hits.csv": {
+      "rows": 517,
+      "zero_based_contiguous": true
+    },
+    "rally_player_bottom.csv": {
+      "rows": 517,
+      "zero_based_contiguous": true
+    },
+    "rally_player_top.csv": {
+      "rows": 517,
+      "zero_based_contiguous": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+﻿wsl : /home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:212: UserWarning: register_new_r
+esolver() is deprecated and will be removed in a future release.
+所在位置 行:2 字符: 399
++ ... w($false)); wsl -d Ubuntu-22.04 --cd '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (/home/zp/gvhmr-...future release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolve
+r() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolve
+r() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py:291: FutureWarning: 
+Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the decla
+red type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+Saved four resolved configs and installed tracker defaults; no model instantiated.

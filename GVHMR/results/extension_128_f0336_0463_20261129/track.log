@@ -1,0 +1,139 @@
+﻿wsl : 
+所在位置 行:3 字符: 1
++ wsl -d Ubuntu-22.04 --cd '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR' -- /home/z ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+YoloV8 Tracking:   0%|          | 0/128 [00:00<?, ?it/s]
+YoloV8 Tracking:   1%|          | 1/128 [00:01<03:26,  1.62s/it]
+YoloV8 Tracking:   2%|▏         | 2/128 [00:01<01:33,  1.34it/s]
+YoloV8 Tracking:   2%|▏         | 3/128 [00:01<00:56,  2.21it/s]
+YoloV8 Tracking:   3%|▎         | 4/128 [00:01<00:38,  3.18it/s]
+YoloV8 Tracking:   5%|▍         | 6/128 [00:02<00:24,  4.94it/s]
+YoloV8 Tracking:   5%|▌         | 7/128 [00:02<00:21,  5.67it/s]
+YoloV8 Tracking:   6%|▋         | 8/128 [00:02<00:19,  6.07it/s]
+YoloV8 Tracking:   7%|▋         | 9/128 [00:02<00:17,  6.74it/s]
+YoloV8 Tracking:   9%|▊         | 11/128 [00:02<00:14,  8.04it/s]
+YoloV8 Tracking:  10%|█         | 13/128 [00:02<00:13,  8.78it/s]
+YoloV8 Tracking:  12%|█▏        | 15/128 [00:03<00:11,  9.46it/s]
+YoloV8 Tracking:  13%|█▎        | 17/128 [00:03<00:11,  9.84it/s]
+YoloV8 Tracking:  15%|█▍        | 19/128 [00:03<00:10, 10.10it/s]
+YoloV8 Tracking:  16%|█▋        | 21/128 [00:03<00:10, 10.41it/s]
+YoloV8 Tracking:  18%|█▊        | 23/128 [00:03<00:09, 10.67it/s]
+YoloV8 Tracking:  20%|█▉        | 25/128 [00:04<00:09, 10.73it/s]
+YoloV8 Tracking:  21%|██        | 27/128 [00:04<00:09, 10.59it/s]
+YoloV8 Tracking:  23%|██▎       | 29/128 [00:04<00:09, 10.47it/s]
+YoloV8 Tracking:  24%|██▍       | 31/128 [00:04<00:09, 10.18it/s]
+YoloV8 Tracking:  26%|██▌       | 33/128 [00:04<00:09, 10.32it/s]
+YoloV8 Tracking:  27%|██▋       | 35/128 [00:04<00:09, 10.10it/s]
+YoloV8 Tracking:  29%|██▉       | 37/128 [00:05<00:09,  9.91it/s]
+YoloV8 Tracking:  30%|███       | 39/128 [00:05<00:08, 10.02it/s]
+YoloV8 Tracking:  32%|███▏      | 41/128 [00:05<00:08,  9.96it/s]
+YoloV8 Tracking:  33%|███▎      | 42/128 [00:05<00:08,  9.94it/s]
+YoloV8 Tracking:  34%|███▎      | 43/128 [00:05<00:08,  9.71it/s]
+YoloV8 Tracking:  35%|███▌      | 45/128 [00:06<00:08,  9.63it/s]
+YoloV8 Tracking:  36%|███▌      | 46/128 [00:06<00:08,  9.34it/s]
+YoloV8 Tracking:  37%|███▋      | 47/128 [00:06<00:08,  9.08it/s]
+YoloV8 Tracking:  38%|███▊      | 48/128 [00:06<00:09,  8.35it/s]
+YoloV8 Tracking:  38%|███▊      | 49/128 [00:06<00:09,  8.43it/s]
+YoloV8 Tracking:  39%|███▉      | 50/128 [00:06<00:09,  8.63it/s]
+YoloV8 Tracking:  40%|███▉      | 51/128 [00:06<00:08,  8.67it/s]
+YoloV8 Tracking:  41%|████▏     | 53/128 [00:06<00:07,  9.48it/s]
+YoloV8 Tracking:  43%|████▎     | 55/128 [00:07<00:07,  9.92it/s]
+YoloV8 Tracking:  45%|████▍     | 57/128 [00:07<00:06, 10.20it/s]
+YoloV8 Tracking:  46%|████▌     | 59/128 [00:07<00:06, 10.28it/s]
+YoloV8 Tracking:  48%|████▊     | 61/128 [00:07<00:06, 10.45it/s]
+YoloV8 Tracking:  49%|████▉     | 63/128 [00:07<00:06, 10.52it/s]
+YoloV8 Tracking:  51%|█████     | 65/128 [00:08<00:06, 10.41it/s]
+YoloV8 Tracking:  52%|█████▏    | 67/128 [00:08<00:05, 10.54it/s]
+YoloV8 Tracking:  54%|█████▍    | 69/128 [00:08<00:05, 10.59it/s]
+YoloV8 Tracking:  55%|█████▌    | 71/128 [00:08<00:05, 10.29it/s]
+YoloV8 Tracking:  57%|█████▋    | 73/128 [00:08<00:05, 10.39it/s]
+YoloV8 Tracking:  59%|█████▊    | 75/128 [00:09<00:05, 10.45it/s]
+YoloV8 Tracking:  60%|██████    | 77/128 [00:09<00:04, 10.55it/s]
+YoloV8 Tracking:  62%|██████▏   | 79/128 [00:09<00:04, 10.65it/s]
+YoloV8 Tracking:  63%|██████▎   | 81/128 [00:09<00:04, 10.65it/s]
+YoloV8 Tracking:  65%|██████▍   | 83/128 [00:09<00:04, 10.66it/s]
+YoloV8 Tracking:  66%|██████▋   | 85/128 [00:09<00:04, 10.70it/s]
+YoloV8 Tracking:  68%|██████▊   | 87/128 [00:10<00:03, 10.54it/s]
+YoloV8 Tracking:  70%|██████▉   | 89/128 [00:10<00:03, 10.48it/s]
+YoloV8 Tracking:  71%|███████   | 91/128 [00:10<00:03, 10.55it/s]
+YoloV8 Tracking:  73%|███████▎  | 93/128 [00:10<00:03, 10.73it/s]
+YoloV8 Tracking:  74%|███████▍  | 95/128 [00:10<00:03, 10.85it/s]
+YoloV8 Tracking:  76%|███████▌  | 97/128 [00:11<00:02, 10.73it/s]
+YoloV8 Tracking:  77%|███████▋  | 99/128 [00:11<00:02, 10.76it/s]
+YoloV8 Tracking:  79%|███████▉  | 101/128 [00:11<00:02, 11.01it/s]
+YoloV8 Tracking:  80%|████████  | 103/128 [00:11<00:02, 11.15it/s]
+YoloV8 Tracking:  82%|████████▏ | 105/128 [00:11<00:02, 11.39it/s]
+YoloV8 Tracking:  84%|████████▎ | 107/128 [00:11<00:01, 11.56it/s]
+YoloV8 Tracking:  85%|████████▌ | 109/128 [00:12<00:01, 11.63it/s]
+YoloV8 Tracking:  87%|████████▋ | 111/128 [00:12<00:01, 11.27it/s]
+YoloV8 Tracking:  88%|████████▊ | 113/128 [00:12<00:01, 10.95it/s]
+YoloV8 Tracking:  90%|████████▉ | 115/128 [00:12<00:01, 10.86it/s]
+YoloV8 Tracking:  91%|█████████▏| 117/128 [00:12<00:00, 11.06it/s]
+YoloV8 Tracking:  93%|█████████▎| 119/128 [00:13<00:00, 10.94it/s]
+YoloV8 Tracking:  95%|█████████▍| 121/128 [00:13<00:00, 10.21it/s]
+YoloV8 Tracking:  96%|█████████▌| 123/128 [00:13<00:00, 10.14it/s]
+YoloV8 Tracking:  98%|█████████▊| 125/128 [00:13<00:00, 10.30it/s]
+YoloV8 Tracking:  99%|█████████▉| 127/128 [00:13<00:00, 10.72it/s]
+YoloV8 Tracking: 100%|██████████| 128/128 [00:13<00:00,  9.18it/s]
+{
+  "stage": "track",
+  "player": "near",
+  "batch_size": 1,
+  "img_ds": 1.0,
+  "video": "/mnt/d/\u6bd5\u8bbe/\u8c03\u7814\u9636\u6bb5/splm/GVHMR/results/extension_128_f0336_0463_20261129/clip_128_fullscene_lossless.mp4",
+  "torch": "2.3.0+cu121",
+  "cuda_runtime": "12.1",
+  "status": "success",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "free_total_before": [
+    3450601472,
+    4294639616
+  ],
+  "parameter_count": 68229648,
+  "parameter_bytes": 272918592,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "selected_tracks": {
+    "near": {
+      "track_id": 1,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        163.93511962890625,
+        200.4442901611328,
+        242.27569580078125
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    },
+    "far": {
+      "track_id": 2,
+      "detected_frames": 128,
+      "missing_frames": [],
+      "longest_missing_run": 0,
+      "coverage": 1.0,
+      "raw_bbox_height_min_median_max": [
+        128.62173461914062,
+        150.30284881591797,
+        174.59915161132812
+      ],
+      "selected_id_changes": 0,
+      "identity_evidence": "single official tracker ID, matched to prior athlete boxes; requires visual review",
+      "smoothing": "official two moving averages, window 5"
+    }
+  },
+  "elapsed_seconds": 35.601767288,
+  "peak_allocated_bytes": 567538176,
+  "peak_reserved_bytes": 618659840,
+  "free_total_after": [
+    2754347008,
+    4294639616
+  ]
+}

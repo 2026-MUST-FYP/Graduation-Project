@@ -1,0 +1,3 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-B', '-X', 'utf8', '-u', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/sequence_length_control_64_128_20261129/export_control_geometry.py', 'near']
+near saving
+{"elapsed_seconds": 17.31940547900004, "peak_allocated_bytes": 85343744, "peak_reserved_bytes": 88080384, "vertices": 10475, "faces": 20908, "fixed_beta_note": "A-shaped B betas is post-hoc forward kinematics only; preserves A root and body poses including original shape-influenced IK, not a fixed-shape model inference."}

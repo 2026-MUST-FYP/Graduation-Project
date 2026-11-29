@@ -1,0 +1,148 @@
+{
+  "coordinate_definition": "Right handed: origin near-left doubles outer corner; X to near-right corner; Y toward far baseline; Z upward",
+  "dimensions_m": {
+    "doubles_width": 6.1,
+    "length": 13.4,
+    "singles_width": 5.18,
+    "line_width": 0.04,
+    "net_Y": 6.7,
+    "short_service_Y": [
+      4.72,
+      8.68
+    ],
+    "doubles_long_service_Y": [
+      0.76,
+      12.64
+    ],
+    "singles_side_X": [
+      0.46,
+      5.64
+    ],
+    "post_height": 1.55,
+    "net_center_height": 1.524
+  },
+  "nominal_lines_XY": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        13.4
+      ]
+    ],
+    [
+      [
+        0.46,
+        0
+      ],
+      [
+        0.46,
+        13.4
+      ]
+    ],
+    [
+      [
+        5.64,
+        0
+      ],
+      [
+        5.64,
+        13.4
+      ]
+    ],
+    [
+      [
+        6.1,
+        0
+      ],
+      [
+        6.1,
+        13.4
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        6.1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0.76
+      ],
+      [
+        6.1,
+        0.76
+      ]
+    ],
+    [
+      [
+        0,
+        4.72
+      ],
+      [
+        6.1,
+        4.72
+      ]
+    ],
+    [
+      [
+        0,
+        8.68
+      ],
+      [
+        6.1,
+        8.68
+      ]
+    ],
+    [
+      [
+        0,
+        12.64
+      ],
+      [
+        6.1,
+        12.64
+      ]
+    ],
+    [
+      [
+        0,
+        13.4
+      ],
+      [
+        6.1,
+        13.4
+      ]
+    ],
+    [
+      [
+        3.05,
+        0
+      ],
+      [
+        3.05,
+        4.72
+      ]
+    ],
+    [
+      [
+        3.05,
+        8.68
+      ],
+      [
+        3.05,
+        13.4
+      ]
+    ]
+  ],
+  "precision_note": "Nominal schematic positions; do not mix painted-line outer edges with centerlines. Existing +/-4px picks and line-edge conventions must be refined before metric calibration. BWF diagram has 40mm lines.",
+  "legacy_to_new_coordinates": "X_new=X_old; Y_new=13.4-Y_old; Z_new=Z_old. This is a change from legacy physical axis convention; do not insert a reflection matrix as a rotation into OpenCV."
+}

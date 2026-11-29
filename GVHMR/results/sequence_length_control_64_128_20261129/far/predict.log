@@ -1,0 +1,134 @@
+COMMAND ['wsl', '-d', 'Ubuntu-22.04', '--cd', '/mnt/d/毕设/调研阶段/splm/GVHMR/GVHMR', '--', '/home/zp/gvhmr-conda/envs/gvhmr/bin/python', '-B', '-X', 'utf8', '-u', '/mnt/d/毕设/调研阶段/splm/GVHMR/results/sequence_length_control_64_128_20261129/predict_control.py', 'far']
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:212: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/home/zp/gvhmr-conda/envs/gvhmr/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py:291: FutureWarning: Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the declared type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+[[36m11/29 00:49:37[0m][[32mINFO[0m] [EnDecoder] Use MM_V1_AMASS_LOCAL_BEDLAM_CAM for statistics![0m
+[[36m11/29 00:49:39[0m][[32mINFO[0m] [PL-Trainer] Loading ckpt type: inputs/checkpoints/gvhmr/gvhmr_siga24_release.ckpt[0m
+far B128 {'predict_seconds': 1.522780862000019, 'peak_allocated_bytes': 195444224, 'peak_reserved_bytes': 201326592}
+far A64 {'predict_seconds': 0.6900136990000192, 'peak_allocated_bytes': 193289728, 'peak_reserved_bytes': 201326592}
+far B128_repeat {'predict_seconds': 0.7315827550000051, 'peak_allocated_bytes': 195444224, 'peak_reserved_bytes': 201326592}
+{
+  "player": "far",
+  "torch": "2.3.0+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "same_model_instance": true,
+  "precision": "float32",
+  "avgbeta": true,
+  "static_cam": true,
+  "predict_order": [
+    "B128",
+    "A64",
+    "B128_repeat"
+  ],
+  "seed_each_call": 20261129,
+  "default_deterministic_algorithms": false,
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": false,
+  "matmul_allow_tf32": false,
+  "tolerance": {
+    "absolute": 1e-05,
+    "relative": 1e-05
+  },
+  "runs": {
+    "B128": {
+      "predict_seconds": 1.522780862000019,
+      "peak_allocated_bytes": 195444224,
+      "peak_reserved_bytes": 201326592
+    },
+    "A64": {
+      "predict_seconds": 0.6900136990000192,
+      "peak_allocated_bytes": 193289728,
+      "peak_reserved_bytes": 201326592
+    },
+    "B128_repeat": {
+      "predict_seconds": 0.7315827550000051,
+      "peak_allocated_bytes": 195444224,
+      "peak_reserved_bytes": 201326592
+    }
+  },
+  "B_repeat_vs_B": {
+    "incam.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    }
+  },
+  "B_vs_archived_128": {
+    "incam.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "incam.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.body_pose": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.betas": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.global_orient": {
+      "max_abs": 0.0,
+      "allclose": true
+    },
+    "global.transl": {
+      "max_abs": 0.0,
+      "allclose": true
+    }
+  },
+  "repeat_pass": true,
+  "archive_replay_pass": true
+}

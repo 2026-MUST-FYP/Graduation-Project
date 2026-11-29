@@ -1,0 +1,11 @@
+/GVHMR/GVHMR/inputs/checkpoints/
+/GVHMR/audit/phase2/freeze/working_source/
+/GVHMR/audit/phase2/freeze/inputs/
+/GVHMR/audit/phase2/freeze/results/
+/GVHMR/audit/phase2/freeze/official_base_commit.tar.gz
+/GVHMR/smoke16/
+/GVHMR/smoke16_full/
+/GVHMR/new_outputs/
+**/__pycache__/
+**/mpl_cache/
+*.download

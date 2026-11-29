@@ -1,0 +1,26 @@
+{
+  "source_video": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\raw\\Shuttlecock-Trajectory-Dataset\\Test\\match1\\video\\1_05_02.mp4",
+  "source_ball_csv": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\raw\\Shuttlecock-Trajectory-Dataset\\Test\\match1\\csv\\1_05_02_ball.csv",
+  "video_copied_to": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\video.mp4",
+  "fps": 30.0,
+  "video_metadata": {
+    "fps": 30.0,
+    "frame_count": 517,
+    "width": 1280,
+    "height": 720
+  },
+  "n_frames": 517,
+  "outputs": {
+    "trajectory": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\trajectory.csv",
+    "fps": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\fps.txt",
+    "hits": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\hits.csv",
+    "bottom_pose": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_bottom.csv",
+    "top_pose": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_top.csv",
+    "court_template": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\court.out.template.txt"
+  },
+  "manual_steps_remaining": [
+    "Create court.out with six x;y points",
+    "Fill hits.csv with true hit frames and player ids",
+    "Fill pose ankle coordinates at hit frames for bottom/top players"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "commit": "ee960bb6e2ea2d381aa97f08e9b71ef320b624b1",
+  "branch": "main",
+  "origin": "https://github.com/zju3dv/GVHMR.git",
+  "status": "M hmr4d/configs/demo.yaml\n M hmr4d/utils/geo/hmr_cam.py\n M hmr4d/utils/preproc/vitfeat_extractor.py\n M hmr4d/utils/preproc/vitpose.py\n M tools/demo/demo.py\n?? hmr4d/utils/geo/intrinsics_io.py\n?? tools/demo/combine_badminton.py\n?? tools/demo/staged_badminton.py\n?? tools/demo/test_intrinsics_adapter.py\n?? tools/demo/test_renderer_intrinsics.py",
+  "submodules": "-c0c5a104c9c58663aa9be62c3f125d5b52874f3e third-party/DPVO",
+  "license": "Zhejiang University educational/research/non-profit; modifications must be open-source and noncommercial; retain attribution"
+}

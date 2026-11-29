@@ -1,0 +1,26 @@
+{
+  "near": {
+    "incam": {
+      "count": 128,
+      "expected_names": true,
+      "bad": []
+    },
+    "global": {
+      "count": 128,
+      "expected_names": true,
+      "bad": []
+    }
+  },
+  "far": {
+    "incam": {
+      "count": 128,
+      "expected_names": true,
+      "bad": []
+    },
+    "global": {
+      "count": 128,
+      "expected_names": true,
+      "bad": []
+    }
+  }
+}
