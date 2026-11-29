@@ -1,0 +1,4418 @@
+{
+  "per_video": [
+    {
+      "video": "1_05_02.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_05_02.mp4",
+        "mode": "full",
+        "frames": 517,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.958853191494185,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 26.08265460000007,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 517,
+          "tp": 88,
+          "fp": 102,
+          "fn": 401,
+          "tn": 21,
+          "mislocalized_frames": 95,
+          "precision": 0.4631578947368421,
+          "recall": 0.17995910020449898,
+          "f1": 0.25920471281296026,
+          "mean_error_when_both_visible_px": 80.71536050756865,
+          "median_error_when_both_visible_px": 5.08475916004085,
+          "error_sample_count": 183
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 517,
+          "tp": 105,
+          "fp": 85,
+          "fn": 384,
+          "tn": 21,
+          "mislocalized_frames": 78,
+          "precision": 0.5526315789473685,
+          "recall": 0.2147239263803681,
+          "f1": 0.30927835051546393,
+          "mean_error_when_both_visible_px": 80.71536050756865,
+          "median_error_when_both_visible_px": 5.08475916004085,
+          "error_sample_count": 183
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 517,
+          "tp": 107,
+          "fp": 83,
+          "fn": 382,
+          "tn": 21,
+          "mislocalized_frames": 76,
+          "precision": 0.5631578947368421,
+          "recall": 0.21881390593047034,
+          "f1": 0.31516936671575846,
+          "mean_error_when_both_visible_px": 80.71536050756865,
+          "median_error_when_both_visible_px": 5.08475916004085,
+          "error_sample_count": 183
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 489,
+        "inside_used_roi": 489
+      }
+    },
+    {
+      "video": "1_05_02.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_05_02.mp4",
+        "mode": "roi",
+        "frames": 517,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.665981431330145,
+        "mean_crop_area_fraction": 0.7635933806146573,
+        "wall_seconds": 25.942676799999845,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 517,
+          "tp": 138,
+          "fp": 92,
+          "fn": 351,
+          "tn": 23,
+          "mislocalized_frames": 87,
+          "precision": 0.6,
+          "recall": 0.2822085889570552,
+          "f1": 0.38386648122392214,
+          "mean_error_when_both_visible_px": 52.45353973358736,
+          "median_error_when_both_visible_px": 3.222913882043314,
+          "error_sample_count": 225
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 517,
+          "tp": 156,
+          "fp": 74,
+          "fn": 333,
+          "tn": 23,
+          "mislocalized_frames": 69,
+          "precision": 0.6782608695652174,
+          "recall": 0.31901840490797545,
+          "f1": 0.4339360222531293,
+          "mean_error_when_both_visible_px": 52.45353973358736,
+          "median_error_when_both_visible_px": 3.222913882043314,
+          "error_sample_count": 225
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 517,
+          "tp": 159,
+          "fp": 71,
+          "fn": 330,
+          "tn": 23,
+          "mislocalized_frames": 66,
+          "precision": 0.691304347826087,
+          "recall": 0.32515337423312884,
+          "f1": 0.4422809457579972,
+          "mean_error_when_both_visible_px": 52.45353973358736,
+          "median_error_when_both_visible_px": 3.222913882043314,
+          "error_sample_count": 225
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 489,
+        "inside_used_roi": 482
+      }
+    },
+    {
+      "video": "1_05_03.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_05_03.mp4",
+        "mode": "full",
+        "frames": 395,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.021589367091444,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 18.663669700000128,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 395,
+          "tp": 37,
+          "fp": 69,
+          "fn": 277,
+          "tn": 74,
+          "mislocalized_frames": 62,
+          "precision": 0.3490566037735849,
+          "recall": 0.1178343949044586,
+          "f1": 0.1761904761904762,
+          "mean_error_when_both_visible_px": 118.99799607133666,
+          "median_error_when_both_visible_px": 110.09895757666065,
+          "error_sample_count": 99
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 395,
+          "tp": 43,
+          "fp": 63,
+          "fn": 271,
+          "tn": 74,
+          "mislocalized_frames": 56,
+          "precision": 0.4056603773584906,
+          "recall": 0.13694267515923567,
+          "f1": 0.20476190476190476,
+          "mean_error_when_both_visible_px": 118.99799607133666,
+          "median_error_when_both_visible_px": 110.09895757666065,
+          "error_sample_count": 99
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 395,
+          "tp": 44,
+          "fp": 62,
+          "fn": 270,
+          "tn": 74,
+          "mislocalized_frames": 55,
+          "precision": 0.41509433962264153,
+          "recall": 0.14012738853503184,
+          "f1": 0.20952380952380953,
+          "mean_error_when_both_visible_px": 118.99799607133666,
+          "median_error_when_both_visible_px": 110.09895757666065,
+          "error_sample_count": 99
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 314,
+        "inside_used_roi": 314
+      }
+    },
+    {
+      "video": "1_05_03.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_05_03.mp4",
+        "mode": "roi",
+        "frames": 395,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 48.4829248101223,
+        "mean_crop_area_fraction": 0.8270042194092827,
+        "wall_seconds": 19.633141500000193,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 395,
+          "tp": 56,
+          "fp": 73,
+          "fn": 258,
+          "tn": 68,
+          "mislocalized_frames": 60,
+          "precision": 0.43410852713178294,
+          "recall": 0.17834394904458598,
+          "f1": 0.2528216704288939,
+          "mean_error_when_both_visible_px": 110.49229190729662,
+          "median_error_when_both_visible_px": 5.76657857181851,
+          "error_sample_count": 116
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 395,
+          "tp": 65,
+          "fp": 64,
+          "fn": 249,
+          "tn": 68,
+          "mislocalized_frames": 51,
+          "precision": 0.5038759689922481,
+          "recall": 0.2070063694267516,
+          "f1": 0.29345372460496616,
+          "mean_error_when_both_visible_px": 110.49229190729662,
+          "median_error_when_both_visible_px": 5.76657857181851,
+          "error_sample_count": 116
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 395,
+          "tp": 66,
+          "fp": 63,
+          "fn": 248,
+          "tn": 68,
+          "mislocalized_frames": 50,
+          "precision": 0.5116279069767442,
+          "recall": 0.21019108280254778,
+          "f1": 0.2979683972911964,
+          "mean_error_when_both_visible_px": 110.49229190729662,
+          "median_error_when_both_visible_px": 5.76657857181851,
+          "error_sample_count": 116
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 314,
+        "inside_used_roi": 306
+      }
+    },
+    {
+      "video": "1_06_03.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_06_03.mp4",
+        "mode": "full",
+        "frames": 349,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 48.59888510028854,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 17.39191679999999,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 349,
+          "tp": 63,
+          "fp": 76,
+          "fn": 265,
+          "tn": 18,
+          "mislocalized_frames": 73,
+          "precision": 0.45323741007194246,
+          "recall": 0.19207317073170732,
+          "f1": 0.2698072805139186,
+          "mean_error_when_both_visible_px": 87.64930304177129,
+          "median_error_when_both_visible_px": 6.106639856784998,
+          "error_sample_count": 136
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 349,
+          "tp": 76,
+          "fp": 63,
+          "fn": 252,
+          "tn": 18,
+          "mislocalized_frames": 60,
+          "precision": 0.5467625899280576,
+          "recall": 0.23170731707317074,
+          "f1": 0.32548179871520344,
+          "mean_error_when_both_visible_px": 87.64930304177129,
+          "median_error_when_both_visible_px": 6.106639856784998,
+          "error_sample_count": 136
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 349,
+          "tp": 77,
+          "fp": 62,
+          "fn": 251,
+          "tn": 18,
+          "mislocalized_frames": 59,
+          "precision": 0.5539568345323741,
+          "recall": 0.2347560975609756,
+          "f1": 0.3297644539614561,
+          "mean_error_when_both_visible_px": 87.64930304177129,
+          "median_error_when_both_visible_px": 6.106639856784998,
+          "error_sample_count": 136
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 328,
+        "inside_used_roi": 328
+      }
+    },
+    {
+      "video": "1_06_03.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_06_03.mp4",
+        "mode": "roi",
+        "frames": 349,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 49.050197421206775,
+        "mean_crop_area_fraction": 0.7516714422158549,
+        "wall_seconds": 17.553926100000126,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 349,
+          "tp": 99,
+          "fp": 62,
+          "fn": 229,
+          "tn": 19,
+          "mislocalized_frames": 60,
+          "precision": 0.6149068322981367,
+          "recall": 0.3018292682926829,
+          "f1": 0.4049079754601227,
+          "mean_error_when_both_visible_px": 59.79963281297863,
+          "median_error_when_both_visible_px": 2.9318180932723092,
+          "error_sample_count": 159
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 349,
+          "tp": 113,
+          "fp": 48,
+          "fn": 215,
+          "tn": 19,
+          "mislocalized_frames": 46,
+          "precision": 0.7018633540372671,
+          "recall": 0.3445121951219512,
+          "f1": 0.4621676891615542,
+          "mean_error_when_both_visible_px": 59.79963281297863,
+          "median_error_when_both_visible_px": 2.9318180932723092,
+          "error_sample_count": 159
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 349,
+          "tp": 114,
+          "fp": 47,
+          "fn": 214,
+          "tn": 19,
+          "mislocalized_frames": 45,
+          "precision": 0.7080745341614907,
+          "recall": 0.3475609756097561,
+          "f1": 0.4662576687116564,
+          "mean_error_when_both_visible_px": 59.79963281297863,
+          "median_error_when_both_visible_px": 2.9318180932723092,
+          "error_sample_count": 159
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 328,
+        "inside_used_roi": 320
+      }
+    },
+    {
+      "video": "1_07_03.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_07_03.mp4",
+        "mode": "full",
+        "frames": 687,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 48.670667103344705,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 34.27167250000002,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 687,
+          "tp": 75,
+          "fp": 162,
+          "fn": 534,
+          "tn": 61,
+          "mislocalized_frames": 145,
+          "precision": 0.31645569620253167,
+          "recall": 0.12315270935960591,
+          "f1": 0.1773049645390071,
+          "mean_error_when_both_visible_px": 105.0640107551785,
+          "median_error_when_both_visible_px": 98.79183763758581,
+          "error_sample_count": 220
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 687,
+          "tp": 88,
+          "fp": 149,
+          "fn": 521,
+          "tn": 61,
+          "mislocalized_frames": 132,
+          "precision": 0.37130801687763715,
+          "recall": 0.1444991789819376,
+          "f1": 0.20803782505910165,
+          "mean_error_when_both_visible_px": 105.0640107551785,
+          "median_error_when_both_visible_px": 98.79183763758581,
+          "error_sample_count": 220
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 687,
+          "tp": 89,
+          "fp": 148,
+          "fn": 520,
+          "tn": 61,
+          "mislocalized_frames": 131,
+          "precision": 0.3755274261603376,
+          "recall": 0.14614121510673234,
+          "f1": 0.21040189125295508,
+          "mean_error_when_both_visible_px": 105.0640107551785,
+          "median_error_when_both_visible_px": 98.79183763758581,
+          "error_sample_count": 220
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 609,
+        "inside_used_roi": 609
+      }
+    },
+    {
+      "video": "1_07_03.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_07_03.mp4",
+        "mode": "roi",
+        "frames": 687,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 48.64192925764572,
+        "mean_crop_area_fraction": 0.7929807536794438,
+        "wall_seconds": 34.247405899999876,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 687,
+          "tp": 124,
+          "fp": 142,
+          "fn": 485,
+          "tn": 58,
+          "mislocalized_frames": 122,
+          "precision": 0.46616541353383456,
+          "recall": 0.20361247947454844,
+          "f1": 0.2834285714285714,
+          "mean_error_when_both_visible_px": 72.78408427232749,
+          "median_error_when_both_visible_px": 4.893193115360126,
+          "error_sample_count": 246
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 687,
+          "tp": 142,
+          "fp": 124,
+          "fn": 467,
+          "tn": 58,
+          "mislocalized_frames": 104,
+          "precision": 0.5338345864661654,
+          "recall": 0.23316912972085385,
+          "f1": 0.32457142857142857,
+          "mean_error_when_both_visible_px": 72.78408427232749,
+          "median_error_when_both_visible_px": 4.893193115360126,
+          "error_sample_count": 246
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 687,
+          "tp": 142,
+          "fp": 124,
+          "fn": 467,
+          "tn": 58,
+          "mislocalized_frames": 104,
+          "precision": 0.5338345864661654,
+          "recall": 0.23316912972085385,
+          "f1": 0.32457142857142857,
+          "mean_error_when_both_visible_px": 72.78408427232749,
+          "median_error_when_both_visible_px": 4.893193115360126,
+          "error_sample_count": 246
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 609,
+        "inside_used_roi": 606
+      }
+    },
+    {
+      "video": "1_07_04.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_07_04.mp4",
+        "mode": "full",
+        "frames": 215,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 49.0118711627876,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 10.812213500000098,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 215,
+          "tp": 9,
+          "fp": 33,
+          "fn": 96,
+          "tn": 104,
+          "mislocalized_frames": 27,
+          "precision": 0.21428571428571427,
+          "recall": 0.08571428571428572,
+          "f1": 0.12244897959183673,
+          "mean_error_when_both_visible_px": 156.42827355936473,
+          "median_error_when_both_visible_px": 122.66299826253065,
+          "error_sample_count": 36
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 215,
+          "tp": 9,
+          "fp": 33,
+          "fn": 96,
+          "tn": 104,
+          "mislocalized_frames": 27,
+          "precision": 0.21428571428571427,
+          "recall": 0.08571428571428572,
+          "f1": 0.12244897959183673,
+          "mean_error_when_both_visible_px": 156.42827355936473,
+          "median_error_when_both_visible_px": 122.66299826253065,
+          "error_sample_count": 36
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 215,
+          "tp": 10,
+          "fp": 32,
+          "fn": 95,
+          "tn": 104,
+          "mislocalized_frames": 26,
+          "precision": 0.23809523809523808,
+          "recall": 0.09523809523809523,
+          "f1": 0.1360544217687075,
+          "mean_error_when_both_visible_px": 156.42827355936473,
+          "median_error_when_both_visible_px": 122.66299826253065,
+          "error_sample_count": 36
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 105,
+        "inside_used_roi": 105
+      }
+    },
+    {
+      "video": "1_07_04.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_07_04.mp4",
+        "mode": "roi",
+        "frames": 215,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 48.865619069753194,
+        "mean_crop_area_fraction": 0.8733850129198966,
+        "wall_seconds": 10.780041799999935,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 215,
+          "tp": 25,
+          "fp": 28,
+          "fn": 80,
+          "tn": 100,
+          "mislocalized_frames": 18,
+          "precision": 0.4716981132075472,
+          "recall": 0.23809523809523808,
+          "f1": 0.31645569620253167,
+          "mean_error_when_both_visible_px": 65.56117290837548,
+          "median_error_when_both_visible_px": 3.6920137107410236,
+          "error_sample_count": 43
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 215,
+          "tp": 26,
+          "fp": 27,
+          "fn": 79,
+          "tn": 100,
+          "mislocalized_frames": 17,
+          "precision": 0.49056603773584906,
+          "recall": 0.24761904761904763,
+          "f1": 0.3291139240506329,
+          "mean_error_when_both_visible_px": 65.56117290837548,
+          "median_error_when_both_visible_px": 3.6920137107410236,
+          "error_sample_count": 43
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 215,
+          "tp": 27,
+          "fp": 26,
+          "fn": 78,
+          "tn": 100,
+          "mislocalized_frames": 16,
+          "precision": 0.5094339622641509,
+          "recall": 0.2571428571428571,
+          "f1": 0.34177215189873417,
+          "mean_error_when_both_visible_px": 65.56117290837548,
+          "median_error_when_both_visible_px": 3.6920137107410236,
+          "error_sample_count": 43
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 105,
+        "inside_used_roi": 105
+      }
+    },
+    {
+      "video": "1_07_06.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_07_06.mp4",
+        "mode": "full",
+        "frames": 343,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.00720903789783,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 16.546573900000112,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 343,
+          "tp": 59,
+          "fp": 62,
+          "fn": 250,
+          "tn": 33,
+          "mislocalized_frames": 61,
+          "precision": 0.48760330578512395,
+          "recall": 0.19093851132686085,
+          "f1": 0.2744186046511628,
+          "mean_error_when_both_visible_px": 68.21878383413582,
+          "median_error_when_both_visible_px": 5.151627186999555,
+          "error_sample_count": 120
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 343,
+          "tp": 76,
+          "fp": 45,
+          "fn": 233,
+          "tn": 33,
+          "mislocalized_frames": 44,
+          "precision": 0.628099173553719,
+          "recall": 0.2459546925566343,
+          "f1": 0.35348837209302325,
+          "mean_error_when_both_visible_px": 68.21878383413582,
+          "median_error_when_both_visible_px": 5.151627186999555,
+          "error_sample_count": 120
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 343,
+          "tp": 77,
+          "fp": 44,
+          "fn": 232,
+          "tn": 33,
+          "mislocalized_frames": 43,
+          "precision": 0.6363636363636364,
+          "recall": 0.24919093851132687,
+          "f1": 0.3581395348837209,
+          "mean_error_when_both_visible_px": 68.21878383413582,
+          "median_error_when_both_visible_px": 5.151627186999555,
+          "error_sample_count": 120
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 309,
+        "inside_used_roi": 309
+      }
+    },
+    {
+      "video": "1_07_06.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_07_06.mp4",
+        "mode": "roi",
+        "frames": 343,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.39150262390994,
+        "mean_crop_area_fraction": 0.7926789763524458,
+        "wall_seconds": 16.336088400000108,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 343,
+          "tp": 73,
+          "fp": 58,
+          "fn": 236,
+          "tn": 31,
+          "mislocalized_frames": 55,
+          "precision": 0.5572519083969466,
+          "recall": 0.23624595469255663,
+          "f1": 0.33181818181818185,
+          "mean_error_when_both_visible_px": 63.55893692422825,
+          "median_error_when_both_visible_px": 3.6685944925499587,
+          "error_sample_count": 128
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 343,
+          "tp": 83,
+          "fp": 48,
+          "fn": 226,
+          "tn": 31,
+          "mislocalized_frames": 45,
+          "precision": 0.6335877862595419,
+          "recall": 0.2686084142394822,
+          "f1": 0.37727272727272726,
+          "mean_error_when_both_visible_px": 63.55893692422825,
+          "median_error_when_both_visible_px": 3.6685944925499587,
+          "error_sample_count": 128
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 343,
+          "tp": 85,
+          "fp": 46,
+          "fn": 224,
+          "tn": 31,
+          "mislocalized_frames": 43,
+          "precision": 0.648854961832061,
+          "recall": 0.2750809061488673,
+          "f1": 0.38636363636363635,
+          "mean_error_when_both_visible_px": 63.55893692422825,
+          "median_error_when_both_visible_px": 3.6685944925499587,
+          "error_sample_count": 128
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 309,
+        "inside_used_roi": 309
+      }
+    },
+    {
+      "video": "1_09_06.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_09_06.mp4",
+        "mode": "full",
+        "frames": 133,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.52860451128413,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 6.362661399999979,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 133,
+          "tp": 9,
+          "fp": 13,
+          "fn": 123,
+          "tn": 1,
+          "mislocalized_frames": 13,
+          "precision": 0.4090909090909091,
+          "recall": 0.06818181818181818,
+          "f1": 0.11688311688311688,
+          "mean_error_when_both_visible_px": 188.58289928786198,
+          "median_error_when_both_visible_px": 35.21257749777697,
+          "error_sample_count": 22
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 133,
+          "tp": 11,
+          "fp": 11,
+          "fn": 121,
+          "tn": 1,
+          "mislocalized_frames": 11,
+          "precision": 0.5,
+          "recall": 0.08333333333333333,
+          "f1": 0.14285714285714285,
+          "mean_error_when_both_visible_px": 188.58289928786198,
+          "median_error_when_both_visible_px": 35.21257749777697,
+          "error_sample_count": 22
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 133,
+          "tp": 11,
+          "fp": 11,
+          "fn": 121,
+          "tn": 1,
+          "mislocalized_frames": 11,
+          "precision": 0.5,
+          "recall": 0.08333333333333333,
+          "f1": 0.14285714285714285,
+          "mean_error_when_both_visible_px": 188.58289928786198,
+          "median_error_when_both_visible_px": 35.21257749777697,
+          "error_sample_count": 22
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 132,
+        "inside_used_roi": 132
+      }
+    },
+    {
+      "video": "1_09_06.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_09_06.mp4",
+        "mode": "roi",
+        "frames": 133,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.80365639096533,
+        "mean_crop_area_fraction": 0.8913951545530493,
+        "wall_seconds": 6.402189099999987,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 133,
+          "tp": 15,
+          "fp": 12,
+          "fn": 117,
+          "tn": 1,
+          "mislocalized_frames": 12,
+          "precision": 0.5555555555555556,
+          "recall": 0.11363636363636363,
+          "f1": 0.18867924528301888,
+          "mean_error_when_both_visible_px": 118.5796566470902,
+          "median_error_when_both_visible_px": 3.5217969659668493,
+          "error_sample_count": 27
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 133,
+          "tp": 18,
+          "fp": 9,
+          "fn": 114,
+          "tn": 1,
+          "mislocalized_frames": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.13636363636363635,
+          "f1": 0.22641509433962265,
+          "mean_error_when_both_visible_px": 118.5796566470902,
+          "median_error_when_both_visible_px": 3.5217969659668493,
+          "error_sample_count": 27
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 133,
+          "tp": 18,
+          "fp": 9,
+          "fn": 114,
+          "tn": 1,
+          "mislocalized_frames": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.13636363636363635,
+          "f1": 0.22641509433962265,
+          "mean_error_when_both_visible_px": 118.5796566470902,
+          "median_error_when_both_visible_px": 3.5217969659668493,
+          "error_sample_count": 27
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 132,
+        "inside_used_roi": 126
+      }
+    },
+    {
+      "video": "1_09_07.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_09_07.mp4",
+        "mode": "full",
+        "frames": 681,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.991587077820945,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 32.828237700000045,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 681,
+          "tp": 93,
+          "fp": 104,
+          "fn": 486,
+          "tn": 94,
+          "mislocalized_frames": 96,
+          "precision": 0.4720812182741117,
+          "recall": 0.16062176165803108,
+          "f1": 0.23969072164948454,
+          "mean_error_when_both_visible_px": 75.36209013342078,
+          "median_error_when_both_visible_px": 5.122356358805764,
+          "error_sample_count": 189
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 681,
+          "tp": 114,
+          "fp": 83,
+          "fn": 465,
+          "tn": 94,
+          "mislocalized_frames": 75,
+          "precision": 0.5786802030456852,
+          "recall": 0.19689119170984457,
+          "f1": 0.29381443298969073,
+          "mean_error_when_both_visible_px": 75.36209013342078,
+          "median_error_when_both_visible_px": 5.122356358805764,
+          "error_sample_count": 189
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 681,
+          "tp": 116,
+          "fp": 81,
+          "fn": 463,
+          "tn": 94,
+          "mislocalized_frames": 73,
+          "precision": 0.5888324873096447,
+          "recall": 0.2003454231433506,
+          "f1": 0.29896907216494845,
+          "mean_error_when_both_visible_px": 75.36209013342078,
+          "median_error_when_both_visible_px": 5.122356358805764,
+          "error_sample_count": 189
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 579,
+        "inside_used_roi": 579
+      }
+    },
+    {
+      "video": "1_09_07.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_09_07.mp4",
+        "mode": "roi",
+        "frames": 681,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.267008223205224,
+        "mean_crop_area_fraction": 0.8091042584434655,
+        "wall_seconds": 32.33633499999996,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 681,
+          "tp": 147,
+          "fp": 98,
+          "fn": 432,
+          "tn": 94,
+          "mislocalized_frames": 90,
+          "precision": 0.6,
+          "recall": 0.2538860103626943,
+          "f1": 0.3567961165048544,
+          "mean_error_when_both_visible_px": 57.182658821085724,
+          "median_error_when_both_visible_px": 3.7267530251878034,
+          "error_sample_count": 237
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 681,
+          "tp": 167,
+          "fp": 78,
+          "fn": 412,
+          "tn": 94,
+          "mislocalized_frames": 70,
+          "precision": 0.6816326530612244,
+          "recall": 0.28842832469775476,
+          "f1": 0.4053398058252427,
+          "mean_error_when_both_visible_px": 57.182658821085724,
+          "median_error_when_both_visible_px": 3.7267530251878034,
+          "error_sample_count": 237
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 681,
+          "tp": 168,
+          "fp": 77,
+          "fn": 411,
+          "tn": 94,
+          "mislocalized_frames": 69,
+          "precision": 0.6857142857142857,
+          "recall": 0.29015544041450775,
+          "f1": 0.4077669902912621,
+          "mean_error_when_both_visible_px": 57.182658821085724,
+          "median_error_when_both_visible_px": 3.7267530251878034,
+          "error_sample_count": 237
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 579,
+        "inside_used_roi": 575
+      }
+    },
+    {
+      "video": "2_02_07.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "2_02_07.mp4",
+        "mode": "full",
+        "frames": 155,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.81391677419279,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 7.458197800000107,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 155,
+          "tp": 21,
+          "fp": 21,
+          "fn": 129,
+          "tn": 5,
+          "mislocalized_frames": 21,
+          "precision": 0.5,
+          "recall": 0.14,
+          "f1": 0.21875,
+          "mean_error_when_both_visible_px": 87.96405078956516,
+          "median_error_when_both_visible_px": 5.917456942250341,
+          "error_sample_count": 42
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 155,
+          "tp": 22,
+          "fp": 20,
+          "fn": 128,
+          "tn": 5,
+          "mislocalized_frames": 20,
+          "precision": 0.5238095238095238,
+          "recall": 0.14666666666666667,
+          "f1": 0.22916666666666666,
+          "mean_error_when_both_visible_px": 87.96405078956516,
+          "median_error_when_both_visible_px": 5.917456942250341,
+          "error_sample_count": 42
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 155,
+          "tp": 22,
+          "fp": 20,
+          "fn": 128,
+          "tn": 5,
+          "mislocalized_frames": 20,
+          "precision": 0.5238095238095238,
+          "recall": 0.14666666666666667,
+          "f1": 0.22916666666666666,
+          "mean_error_when_both_visible_px": 87.96405078956516,
+          "median_error_when_both_visible_px": 5.917456942250341,
+          "error_sample_count": 42
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 150,
+        "inside_used_roi": 150
+      }
+    },
+    {
+      "video": "2_02_07.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "2_02_07.mp4",
+        "mode": "roi",
+        "frames": 155,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.68082774192924,
+        "mean_crop_area_fraction": 0.8207885304659499,
+        "wall_seconds": 7.4385586000000785,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 155,
+          "tp": 30,
+          "fp": 21,
+          "fn": 120,
+          "tn": 5,
+          "mislocalized_frames": 21,
+          "precision": 0.5882352941176471,
+          "recall": 0.2,
+          "f1": 0.29850746268656714,
+          "mean_error_when_both_visible_px": 66.90888110943978,
+          "median_error_when_both_visible_px": 3.3797355286075224,
+          "error_sample_count": 51
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 155,
+          "tp": 31,
+          "fp": 20,
+          "fn": 119,
+          "tn": 5,
+          "mislocalized_frames": 20,
+          "precision": 0.6078431372549019,
+          "recall": 0.20666666666666667,
+          "f1": 0.30845771144278605,
+          "mean_error_when_both_visible_px": 66.90888110943978,
+          "median_error_when_both_visible_px": 3.3797355286075224,
+          "error_sample_count": 51
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 155,
+          "tp": 31,
+          "fp": 20,
+          "fn": 119,
+          "tn": 5,
+          "mislocalized_frames": 20,
+          "precision": 0.6078431372549019,
+          "recall": 0.20666666666666667,
+          "f1": 0.30845771144278605,
+          "mean_error_when_both_visible_px": 66.90888110943978,
+          "median_error_when_both_visible_px": 3.3797355286075224,
+          "error_sample_count": 51
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 150,
+        "inside_used_roi": 148
+      }
+    },
+    {
+      "video": "2_03_08.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "2_03_08.mp4",
+        "mode": "full",
+        "frames": 146,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.11171164382611,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 7.079373000000032,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 146,
+          "tp": 14,
+          "fp": 27,
+          "fn": 93,
+          "tn": 29,
+          "mislocalized_frames": 17,
+          "precision": 0.34146341463414637,
+          "recall": 0.1308411214953271,
+          "f1": 0.1891891891891892,
+          "mean_error_when_both_visible_px": 56.67293585462426,
+          "median_error_when_both_visible_px": 6.301620536584711,
+          "error_sample_count": 31
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 146,
+          "tp": 17,
+          "fp": 24,
+          "fn": 90,
+          "tn": 29,
+          "mislocalized_frames": 14,
+          "precision": 0.4146341463414634,
+          "recall": 0.1588785046728972,
+          "f1": 0.22972972972972974,
+          "mean_error_when_both_visible_px": 56.67293585462426,
+          "median_error_when_both_visible_px": 6.301620536584711,
+          "error_sample_count": 31
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 146,
+          "tp": 19,
+          "fp": 22,
+          "fn": 88,
+          "tn": 29,
+          "mislocalized_frames": 12,
+          "precision": 0.4634146341463415,
+          "recall": 0.17757009345794392,
+          "f1": 0.25675675675675674,
+          "mean_error_when_both_visible_px": 56.67293585462426,
+          "median_error_when_both_visible_px": 6.301620536584711,
+          "error_sample_count": 31
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 107,
+        "inside_used_roi": 107
+      }
+    },
+    {
+      "video": "2_03_08.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "2_03_08.mp4",
+        "mode": "roi",
+        "frames": 146,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.76582671233879,
+        "mean_crop_area_fraction": 0.8211567732115678,
+        "wall_seconds": 7.0206494000001385,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 146,
+          "tp": 25,
+          "fp": 25,
+          "fn": 82,
+          "tn": 30,
+          "mislocalized_frames": 16,
+          "precision": 0.5,
+          "recall": 0.2336448598130841,
+          "f1": 0.3184713375796178,
+          "mean_error_when_both_visible_px": 31.185823866191253,
+          "median_error_when_both_visible_px": 3.6565636804723716,
+          "error_sample_count": 41
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 146,
+          "tp": 30,
+          "fp": 20,
+          "fn": 77,
+          "tn": 30,
+          "mislocalized_frames": 11,
+          "precision": 0.6,
+          "recall": 0.2803738317757009,
+          "f1": 0.3821656050955414,
+          "mean_error_when_both_visible_px": 31.185823866191253,
+          "median_error_when_both_visible_px": 3.6565636804723716,
+          "error_sample_count": 41
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 146,
+          "tp": 32,
+          "fp": 18,
+          "fn": 75,
+          "tn": 30,
+          "mislocalized_frames": 9,
+          "precision": 0.64,
+          "recall": 0.29906542056074764,
+          "f1": 0.40764331210191085,
+          "mean_error_when_both_visible_px": 31.185823866191253,
+          "median_error_when_both_visible_px": 3.6565636804723716,
+          "error_sample_count": 41
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 107,
+        "inside_used_roi": 107
+      }
+    },
+    {
+      "video": "2_03_10.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "2_03_10.mp4",
+        "mode": "full",
+        "frames": 601,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.78620183028008,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 28.84606810000014,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 601,
+          "tp": 106,
+          "fp": 62,
+          "fn": 374,
+          "tn": 118,
+          "mislocalized_frames": 59,
+          "precision": 0.6309523809523809,
+          "recall": 0.22083333333333333,
+          "f1": 0.3271604938271605,
+          "mean_error_when_both_visible_px": 51.668628586330435,
+          "median_error_when_both_visible_px": 3.2845452010539997,
+          "error_sample_count": 165
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 601,
+          "tp": 123,
+          "fp": 45,
+          "fn": 357,
+          "tn": 118,
+          "mislocalized_frames": 42,
+          "precision": 0.7321428571428571,
+          "recall": 0.25625,
+          "f1": 0.37962962962962965,
+          "mean_error_when_both_visible_px": 51.668628586330435,
+          "median_error_when_both_visible_px": 3.2845452010539997,
+          "error_sample_count": 165
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 601,
+          "tp": 123,
+          "fp": 45,
+          "fn": 357,
+          "tn": 118,
+          "mislocalized_frames": 42,
+          "precision": 0.7321428571428571,
+          "recall": 0.25625,
+          "f1": 0.37962962962962965,
+          "mean_error_when_both_visible_px": 51.668628586330435,
+          "median_error_when_both_visible_px": 3.2845452010539997,
+          "error_sample_count": 165
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 480,
+        "inside_used_roi": 480
+      }
+    },
+    {
+      "video": "2_03_10.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "2_03_10.mp4",
+        "mode": "roi",
+        "frames": 601,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.64069301164911,
+        "mean_crop_area_fraction": 0.8382325753374007,
+        "wall_seconds": 28.761783099999775,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 601,
+          "tp": 131,
+          "fp": 51,
+          "fn": 349,
+          "tn": 118,
+          "mislocalized_frames": 48,
+          "precision": 0.7197802197802198,
+          "recall": 0.27291666666666664,
+          "f1": 0.3957703927492447,
+          "mean_error_when_both_visible_px": 37.07896973633164,
+          "median_error_when_both_visible_px": 2.4885748128812066,
+          "error_sample_count": 179
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 601,
+          "tp": 146,
+          "fp": 36,
+          "fn": 334,
+          "tn": 118,
+          "mislocalized_frames": 33,
+          "precision": 0.8021978021978022,
+          "recall": 0.30416666666666664,
+          "f1": 0.44108761329305135,
+          "mean_error_when_both_visible_px": 37.07896973633164,
+          "median_error_when_both_visible_px": 2.4885748128812066,
+          "error_sample_count": 179
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 601,
+          "tp": 147,
+          "fp": 35,
+          "fn": 333,
+          "tn": 118,
+          "mislocalized_frames": 32,
+          "precision": 0.8076923076923077,
+          "recall": 0.30625,
+          "f1": 0.44410876132930516,
+          "mean_error_when_both_visible_px": 37.07896973633164,
+          "median_error_when_both_visible_px": 2.4885748128812066,
+          "error_sample_count": 179
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 480,
+        "inside_used_roi": 479
+      }
+    },
+    {
+      "video": "1_03_03.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_03_03.mp4",
+        "mode": "full",
+        "frames": 439,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.48214897493912,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 20.93930380000006,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 439,
+          "tp": 16,
+          "fp": 22,
+          "fn": 275,
+          "tn": 139,
+          "mislocalized_frames": 13,
+          "precision": 0.42105263157894735,
+          "recall": 0.054982817869415807,
+          "f1": 0.0972644376899696,
+          "mean_error_when_both_visible_px": 54.888678198603486,
+          "median_error_when_both_visible_px": 4.470189400521856,
+          "error_sample_count": 29
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 439,
+          "tp": 22,
+          "fp": 16,
+          "fn": 269,
+          "tn": 139,
+          "mislocalized_frames": 7,
+          "precision": 0.5789473684210527,
+          "recall": 0.07560137457044673,
+          "f1": 0.1337386018237082,
+          "mean_error_when_both_visible_px": 54.888678198603486,
+          "median_error_when_both_visible_px": 4.470189400521856,
+          "error_sample_count": 29
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 439,
+          "tp": 22,
+          "fp": 16,
+          "fn": 269,
+          "tn": 139,
+          "mislocalized_frames": 7,
+          "precision": 0.5789473684210527,
+          "recall": 0.07560137457044673,
+          "f1": 0.1337386018237082,
+          "mean_error_when_both_visible_px": 54.888678198603486,
+          "median_error_when_both_visible_px": 4.470189400521856,
+          "error_sample_count": 29
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 291,
+        "inside_used_roi": 291
+      }
+    },
+    {
+      "video": "1_03_03.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_03_03.mp4",
+        "mode": "roi",
+        "frames": 439,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.554722551247636,
+        "mean_crop_area_fraction": 0.9316628701594533,
+        "wall_seconds": 20.971112999999832,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 439,
+          "tp": 17,
+          "fp": 40,
+          "fn": 274,
+          "tn": 133,
+          "mislocalized_frames": 25,
+          "precision": 0.2982456140350877,
+          "recall": 0.058419243986254296,
+          "f1": 0.09770114942528736,
+          "mean_error_when_both_visible_px": 117.63804575278066,
+          "median_error_when_both_visible_px": 51.27983034456257,
+          "error_sample_count": 42
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 439,
+          "tp": 21,
+          "fp": 36,
+          "fn": 270,
+          "tn": 133,
+          "mislocalized_frames": 21,
+          "precision": 0.3684210526315789,
+          "recall": 0.07216494845360824,
+          "f1": 0.1206896551724138,
+          "mean_error_when_both_visible_px": 117.63804575278066,
+          "median_error_when_both_visible_px": 51.27983034456257,
+          "error_sample_count": 42
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 439,
+          "tp": 21,
+          "fp": 36,
+          "fn": 270,
+          "tn": 133,
+          "mislocalized_frames": 21,
+          "precision": 0.3684210526315789,
+          "recall": 0.07216494845360824,
+          "f1": 0.1206896551724138,
+          "mean_error_when_both_visible_px": 117.63804575278066,
+          "median_error_when_both_visible_px": 51.27983034456257,
+          "error_sample_count": 42
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 291,
+        "inside_used_roi": 289
+      }
+    },
+    {
+      "video": "1_04_04.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_04_04.mp4",
+        "mode": "full",
+        "frames": 298,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.82451140939633,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 14.318522299999813,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 298,
+          "tp": 33,
+          "fp": 18,
+          "fn": 218,
+          "tn": 44,
+          "mislocalized_frames": 15,
+          "precision": 0.6470588235294118,
+          "recall": 0.13147410358565736,
+          "f1": 0.2185430463576159,
+          "mean_error_when_both_visible_px": 54.199510098958434,
+          "median_error_when_both_visible_px": 3.0185099226086307,
+          "error_sample_count": 48
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 298,
+          "tp": 34,
+          "fp": 17,
+          "fn": 217,
+          "tn": 44,
+          "mislocalized_frames": 14,
+          "precision": 0.6666666666666666,
+          "recall": 0.13545816733067728,
+          "f1": 0.2251655629139073,
+          "mean_error_when_both_visible_px": 54.199510098958434,
+          "median_error_when_both_visible_px": 3.0185099226086307,
+          "error_sample_count": 48
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 298,
+          "tp": 34,
+          "fp": 17,
+          "fn": 217,
+          "tn": 44,
+          "mislocalized_frames": 14,
+          "precision": 0.6666666666666666,
+          "recall": 0.13545816733067728,
+          "f1": 0.2251655629139073,
+          "mean_error_when_both_visible_px": 54.199510098958434,
+          "median_error_when_both_visible_px": 3.0185099226086307,
+          "error_sample_count": 48
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 251,
+        "inside_used_roi": 251
+      }
+    },
+    {
+      "video": "1_04_04.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_04_04.mp4",
+        "mode": "roi",
+        "frames": 298,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.00708926174651,
+        "mean_crop_area_fraction": 0.8639075316927667,
+        "wall_seconds": 14.37811570000008,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 298,
+          "tp": 41,
+          "fp": 33,
+          "fn": 210,
+          "tn": 43,
+          "mislocalized_frames": 29,
+          "precision": 0.5540540540540541,
+          "recall": 0.16334661354581673,
+          "f1": 0.2523076923076923,
+          "mean_error_when_both_visible_px": 103.21909871835801,
+          "median_error_when_both_visible_px": 2.761116470713243,
+          "error_sample_count": 70
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 298,
+          "tp": 42,
+          "fp": 32,
+          "fn": 209,
+          "tn": 43,
+          "mislocalized_frames": 28,
+          "precision": 0.5675675675675675,
+          "recall": 0.16733067729083664,
+          "f1": 0.25846153846153846,
+          "mean_error_when_both_visible_px": 103.21909871835801,
+          "median_error_when_both_visible_px": 2.761116470713243,
+          "error_sample_count": 70
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 298,
+          "tp": 42,
+          "fp": 32,
+          "fn": 209,
+          "tn": 43,
+          "mislocalized_frames": 28,
+          "precision": 0.5675675675675675,
+          "recall": 0.16733067729083664,
+          "f1": 0.25846153846153846,
+          "mean_error_when_both_visible_px": 103.21909871835801,
+          "median_error_when_both_visible_px": 2.761116470713243,
+          "error_sample_count": 70
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 251,
+        "inside_used_roi": 250
+      }
+    },
+    {
+      "video": "1_11_11.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_11_11.mp4",
+        "mode": "full",
+        "frames": 717,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.80887796373595,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 34.4216414,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 717,
+          "tp": 54,
+          "fp": 46,
+          "fn": 490,
+          "tn": 166,
+          "mislocalized_frames": 39,
+          "precision": 0.54,
+          "recall": 0.09926470588235294,
+          "f1": 0.16770186335403728,
+          "mean_error_when_both_visible_px": 58.532755213508864,
+          "median_error_when_both_visible_px": 3.721171297194974,
+          "error_sample_count": 93
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 717,
+          "tp": 64,
+          "fp": 36,
+          "fn": 480,
+          "tn": 166,
+          "mislocalized_frames": 29,
+          "precision": 0.64,
+          "recall": 0.11764705882352941,
+          "f1": 0.19875776397515527,
+          "mean_error_when_both_visible_px": 58.532755213508864,
+          "median_error_when_both_visible_px": 3.721171297194974,
+          "error_sample_count": 93
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 717,
+          "tp": 64,
+          "fp": 36,
+          "fn": 480,
+          "tn": 166,
+          "mislocalized_frames": 29,
+          "precision": 0.64,
+          "recall": 0.11764705882352941,
+          "f1": 0.19875776397515527,
+          "mean_error_when_both_visible_px": 58.532755213508864,
+          "median_error_when_both_visible_px": 3.721171297194974,
+          "error_sample_count": 93
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 544,
+        "inside_used_roi": 544
+      }
+    },
+    {
+      "video": "1_11_11.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_11_11.mp4",
+        "mode": "roi",
+        "frames": 717,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.73550641561475,
+        "mean_crop_area_fraction": 0.8860994886099489,
+        "wall_seconds": 34.377479600000015,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 717,
+          "tp": 81,
+          "fp": 71,
+          "fn": 463,
+          "tn": 158,
+          "mislocalized_frames": 56,
+          "precision": 0.5328947368421053,
+          "recall": 0.1488970588235294,
+          "f1": 0.23275862068965517,
+          "mean_error_when_both_visible_px": 71.12738441710749,
+          "median_error_when_both_visible_px": 3.4401029087610193,
+          "error_sample_count": 137
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 717,
+          "tp": 93,
+          "fp": 59,
+          "fn": 451,
+          "tn": 158,
+          "mislocalized_frames": 44,
+          "precision": 0.6118421052631579,
+          "recall": 0.17095588235294118,
+          "f1": 0.2672413793103448,
+          "mean_error_when_both_visible_px": 71.12738441710749,
+          "median_error_when_both_visible_px": 3.4401029087610193,
+          "error_sample_count": 137
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 717,
+          "tp": 93,
+          "fp": 59,
+          "fn": 451,
+          "tn": 158,
+          "mislocalized_frames": 44,
+          "precision": 0.6118421052631579,
+          "recall": 0.17095588235294118,
+          "f1": 0.2672413793103448,
+          "mean_error_when_both_visible_px": 71.12738441710749,
+          "median_error_when_both_visible_px": 3.4401029087610193,
+          "error_sample_count": 137
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 544,
+        "inside_used_roi": 543
+      }
+    },
+    {
+      "video": "1_19_15.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_19_15.mp4",
+        "mode": "full",
+        "frames": 735,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.40560789115236,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 35.00266450000004,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 735,
+          "tp": 61,
+          "fp": 28,
+          "fn": 508,
+          "tn": 162,
+          "mislocalized_frames": 24,
+          "precision": 0.6853932584269663,
+          "recall": 0.10720562390158173,
+          "f1": 0.18541033434650456,
+          "mean_error_when_both_visible_px": 35.070909296518735,
+          "median_error_when_both_visible_px": 3.467670795271971,
+          "error_sample_count": 85
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 735,
+          "tp": 71,
+          "fp": 18,
+          "fn": 498,
+          "tn": 162,
+          "mislocalized_frames": 14,
+          "precision": 0.797752808988764,
+          "recall": 0.12478031634446397,
+          "f1": 0.21580547112462006,
+          "mean_error_when_both_visible_px": 35.070909296518735,
+          "median_error_when_both_visible_px": 3.467670795271971,
+          "error_sample_count": 85
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 735,
+          "tp": 71,
+          "fp": 18,
+          "fn": 498,
+          "tn": 162,
+          "mislocalized_frames": 14,
+          "precision": 0.797752808988764,
+          "recall": 0.12478031634446397,
+          "f1": 0.21580547112462006,
+          "mean_error_when_both_visible_px": 35.070909296518735,
+          "median_error_when_both_visible_px": 3.467670795271971,
+          "error_sample_count": 85
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 569,
+        "inside_used_roi": 569
+      }
+    },
+    {
+      "video": "1_19_15.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_19_15.mp4",
+        "mode": "roi",
+        "frames": 735,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.90633006802626,
+        "mean_crop_area_fraction": 0.889644746787604,
+        "wall_seconds": 35.3648819,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 735,
+          "tp": 72,
+          "fp": 79,
+          "fn": 497,
+          "tn": 162,
+          "mislocalized_frames": 75,
+          "precision": 0.4768211920529801,
+          "recall": 0.1265377855887522,
+          "f1": 0.2,
+          "mean_error_when_both_visible_px": 133.4699433758222,
+          "median_error_when_both_visible_px": 5.464794779899641,
+          "error_sample_count": 147
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 735,
+          "tp": 82,
+          "fp": 69,
+          "fn": 487,
+          "tn": 162,
+          "mislocalized_frames": 65,
+          "precision": 0.543046357615894,
+          "recall": 0.14411247803163443,
+          "f1": 0.22777777777777777,
+          "mean_error_when_both_visible_px": 133.4699433758222,
+          "median_error_when_both_visible_px": 5.464794779899641,
+          "error_sample_count": 147
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 735,
+          "tp": 83,
+          "fp": 68,
+          "fn": 486,
+          "tn": 162,
+          "mislocalized_frames": 64,
+          "precision": 0.5496688741721855,
+          "recall": 0.14586994727592267,
+          "f1": 0.23055555555555557,
+          "mean_error_when_both_visible_px": 133.4699433758222,
+          "median_error_when_both_visible_px": 5.464794779899641,
+          "error_sample_count": 147
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 569,
+        "inside_used_roi": 562
+      }
+    },
+    {
+      "video": "2_02_05.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "2_02_05.mp4",
+        "mode": "full",
+        "frames": 774,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.8614432816515,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 37.199831899999936,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 774,
+          "tp": 70,
+          "fp": 40,
+          "fn": 557,
+          "tn": 133,
+          "mislocalized_frames": 26,
+          "precision": 0.6363636363636364,
+          "recall": 0.11164274322169059,
+          "f1": 0.18995929443690637,
+          "mean_error_when_both_visible_px": 36.081817646950746,
+          "median_error_when_both_visible_px": 2.911400505817247,
+          "error_sample_count": 96
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 774,
+          "tp": 78,
+          "fp": 32,
+          "fn": 549,
+          "tn": 133,
+          "mislocalized_frames": 18,
+          "precision": 0.7090909090909091,
+          "recall": 0.12440191387559808,
+          "f1": 0.21166892808683854,
+          "mean_error_when_both_visible_px": 36.081817646950746,
+          "median_error_when_both_visible_px": 2.911400505817247,
+          "error_sample_count": 96
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 774,
+          "tp": 78,
+          "fp": 32,
+          "fn": 549,
+          "tn": 133,
+          "mislocalized_frames": 18,
+          "precision": 0.7090909090909091,
+          "recall": 0.12440191387559808,
+          "f1": 0.21166892808683854,
+          "mean_error_when_both_visible_px": 36.081817646950746,
+          "median_error_when_both_visible_px": 2.911400505817247,
+          "error_sample_count": 96
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 627,
+        "inside_used_roi": 627
+      }
+    },
+    {
+      "video": "2_02_05.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "2_02_05.mp4",
+        "mode": "roi",
+        "frames": 774,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.74377105943407,
+        "mean_crop_area_fraction": 0.8944875107665806,
+        "wall_seconds": 37.114372399999866,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 774,
+          "tp": 94,
+          "fp": 60,
+          "fn": 533,
+          "tn": 134,
+          "mislocalized_frames": 47,
+          "precision": 0.6103896103896104,
+          "recall": 0.14992025518341306,
+          "f1": 0.2407170294494238,
+          "mean_error_when_both_visible_px": 63.65225892211673,
+          "median_error_when_both_visible_px": 2.7316710508734,
+          "error_sample_count": 141
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 774,
+          "tp": 102,
+          "fp": 52,
+          "fn": 525,
+          "tn": 134,
+          "mislocalized_frames": 39,
+          "precision": 0.6623376623376623,
+          "recall": 0.16267942583732056,
+          "f1": 0.2612035851472471,
+          "mean_error_when_both_visible_px": 63.65225892211673,
+          "median_error_when_both_visible_px": 2.7316710508734,
+          "error_sample_count": 141
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 774,
+          "tp": 102,
+          "fp": 52,
+          "fn": 525,
+          "tn": 134,
+          "mislocalized_frames": 39,
+          "precision": 0.6623376623376623,
+          "recall": 0.16267942583732056,
+          "f1": 0.2612035851472471,
+          "mean_error_when_both_visible_px": 63.65225892211673,
+          "median_error_when_both_visible_px": 2.7316710508734,
+          "error_sample_count": 141
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 627,
+        "inside_used_roi": 626
+      }
+    },
+    {
+      "video": "2_08_12.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "2_08_12.mp4",
+        "mode": "full",
+        "frames": 615,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.92024536585353,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 29.609069299999874,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 615,
+          "tp": 33,
+          "fp": 23,
+          "fn": 441,
+          "tn": 132,
+          "mislocalized_frames": 14,
+          "precision": 0.5892857142857143,
+          "recall": 0.06962025316455696,
+          "f1": 0.12452830188679245,
+          "mean_error_when_both_visible_px": 41.461501597963895,
+          "median_error_when_both_visible_px": 2.838928623538561,
+          "error_sample_count": 47
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 615,
+          "tp": 37,
+          "fp": 19,
+          "fn": 437,
+          "tn": 132,
+          "mislocalized_frames": 10,
+          "precision": 0.6607142857142857,
+          "recall": 0.07805907172995781,
+          "f1": 0.13962264150943396,
+          "mean_error_when_both_visible_px": 41.461501597963895,
+          "median_error_when_both_visible_px": 2.838928623538561,
+          "error_sample_count": 47
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 615,
+          "tp": 37,
+          "fp": 19,
+          "fn": 437,
+          "tn": 132,
+          "mislocalized_frames": 10,
+          "precision": 0.6607142857142857,
+          "recall": 0.07805907172995781,
+          "f1": 0.13962264150943396,
+          "mean_error_when_both_visible_px": 41.461501597963895,
+          "median_error_when_both_visible_px": 2.838928623538561,
+          "error_sample_count": 47
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 474,
+        "inside_used_roi": 474
+      }
+    },
+    {
+      "video": "2_08_12.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "2_08_12.mp4",
+        "mode": "roi",
+        "frames": 615,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.85029479675564,
+        "mean_crop_area_fraction": 0.908762420957543,
+        "wall_seconds": 29.55011800000011,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 615,
+          "tp": 54,
+          "fp": 50,
+          "fn": 420,
+          "tn": 125,
+          "mislocalized_frames": 34,
+          "precision": 0.5192307692307693,
+          "recall": 0.11392405063291139,
+          "f1": 0.18685121107266436,
+          "mean_error_when_both_visible_px": 82.33400750616785,
+          "median_error_when_both_visible_px": 2.953913316950967,
+          "error_sample_count": 88
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 615,
+          "tp": 58,
+          "fp": 46,
+          "fn": 416,
+          "tn": 125,
+          "mislocalized_frames": 30,
+          "precision": 0.5576923076923077,
+          "recall": 0.12236286919831224,
+          "f1": 0.20069204152249134,
+          "mean_error_when_both_visible_px": 82.33400750616785,
+          "median_error_when_both_visible_px": 2.953913316950967,
+          "error_sample_count": 88
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 615,
+          "tp": 58,
+          "fp": 46,
+          "fn": 416,
+          "tn": 125,
+          "mislocalized_frames": 30,
+          "precision": 0.5576923076923077,
+          "recall": 0.12236286919831224,
+          "f1": 0.20069204152249134,
+          "mean_error_when_both_visible_px": 82.33400750616785,
+          "median_error_when_both_visible_px": 2.953913316950967,
+          "error_sample_count": 88
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 474,
+        "inside_used_roi": 472
+      }
+    },
+    {
+      "video": "1_02_00.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_02_00.mp4",
+        "mode": "full",
+        "frames": 707,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.234279773687554,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 34.25302839999995,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 707,
+          "tp": 73,
+          "fp": 585,
+          "fn": 567,
+          "tn": 11,
+          "mislocalized_frames": 529,
+          "precision": 0.11094224924012158,
+          "recall": 0.1140625,
+          "f1": 0.11248073959938366,
+          "mean_error_when_both_visible_px": 189.6430156531117,
+          "median_error_when_both_visible_px": 215.2805516291086,
+          "error_sample_count": 602
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 707,
+          "tp": 86,
+          "fp": 572,
+          "fn": 554,
+          "tn": 11,
+          "mislocalized_frames": 516,
+          "precision": 0.13069908814589665,
+          "recall": 0.134375,
+          "f1": 0.1325115562403698,
+          "mean_error_when_both_visible_px": 189.6430156531117,
+          "median_error_when_both_visible_px": 215.2805516291086,
+          "error_sample_count": 602
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 707,
+          "tp": 87,
+          "fp": 571,
+          "fn": 553,
+          "tn": 11,
+          "mislocalized_frames": 515,
+          "precision": 0.13221884498480244,
+          "recall": 0.1359375,
+          "f1": 0.13405238828967642,
+          "mean_error_when_both_visible_px": 189.6430156531117,
+          "median_error_when_both_visible_px": 215.2805516291086,
+          "error_sample_count": 602
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 640,
+        "inside_used_roi": 640
+      }
+    },
+    {
+      "video": "1_02_00.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_02_00.mp4",
+        "mode": "roi",
+        "frames": 707,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.167492362091785,
+        "mean_crop_area_fraction": 0.5183089737545183,
+        "wall_seconds": 34.19769150000002,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 707,
+          "tp": 138,
+          "fp": 499,
+          "fn": 502,
+          "tn": 5,
+          "mislocalized_frames": 437,
+          "precision": 0.21664050235478807,
+          "recall": 0.215625,
+          "f1": 0.21613155833985903,
+          "mean_error_when_both_visible_px": 246.39234100776918,
+          "median_error_when_both_visible_px": 230.5453189625199,
+          "error_sample_count": 575
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 707,
+          "tp": 147,
+          "fp": 490,
+          "fn": 493,
+          "tn": 5,
+          "mislocalized_frames": 428,
+          "precision": 0.23076923076923078,
+          "recall": 0.2296875,
+          "f1": 0.23022709475332812,
+          "mean_error_when_both_visible_px": 246.39234100776918,
+          "median_error_when_both_visible_px": 230.5453189625199,
+          "error_sample_count": 575
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 707,
+          "tp": 147,
+          "fp": 490,
+          "fn": 493,
+          "tn": 5,
+          "mislocalized_frames": 428,
+          "precision": 0.23076923076923078,
+          "recall": 0.2296875,
+          "f1": 0.23022709475332812,
+          "mean_error_when_both_visible_px": 246.39234100776918,
+          "median_error_when_both_visible_px": 230.5453189625199,
+          "error_sample_count": 575
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 640,
+        "inside_used_roi": 540
+      }
+    },
+    {
+      "video": "1_03_02.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_03_02.mp4",
+        "mode": "full",
+        "frames": 466,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.08646394849858,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 22.504028500000004,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 466,
+          "tp": 64,
+          "fp": 388,
+          "fn": 373,
+          "tn": 0,
+          "mislocalized_frames": 359,
+          "precision": 0.1415929203539823,
+          "recall": 0.14645308924485126,
+          "f1": 0.1439820022497188,
+          "mean_error_when_both_visible_px": 167.6367182653181,
+          "median_error_when_both_visible_px": 152.5727066662324,
+          "error_sample_count": 423
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 466,
+          "tp": 72,
+          "fp": 380,
+          "fn": 365,
+          "tn": 0,
+          "mislocalized_frames": 351,
+          "precision": 0.1592920353982301,
+          "recall": 0.16475972540045766,
+          "f1": 0.16197975253093364,
+          "mean_error_when_both_visible_px": 167.6367182653181,
+          "median_error_when_both_visible_px": 152.5727066662324,
+          "error_sample_count": 423
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 466,
+          "tp": 72,
+          "fp": 380,
+          "fn": 365,
+          "tn": 0,
+          "mislocalized_frames": 351,
+          "precision": 0.1592920353982301,
+          "recall": 0.16475972540045766,
+          "f1": 0.16197975253093364,
+          "mean_error_when_both_visible_px": 167.6367182653181,
+          "median_error_when_both_visible_px": 152.5727066662324,
+          "error_sample_count": 423
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 437,
+        "inside_used_roi": 437
+      }
+    },
+    {
+      "video": "1_03_02.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_03_02.mp4",
+        "mode": "roi",
+        "frames": 466,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.35994849785879,
+        "mean_crop_area_fraction": 0.49093943729136874,
+        "wall_seconds": 22.636669900000015,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 466,
+          "tp": 157,
+          "fp": 285,
+          "fn": 280,
+          "tn": 1,
+          "mislocalized_frames": 257,
+          "precision": 0.3552036199095023,
+          "recall": 0.35926773455377575,
+          "f1": 0.3572241183162685,
+          "mean_error_when_both_visible_px": 159.51331895971575,
+          "median_error_when_both_visible_px": 111.35308449296625,
+          "error_sample_count": 414
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 466,
+          "tp": 160,
+          "fp": 282,
+          "fn": 277,
+          "tn": 1,
+          "mislocalized_frames": 254,
+          "precision": 0.36199095022624433,
+          "recall": 0.36613272311212813,
+          "f1": 0.3640500568828214,
+          "mean_error_when_both_visible_px": 159.51331895971575,
+          "median_error_when_both_visible_px": 111.35308449296625,
+          "error_sample_count": 414
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 466,
+          "tp": 160,
+          "fp": 282,
+          "fn": 277,
+          "tn": 1,
+          "mislocalized_frames": 254,
+          "precision": 0.36199095022624433,
+          "recall": 0.36613272311212813,
+          "f1": 0.3640500568828214,
+          "mean_error_when_both_visible_px": 159.51331895971575,
+          "median_error_when_both_visible_px": 111.35308449296625,
+          "error_sample_count": 414
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 437,
+        "inside_used_roi": 405
+      }
+    },
+    {
+      "video": "1_05_02.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_05_02.mp4",
+        "mode": "full",
+        "frames": 779,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.06218536585066,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 37.59579739999981,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 779,
+          "tp": 117,
+          "fp": 652,
+          "fn": 601,
+          "tn": 0,
+          "mislocalized_frames": 591,
+          "precision": 0.15214564369310793,
+          "recall": 0.16295264623955433,
+          "f1": 0.15736381977135172,
+          "mean_error_when_both_visible_px": 210.63871029779304,
+          "median_error_when_both_visible_px": 211.6795454188003,
+          "error_sample_count": 708
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 779,
+          "tp": 127,
+          "fp": 642,
+          "fn": 591,
+          "tn": 0,
+          "mislocalized_frames": 581,
+          "precision": 0.16514954486345904,
+          "recall": 0.17688022284122562,
+          "f1": 0.17081371889710828,
+          "mean_error_when_both_visible_px": 210.63871029779304,
+          "median_error_when_both_visible_px": 211.6795454188003,
+          "error_sample_count": 708
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 779,
+          "tp": 129,
+          "fp": 640,
+          "fn": 589,
+          "tn": 0,
+          "mislocalized_frames": 579,
+          "precision": 0.16775032509752927,
+          "recall": 0.1796657381615599,
+          "f1": 0.17350369872225957,
+          "mean_error_when_both_visible_px": 210.63871029779304,
+          "median_error_when_both_visible_px": 211.6795454188003,
+          "error_sample_count": 708
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 718,
+        "inside_used_roi": 718
+      }
+    },
+    {
+      "video": "1_05_02.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_05_02.mp4",
+        "mode": "roi",
+        "frames": 779,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.115608985888414,
+        "mean_crop_area_fraction": 0.5100556268720583,
+        "wall_seconds": 37.650782700000036,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 779,
+          "tp": 263,
+          "fp": 448,
+          "fn": 455,
+          "tn": 9,
+          "mislocalized_frames": 396,
+          "precision": 0.369901547116737,
+          "recall": 0.36629526462395545,
+          "f1": 0.36808957312806156,
+          "mean_error_when_both_visible_px": 160.64609807601028,
+          "median_error_when_both_visible_px": 108.76708816886575,
+          "error_sample_count": 659
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 779,
+          "tp": 269,
+          "fp": 442,
+          "fn": 449,
+          "tn": 9,
+          "mislocalized_frames": 390,
+          "precision": 0.37834036568213786,
+          "recall": 0.3746518105849582,
+          "f1": 0.37648705388383485,
+          "mean_error_when_both_visible_px": 160.64609807601028,
+          "median_error_when_both_visible_px": 108.76708816886575,
+          "error_sample_count": 659
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 779,
+          "tp": 270,
+          "fp": 441,
+          "fn": 448,
+          "tn": 9,
+          "mislocalized_frames": 389,
+          "precision": 0.379746835443038,
+          "recall": 0.37604456824512533,
+          "f1": 0.37788663400979705,
+          "mean_error_when_both_visible_px": 160.64609807601028,
+          "median_error_when_both_visible_px": 108.76708816886575,
+          "error_sample_count": 659
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 718,
+        "inside_used_roi": 571
+      }
+    },
+    {
+      "video": "1_05_03.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_05_03.mp4",
+        "mode": "full",
+        "frames": 214,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.144459345809,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 10.352869699999701,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 214,
+          "tp": 10,
+          "fp": 204,
+          "fn": 74,
+          "tn": 0,
+          "mislocalized_frames": 74,
+          "precision": 0.04672897196261682,
+          "recall": 0.11904761904761904,
+          "f1": 0.06711409395973154,
+          "mean_error_when_both_visible_px": 252.46236428854542,
+          "median_error_when_both_visible_px": 252.59735248086065,
+          "error_sample_count": 84
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 214,
+          "tp": 12,
+          "fp": 202,
+          "fn": 72,
+          "tn": 0,
+          "mislocalized_frames": 72,
+          "precision": 0.056074766355140186,
+          "recall": 0.14285714285714285,
+          "f1": 0.08053691275167785,
+          "mean_error_when_both_visible_px": 252.46236428854542,
+          "median_error_when_both_visible_px": 252.59735248086065,
+          "error_sample_count": 84
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 214,
+          "tp": 12,
+          "fp": 202,
+          "fn": 72,
+          "tn": 0,
+          "mislocalized_frames": 72,
+          "precision": 0.056074766355140186,
+          "recall": 0.14285714285714285,
+          "f1": 0.08053691275167785,
+          "mean_error_when_both_visible_px": 252.46236428854542,
+          "median_error_when_both_visible_px": 252.59735248086065,
+          "error_sample_count": 84
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 84,
+        "inside_used_roi": 84
+      }
+    },
+    {
+      "video": "1_05_03.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_05_03.mp4",
+        "mode": "roi",
+        "frames": 214,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.2543280373697,
+        "mean_crop_area_fraction": 0.49376947040498453,
+        "wall_seconds": 10.371778300000187,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 214,
+          "tp": 19,
+          "fp": 184,
+          "fn": 65,
+          "tn": 7,
+          "mislocalized_frames": 61,
+          "precision": 0.09359605911330049,
+          "recall": 0.2261904761904762,
+          "f1": 0.13240418118466898,
+          "mean_error_when_both_visible_px": 312.1545233117142,
+          "median_error_when_both_visible_px": 317.18554966153835,
+          "error_sample_count": 80
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 214,
+          "tp": 22,
+          "fp": 181,
+          "fn": 62,
+          "tn": 7,
+          "mislocalized_frames": 58,
+          "precision": 0.10837438423645321,
+          "recall": 0.2619047619047619,
+          "f1": 0.15331010452961671,
+          "mean_error_when_both_visible_px": 312.1545233117142,
+          "median_error_when_both_visible_px": 317.18554966153835,
+          "error_sample_count": 80
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 214,
+          "tp": 22,
+          "fp": 181,
+          "fn": 62,
+          "tn": 7,
+          "mislocalized_frames": 58,
+          "precision": 0.10837438423645321,
+          "recall": 0.2619047619047619,
+          "f1": 0.15331010452961671,
+          "mean_error_when_both_visible_px": 312.1545233117142,
+          "median_error_when_both_visible_px": 317.18554966153835,
+          "error_sample_count": 80
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 84,
+        "inside_used_roi": 67
+      }
+    },
+    {
+      "video": "1_06_05.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_06_05.mp4",
+        "mode": "full",
+        "frames": 246,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.965004471551175,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 11.853745999999774,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 246,
+          "tp": 10,
+          "fp": 234,
+          "fn": 195,
+          "tn": 0,
+          "mislocalized_frames": 193,
+          "precision": 0.040983606557377046,
+          "recall": 0.04878048780487805,
+          "f1": 0.044543429844097995,
+          "mean_error_when_both_visible_px": 232.30327280576972,
+          "median_error_when_both_visible_px": 211.33993104297224,
+          "error_sample_count": 203
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 246,
+          "tp": 10,
+          "fp": 234,
+          "fn": 195,
+          "tn": 0,
+          "mislocalized_frames": 193,
+          "precision": 0.040983606557377046,
+          "recall": 0.04878048780487805,
+          "f1": 0.044543429844097995,
+          "mean_error_when_both_visible_px": 232.30327280576972,
+          "median_error_when_both_visible_px": 211.33993104297224,
+          "error_sample_count": 203
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 246,
+          "tp": 10,
+          "fp": 234,
+          "fn": 195,
+          "tn": 0,
+          "mislocalized_frames": 193,
+          "precision": 0.040983606557377046,
+          "recall": 0.04878048780487805,
+          "f1": 0.044543429844097995,
+          "mean_error_when_both_visible_px": 232.30327280576972,
+          "median_error_when_both_visible_px": 211.33993104297224,
+          "error_sample_count": 203
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 205,
+        "inside_used_roi": 205
+      }
+    },
+    {
+      "video": "1_06_05.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_06_05.mp4",
+        "mode": "roi",
+        "frames": 246,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.84976178859279,
+        "mean_crop_area_fraction": 0.48057813911472463,
+        "wall_seconds": 11.825906699999905,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 246,
+          "tp": 31,
+          "fp": 208,
+          "fn": 174,
+          "tn": 1,
+          "mislocalized_frames": 168,
+          "precision": 0.1297071129707113,
+          "recall": 0.15121951219512195,
+          "f1": 0.13963963963963963,
+          "mean_error_when_both_visible_px": 343.27537273900964,
+          "median_error_when_both_visible_px": 318.1409122985746,
+          "error_sample_count": 199
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 246,
+          "tp": 32,
+          "fp": 207,
+          "fn": 173,
+          "tn": 1,
+          "mislocalized_frames": 167,
+          "precision": 0.13389121338912133,
+          "recall": 0.15609756097560976,
+          "f1": 0.14414414414414414,
+          "mean_error_when_both_visible_px": 343.27537273900964,
+          "median_error_when_both_visible_px": 318.1409122985746,
+          "error_sample_count": 199
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 246,
+          "tp": 32,
+          "fp": 207,
+          "fn": 173,
+          "tn": 1,
+          "mislocalized_frames": 167,
+          "precision": 0.13389121338912133,
+          "recall": 0.15609756097560976,
+          "f1": 0.14414414414414414,
+          "mean_error_when_both_visible_px": 343.27537273900964,
+          "median_error_when_both_visible_px": 318.1409122985746,
+          "error_sample_count": 199
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 205,
+        "inside_used_roi": 161
+      }
+    },
+    {
+      "video": "1_06_06.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_06_06.mp4",
+        "mode": "full",
+        "frames": 341,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.80079677417382,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 16.370719199999712,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 341,
+          "tp": 34,
+          "fp": 262,
+          "fn": 244,
+          "tn": 1,
+          "mislocalized_frames": 200,
+          "precision": 0.11486486486486487,
+          "recall": 0.1223021582733813,
+          "f1": 0.11846689895470383,
+          "mean_error_when_both_visible_px": 119.51350409274198,
+          "median_error_when_both_visible_px": 132.34885890607177,
+          "error_sample_count": 234
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 341,
+          "tp": 37,
+          "fp": 259,
+          "fn": 241,
+          "tn": 1,
+          "mislocalized_frames": 197,
+          "precision": 0.125,
+          "recall": 0.13309352517985612,
+          "f1": 0.1289198606271777,
+          "mean_error_when_both_visible_px": 119.51350409274198,
+          "median_error_when_both_visible_px": 132.34885890607177,
+          "error_sample_count": 234
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 341,
+          "tp": 37,
+          "fp": 259,
+          "fn": 241,
+          "tn": 1,
+          "mislocalized_frames": 197,
+          "precision": 0.125,
+          "recall": 0.13309352517985612,
+          "f1": 0.1289198606271777,
+          "mean_error_when_both_visible_px": 119.51350409274198,
+          "median_error_when_both_visible_px": 132.34885890607177,
+          "error_sample_count": 234
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 278,
+        "inside_used_roi": 278
+      }
+    },
+    {
+      "video": "1_06_06.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_06_06.mp4",
+        "mode": "roi",
+        "frames": 341,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.787019648104234,
+        "mean_crop_area_fraction": 0.5096122515477356,
+        "wall_seconds": 16.369424099999833,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 341,
+          "tp": 96,
+          "fp": 216,
+          "fn": 182,
+          "tn": 2,
+          "mislocalized_frames": 155,
+          "precision": 0.3076923076923077,
+          "recall": 0.34532374100719426,
+          "f1": 0.3254237288135593,
+          "mean_error_when_both_visible_px": 99.89629713870873,
+          "median_error_when_both_visible_px": 106.21934123524427,
+          "error_sample_count": 251
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 341,
+          "tp": 100,
+          "fp": 212,
+          "fn": 178,
+          "tn": 2,
+          "mislocalized_frames": 151,
+          "precision": 0.32051282051282054,
+          "recall": 0.3597122302158273,
+          "f1": 0.3389830508474576,
+          "mean_error_when_both_visible_px": 99.89629713870873,
+          "median_error_when_both_visible_px": 106.21934123524427,
+          "error_sample_count": 251
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 341,
+          "tp": 101,
+          "fp": 211,
+          "fn": 177,
+          "tn": 2,
+          "mislocalized_frames": 150,
+          "precision": 0.32371794871794873,
+          "recall": 0.36330935251798563,
+          "f1": 0.3423728813559322,
+          "mean_error_when_both_visible_px": 99.89629713870873,
+          "median_error_when_both_visible_px": 106.21934123524427,
+          "error_sample_count": 251
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 278,
+        "inside_used_roi": 278
+      }
+    },
+    {
+      "video": "1_08_08.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_08_08.mp4",
+        "mode": "full",
+        "frames": 288,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.52268020833756,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 13.754811400000108,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 288,
+          "tp": 23,
+          "fp": 265,
+          "fn": 221,
+          "tn": 0,
+          "mislocalized_frames": 221,
+          "precision": 0.0798611111111111,
+          "recall": 0.0942622950819672,
+          "f1": 0.08646616541353383,
+          "mean_error_when_both_visible_px": 237.3978274428015,
+          "median_error_when_both_visible_px": 260.99748938184484,
+          "error_sample_count": 244
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 288,
+          "tp": 24,
+          "fp": 264,
+          "fn": 220,
+          "tn": 0,
+          "mislocalized_frames": 220,
+          "precision": 0.08333333333333333,
+          "recall": 0.09836065573770492,
+          "f1": 0.09022556390977443,
+          "mean_error_when_both_visible_px": 237.3978274428015,
+          "median_error_when_both_visible_px": 260.99748938184484,
+          "error_sample_count": 244
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 288,
+          "tp": 24,
+          "fp": 264,
+          "fn": 220,
+          "tn": 0,
+          "mislocalized_frames": 220,
+          "precision": 0.08333333333333333,
+          "recall": 0.09836065573770492,
+          "f1": 0.09022556390977443,
+          "mean_error_when_both_visible_px": 237.3978274428015,
+          "median_error_when_both_visible_px": 260.99748938184484,
+          "error_sample_count": 244
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 244,
+        "inside_used_roi": 244
+      }
+    },
+    {
+      "video": "1_08_08.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_08_08.mp4",
+        "mode": "roi",
+        "frames": 288,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.38734618055985,
+        "mean_crop_area_fraction": 0.5003858024691359,
+        "wall_seconds": 13.722506800000247,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 288,
+          "tp": 36,
+          "fp": 232,
+          "fn": 208,
+          "tn": 3,
+          "mislocalized_frames": 191,
+          "precision": 0.13432835820895522,
+          "recall": 0.14754098360655737,
+          "f1": 0.140625,
+          "mean_error_when_both_visible_px": 394.46744343128,
+          "median_error_when_both_visible_px": 359.15796346290944,
+          "error_sample_count": 227
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 288,
+          "tp": 36,
+          "fp": 232,
+          "fn": 208,
+          "tn": 3,
+          "mislocalized_frames": 191,
+          "precision": 0.13432835820895522,
+          "recall": 0.14754098360655737,
+          "f1": 0.140625,
+          "mean_error_when_both_visible_px": 394.46744343128,
+          "median_error_when_both_visible_px": 359.15796346290944,
+          "error_sample_count": 227
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 288,
+          "tp": 37,
+          "fp": 231,
+          "fn": 207,
+          "tn": 3,
+          "mislocalized_frames": 190,
+          "precision": 0.13805970149253732,
+          "recall": 0.15163934426229508,
+          "f1": 0.14453125,
+          "mean_error_when_both_visible_px": 394.46744343128,
+          "median_error_when_both_visible_px": 359.15796346290944,
+          "error_sample_count": 227
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 244,
+        "inside_used_roi": 158
+      }
+    },
+    {
+      "video": "1_08_09.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_08_09.mp4",
+        "mode": "full",
+        "frames": 230,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.45516173912888,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 10.964319499999874,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 230,
+          "tp": 13,
+          "fp": 214,
+          "fn": 142,
+          "tn": 0,
+          "mislocalized_frames": 139,
+          "precision": 0.05726872246696035,
+          "recall": 0.08387096774193549,
+          "f1": 0.06806282722513089,
+          "mean_error_when_both_visible_px": 152.14889762441507,
+          "median_error_when_both_visible_px": 161.89242786418004,
+          "error_sample_count": 152
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 230,
+          "tp": 15,
+          "fp": 212,
+          "fn": 140,
+          "tn": 0,
+          "mislocalized_frames": 137,
+          "precision": 0.06607929515418502,
+          "recall": 0.0967741935483871,
+          "f1": 0.07853403141361257,
+          "mean_error_when_both_visible_px": 152.14889762441507,
+          "median_error_when_both_visible_px": 161.89242786418004,
+          "error_sample_count": 152
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 230,
+          "tp": 15,
+          "fp": 212,
+          "fn": 140,
+          "tn": 0,
+          "mislocalized_frames": 137,
+          "precision": 0.06607929515418502,
+          "recall": 0.0967741935483871,
+          "f1": 0.07853403141361257,
+          "mean_error_when_both_visible_px": 152.14889762441507,
+          "median_error_when_both_visible_px": 161.89242786418004,
+          "error_sample_count": 152
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 155,
+        "inside_used_roi": 155
+      }
+    },
+    {
+      "video": "1_08_09.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_08_09.mp4",
+        "mode": "roi",
+        "frames": 230,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 47.431226956529784,
+        "mean_crop_area_fraction": 0.4855072463768117,
+        "wall_seconds": 11.191458000000239,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 230,
+          "tp": 38,
+          "fp": 183,
+          "fn": 117,
+          "tn": 3,
+          "mislocalized_frames": 111,
+          "precision": 0.17194570135746606,
+          "recall": 0.24516129032258063,
+          "f1": 0.20212765957446807,
+          "mean_error_when_both_visible_px": 144.0882699828175,
+          "median_error_when_both_visible_px": 154.29250841673164,
+          "error_sample_count": 149
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 230,
+          "tp": 39,
+          "fp": 182,
+          "fn": 116,
+          "tn": 3,
+          "mislocalized_frames": 110,
+          "precision": 0.17647058823529413,
+          "recall": 0.25161290322580643,
+          "f1": 0.2074468085106383,
+          "mean_error_when_both_visible_px": 144.0882699828175,
+          "median_error_when_both_visible_px": 154.29250841673164,
+          "error_sample_count": 149
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 230,
+          "tp": 39,
+          "fp": 182,
+          "fn": 116,
+          "tn": 3,
+          "mislocalized_frames": 110,
+          "precision": 0.17647058823529413,
+          "recall": 0.25161290322580643,
+          "f1": 0.2074468085106383,
+          "mean_error_when_both_visible_px": 144.0882699828175,
+          "median_error_when_both_visible_px": 154.29250841673164,
+          "error_sample_count": 149
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 155,
+        "inside_used_roi": 154
+      }
+    },
+    {
+      "video": "1_09_12.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_09_12.mp4",
+        "mode": "full",
+        "frames": 336,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.59936815477295,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 16.06071129999964,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 336,
+          "tp": 30,
+          "fp": 306,
+          "fn": 279,
+          "tn": 0,
+          "mislocalized_frames": 279,
+          "precision": 0.08928571428571429,
+          "recall": 0.0970873786407767,
+          "f1": 0.09302325581395349,
+          "mean_error_when_both_visible_px": 236.2919183881817,
+          "median_error_when_both_visible_px": 247.75700278727874,
+          "error_sample_count": 309
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 336,
+          "tp": 32,
+          "fp": 304,
+          "fn": 277,
+          "tn": 0,
+          "mislocalized_frames": 277,
+          "precision": 0.09523809523809523,
+          "recall": 0.10355987055016182,
+          "f1": 0.09922480620155039,
+          "mean_error_when_both_visible_px": 236.2919183881817,
+          "median_error_when_both_visible_px": 247.75700278727874,
+          "error_sample_count": 309
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 336,
+          "tp": 32,
+          "fp": 304,
+          "fn": 277,
+          "tn": 0,
+          "mislocalized_frames": 277,
+          "precision": 0.09523809523809523,
+          "recall": 0.10355987055016182,
+          "f1": 0.09922480620155039,
+          "mean_error_when_both_visible_px": 236.2919183881817,
+          "median_error_when_both_visible_px": 247.75700278727874,
+          "error_sample_count": 309
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 309,
+        "inside_used_roi": 309
+      }
+    },
+    {
+      "video": "1_09_12.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_09_12.mp4",
+        "mode": "roi",
+        "frames": 336,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.667215178566885,
+        "mean_crop_area_fraction": 0.47916666666666685,
+        "wall_seconds": 16.084557799999857,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 336,
+          "tp": 85,
+          "fp": 241,
+          "fn": 224,
+          "tn": 0,
+          "mislocalized_frames": 214,
+          "precision": 0.2607361963190184,
+          "recall": 0.2750809061488673,
+          "f1": 0.2677165354330709,
+          "mean_error_when_both_visible_px": 189.98028023289882,
+          "median_error_when_both_visible_px": 214.46668541535587,
+          "error_sample_count": 299
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 336,
+          "tp": 91,
+          "fp": 235,
+          "fn": 218,
+          "tn": 0,
+          "mislocalized_frames": 208,
+          "precision": 0.2791411042944785,
+          "recall": 0.29449838187702265,
+          "f1": 0.2866141732283465,
+          "mean_error_when_both_visible_px": 189.98028023289882,
+          "median_error_when_both_visible_px": 214.46668541535587,
+          "error_sample_count": 299
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 336,
+          "tp": 91,
+          "fp": 235,
+          "fn": 218,
+          "tn": 0,
+          "mislocalized_frames": 208,
+          "precision": 0.2791411042944785,
+          "recall": 0.29449838187702265,
+          "f1": 0.2866141732283465,
+          "mean_error_when_both_visible_px": 189.98028023289882,
+          "median_error_when_both_visible_px": 214.46668541535587,
+          "error_sample_count": 299
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 309,
+        "inside_used_roi": 304
+      }
+    },
+    {
+      "video": "1_09_15.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_09_15.mp4",
+        "mode": "full",
+        "frames": 247,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.51943643722901,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 11.786956699999791,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 247,
+          "tp": 25,
+          "fp": 222,
+          "fn": 185,
+          "tn": 0,
+          "mislocalized_frames": 185,
+          "precision": 0.10121457489878542,
+          "recall": 0.11904761904761904,
+          "f1": 0.10940919037199125,
+          "mean_error_when_both_visible_px": 290.3665637088277,
+          "median_error_when_both_visible_px": 336.57699168226145,
+          "error_sample_count": 210
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 247,
+          "tp": 26,
+          "fp": 221,
+          "fn": 184,
+          "tn": 0,
+          "mislocalized_frames": 184,
+          "precision": 0.10526315789473684,
+          "recall": 0.12380952380952381,
+          "f1": 0.1137855579868709,
+          "mean_error_when_both_visible_px": 290.3665637088277,
+          "median_error_when_both_visible_px": 336.57699168226145,
+          "error_sample_count": 210
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 247,
+          "tp": 27,
+          "fp": 220,
+          "fn": 183,
+          "tn": 0,
+          "mislocalized_frames": 183,
+          "precision": 0.10931174089068826,
+          "recall": 0.12857142857142856,
+          "f1": 0.11816192560175055,
+          "mean_error_when_both_visible_px": 290.3665637088277,
+          "median_error_when_both_visible_px": 336.57699168226145,
+          "error_sample_count": 210
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 210,
+        "inside_used_roi": 210
+      }
+    },
+    {
+      "video": "1_09_15.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_09_15.mp4",
+        "mode": "roi",
+        "frames": 247,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.65375344129386,
+        "mean_crop_area_fraction": 0.4871794871794872,
+        "wall_seconds": 11.825800399999935,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 247,
+          "tp": 57,
+          "fp": 180,
+          "fn": 153,
+          "tn": 2,
+          "mislocalized_frames": 145,
+          "precision": 0.24050632911392406,
+          "recall": 0.2714285714285714,
+          "f1": 0.2550335570469799,
+          "mean_error_when_both_visible_px": 236.73539753098842,
+          "median_error_when_both_visible_px": 255.9228941222892,
+          "error_sample_count": 202
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 247,
+          "tp": 57,
+          "fp": 180,
+          "fn": 153,
+          "tn": 2,
+          "mislocalized_frames": 145,
+          "precision": 0.24050632911392406,
+          "recall": 0.2714285714285714,
+          "f1": 0.2550335570469799,
+          "mean_error_when_both_visible_px": 236.73539753098842,
+          "median_error_when_both_visible_px": 255.9228941222892,
+          "error_sample_count": 202
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 247,
+          "tp": 58,
+          "fp": 179,
+          "fn": 152,
+          "tn": 2,
+          "mislocalized_frames": 144,
+          "precision": 0.24472573839662448,
+          "recall": 0.2761904761904762,
+          "f1": 0.2595078299776286,
+          "mean_error_when_both_visible_px": 236.73539753098842,
+          "median_error_when_both_visible_px": 255.9228941222892,
+          "error_sample_count": 202
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 210,
+        "inside_used_roi": 157
+      }
+    },
+    {
+      "video": "1_10_16.mp4",
+      "mode": "full",
+      "summary": {
+        "video": "1_10_16.mp4",
+        "mode": "full",
+        "frames": 349,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.49751690544234,
+        "mean_crop_area_fraction": 1.0,
+        "wall_seconds": 16.648509999999987,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 349,
+          "tp": 19,
+          "fp": 313,
+          "fn": 293,
+          "tn": 0,
+          "mislocalized_frames": 276,
+          "precision": 0.0572289156626506,
+          "recall": 0.060897435897435896,
+          "f1": 0.059006211180124224,
+          "mean_error_when_both_visible_px": 248.25414233688497,
+          "median_error_when_both_visible_px": 219.82343031662623,
+          "error_sample_count": 295
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 349,
+          "tp": 22,
+          "fp": 310,
+          "fn": 290,
+          "tn": 0,
+          "mislocalized_frames": 273,
+          "precision": 0.06626506024096386,
+          "recall": 0.07051282051282051,
+          "f1": 0.06832298136645963,
+          "mean_error_when_both_visible_px": 248.25414233688497,
+          "median_error_when_both_visible_px": 219.82343031662623,
+          "error_sample_count": 295
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 349,
+          "tp": 22,
+          "fp": 310,
+          "fn": 290,
+          "tn": 0,
+          "mislocalized_frames": 273,
+          "precision": 0.06626506024096386,
+          "recall": 0.07051282051282051,
+          "f1": 0.06832298136645963,
+          "mean_error_when_both_visible_px": 248.25414233688497,
+          "median_error_when_both_visible_px": 219.82343031662623,
+          "error_sample_count": 295
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 312,
+        "inside_used_roi": 312
+      }
+    },
+    {
+      "video": "1_10_16.mp4",
+      "mode": "roi",
+      "summary": {
+        "video": "1_10_16.mp4",
+        "mode": "roi",
+        "frames": 349,
+        "original_size": [
+          1280,
+          720
+        ],
+        "video_fps": 30.0,
+        "input_size": 640,
+        "confidence": 0.25,
+        "roi_size": 640,
+        "refresh_frames": 10,
+        "full_search_interval": 30,
+        "mean_processing_ms": 46.71808510027581,
+        "mean_crop_area_fraction": 0.5224450811843363,
+        "wall_seconds": 16.721042200000284,
+        "note": "2D causal adaptation, not original 3D feedback. Same network input size means cropping does not inherently reduce network FLOPs."
+      },
+      "metrics": {
+        "5.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 5.0,
+          "frames": 349,
+          "tp": 61,
+          "fp": 251,
+          "fn": 251,
+          "tn": 1,
+          "mislocalized_frames": 215,
+          "precision": 0.1955128205128205,
+          "recall": 0.1955128205128205,
+          "f1": 0.1955128205128205,
+          "mean_error_when_both_visible_px": 217.81844399334744,
+          "median_error_when_both_visible_px": 215.18135832396138,
+          "error_sample_count": 276
+        },
+        "10.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 10.0,
+          "frames": 349,
+          "tp": 62,
+          "fp": 250,
+          "fn": 250,
+          "tn": 1,
+          "mislocalized_frames": 214,
+          "precision": 0.1987179487179487,
+          "recall": 0.1987179487179487,
+          "f1": 0.1987179487179487,
+          "mean_error_when_both_visible_px": 217.81844399334744,
+          "median_error_when_both_visible_px": 215.18135832396138,
+          "error_sample_count": 276
+        },
+        "20.0": {
+          "metric": "custom single-point tolerance evaluation, not box mAP",
+          "tolerance_original_pixels": 20.0,
+          "frames": 349,
+          "tp": 62,
+          "fp": 250,
+          "fn": 250,
+          "tn": 1,
+          "mislocalized_frames": 214,
+          "precision": 0.1987179487179487,
+          "recall": 0.1987179487179487,
+          "f1": 0.1987179487179487,
+          "mean_error_when_both_visible_px": 217.81844399334744,
+          "median_error_when_both_visible_px": 215.18135832396138,
+          "error_sample_count": 276
+        }
+      },
+      "roi_coverage_diagnostic_only": {
+        "visible_frames": 312,
+        "inside_used_roi": 299
+      }
+    }
+  ],
+  "aggregate": {
+    "full": {
+      "5.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 5.0,
+        "frames": 12003,
+        "tp": 1259,
+        "fp": 4553,
+        "fn": 8691,
+        "tn": 1346,
+        "mislocalized_frames": 3846,
+        "precision": 0.2166207845836201,
+        "recall": 0.12653266331658292,
+        "f1": 0.15975130059637102,
+        "mean_error_when_both_visible_px": 165.4494074559491,
+        "median_error_when_both_visible_px": 159.58474201100654,
+        "error_sample_count": 5105
+      },
+      "10.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 10.0,
+        "frames": 12003,
+        "tp": 1453,
+        "fp": 4359,
+        "fn": 8497,
+        "tn": 1346,
+        "mislocalized_frames": 3652,
+        "precision": 0.25,
+        "recall": 0.14603015075376885,
+        "f1": 0.1843674660576069,
+        "mean_error_when_both_visible_px": 165.4494074559491,
+        "median_error_when_both_visible_px": 159.58474201100654,
+        "error_sample_count": 5105
+      },
+      "20.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 20.0,
+        "frames": 12003,
+        "tp": 1468,
+        "fp": 4344,
+        "fn": 8482,
+        "tn": 1346,
+        "mislocalized_frames": 3637,
+        "precision": 0.25258086717136957,
+        "recall": 0.14753768844221105,
+        "f1": 0.1862707778200736,
+        "mean_error_when_both_visible_px": 165.4494074559491,
+        "median_error_when_both_visible_px": 159.58474201100654,
+        "error_sample_count": 5105
+      }
+    },
+    "roi": {
+      "5.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 5.0,
+        "frames": 12003,
+        "tp": 2203,
+        "fp": 3922,
+        "fn": 7747,
+        "tn": 1336,
+        "mislocalized_frames": 3205,
+        "precision": 0.35967346938775513,
+        "recall": 0.2214070351758794,
+        "f1": 0.27409020217729396,
+        "mean_error_when_both_visible_px": 158.37902319209286,
+        "median_error_when_both_visible_px": 99.09851000948696,
+        "error_sample_count": 5408
+      },
+      "10.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 10.0,
+        "frames": 12003,
+        "tp": 2390,
+        "fp": 3735,
+        "fn": 7560,
+        "tn": 1336,
+        "mislocalized_frames": 3018,
+        "precision": 0.3902040816326531,
+        "recall": 0.24020100502512562,
+        "f1": 0.2973561430793157,
+        "mean_error_when_both_visible_px": 158.37902319209286,
+        "median_error_when_both_visible_px": 99.09851000948696,
+        "error_sample_count": 5408
+      },
+      "20.0": {
+        "metric": "custom single-point tolerance evaluation, not box mAP",
+        "tolerance_original_pixels": 20.0,
+        "frames": 12003,
+        "tp": 2407,
+        "fp": 3718,
+        "fn": 7543,
+        "tn": 1336,
+        "mislocalized_frames": 3001,
+        "precision": 0.3929795918367347,
+        "recall": 0.24190954773869347,
+        "f1": 0.2994712286158631,
+        "mean_error_when_both_visible_px": 158.37902319209286,
+        "median_error_when_both_visible_px": 99.09851000948696,
+        "error_sample_count": 5408
+      }
+    }
+  }
+}

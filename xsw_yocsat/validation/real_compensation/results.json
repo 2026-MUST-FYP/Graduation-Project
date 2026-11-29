@@ -1,0 +1,123 @@
+{
+  "dataset": "real TrackNetV2 author archive",
+  "seed": 42,
+  "steps": 2000,
+  "window_length": 33,
+  "training_windows": 2380,
+  "validation_windows": 153,
+  "test_windows": 168,
+  "validation_best_normalized_mse": 0.0003647498620576621,
+  "elapsed_seconds": 18.2118774999999,
+  "results_by_gap_frames": {
+    "1": {
+      "unet": {
+        "points": 168,
+        "mean_error_px": 12.173936610860784,
+        "median_error_px": 10.651383716229102,
+        "p95_error_px": 25.809242889247653,
+        "within_5px": 0.10714285714285714,
+        "within_10px": 0.44642857142857145
+      },
+      "linear": {
+        "points": 168,
+        "mean_error_px": 3.3371860393572166,
+        "median_error_px": 2.0615612552730127,
+        "p95_error_px": 9.307742819981563,
+        "within_5px": 0.8095238095238095,
+        "within_10px": 0.9583333333333334
+      },
+      "natural_cubic": {
+        "points": 168,
+        "mean_error_px": 3.8395478688314246,
+        "median_error_px": 2.477436362412334,
+        "p95_error_px": 11.577171568690337,
+        "within_5px": 0.7440476190476191,
+        "within_10px": 0.9226190476190477
+      }
+    },
+    "3": {
+      "unet": {
+        "points": 504,
+        "mean_error_px": 17.558580012496233,
+        "median_error_px": 15.444234861013397,
+        "p95_error_px": 40.680986994632626,
+        "within_5px": 0.04365079365079365,
+        "within_10px": 0.23412698412698413
+      },
+      "linear": {
+        "points": 504,
+        "mean_error_px": 6.411400188861118,
+        "median_error_px": 3.3540931698003638,
+        "p95_error_px": 22.588719847459814,
+        "within_5px": 0.6329365079365079,
+        "within_10px": 0.8273809523809523
+      },
+      "natural_cubic": {
+        "points": 504,
+        "mean_error_px": 6.4930420378412235,
+        "median_error_px": 3.566360912322995,
+        "p95_error_px": 22.980086472688708,
+        "within_5px": 0.6408730158730159,
+        "within_10px": 0.8234126984126984
+      }
+    },
+    "5": {
+      "unet": {
+        "points": 840,
+        "mean_error_px": 23.56908562924965,
+        "median_error_px": 19.8838385340469,
+        "p95_error_px": 55.42549493443101,
+        "within_5px": 0.03333333333333333,
+        "within_10px": 0.14404761904761904
+      },
+      "linear": {
+        "points": 840,
+        "mean_error_px": 9.726975630543938,
+        "median_error_px": 5.099013832531049,
+        "p95_error_px": 34.43342692821536,
+        "within_5px": 0.4738095238095238,
+        "within_10px": 0.7404761904761905
+      },
+      "natural_cubic": {
+        "points": 840,
+        "mean_error_px": 9.288255608118938,
+        "median_error_px": 4.596504069494394,
+        "p95_error_px": 36.01431900083261,
+        "within_5px": 0.5142857142857142,
+        "within_10px": 0.7357142857142858
+      }
+    },
+    "10": {
+      "unet": {
+        "points": 1680,
+        "mean_error_px": 29.91590825459102,
+        "median_error_px": 23.562694123560007,
+        "p95_error_px": 80.48577636206004,
+        "within_5px": 0.03571428571428571,
+        "within_10px": 0.11369047619047619
+      },
+      "linear": {
+        "points": 1680,
+        "mean_error_px": 22.046241758988174,
+        "median_error_px": 13.408702336283206,
+        "p95_error_px": 75.75346749144258,
+        "within_5px": 0.1392857142857143,
+        "within_10px": 0.3464285714285714
+      },
+      "natural_cubic": {
+        "points": 1680,
+        "mean_error_px": 16.75313174873685,
+        "median_error_px": 8.757269820840175,
+        "p95_error_px": 61.447688896298715,
+        "within_5px": 0.29404761904761906,
+        "within_10px": 0.5380952380952381
+      }
+    }
+  },
+  "limitations": [
+    "2D offline compensation, not stereo or causal prediction",
+    "Only fully visible annotated windows; no claim on truly occluded frames",
+    "Model architecture is a reconstruction hypothesis",
+    "Correlated windows; no independent-point confidence intervals claimed"
+  ]
+}

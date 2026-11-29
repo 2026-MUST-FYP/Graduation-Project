@@ -1,0 +1,29 @@
+{
+  "note": "CoT master snapshot; upstream commit not recorded. Exact downloaded bytes identified by SHA256.",
+  "files": [
+    {
+      "file": "cotnet.py",
+      "source": "https://raw.githubusercontent.com/JDAI-CV/CoTNet/master/models/cotnet.py",
+      "sha256": "49f70165fb2b5c9e9c736be7975e3e86dbeee06a75c4ef56e39d50c90d267129",
+      "bytes": 10018
+    },
+    {
+      "file": "cot_local.py",
+      "source": "https://raw.githubusercontent.com/JDAI-CV/CoTNet/master/cupy_layers/aggregation_zeropad.py",
+      "sha256": "45d3dee596b5b19344f0cefe29641d0cdae4fd6ac36fff68281063d11180433d",
+      "bytes": 15157
+    },
+    {
+      "file": "cot_LICENSE",
+      "source": "https://raw.githubusercontent.com/JDAI-CV/CoTNet/master/LICENSE",
+      "sha256": "fd3d72a362560277213e7c9621e71e88fdb8231f38838d3bf1c7ffeb1e52de0f",
+      "bytes": 18006
+    },
+    {
+      "file": "ultralytics-8.3.0-LICENSE",
+      "source": "installed ultralytics 8.3.0 distribution",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    }
+  ]
+}
