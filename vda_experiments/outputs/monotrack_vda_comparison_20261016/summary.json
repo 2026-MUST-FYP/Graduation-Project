@@ -1,0 +1,292 @@
+{
+  "frame_alignment": "video/2D/hits/VDA IDs 0..516 at 30 fps; reconstructed rows have explicit frames 29..452",
+  "camera": {
+    "court_points_xy": [
+      [
+        105.0,
+        663.0
+      ],
+      [
+        431.0,
+        257.0
+      ],
+      [
+        870.0,
+        283.0
+      ],
+      [
+        758.0,
+        709.0
+      ],
+      [
+        254.0,
+        265.0
+      ],
+      [
+        880.0,
+        302.0
+      ]
+    ],
+    "projection_P": [
+      [
+        70.30854053123956,
+        -26.911585295354193,
+        -46.77830390871527,
+        430.9961867407393
+      ],
+      [
+        3.7010089734685425,
+        13.980931644976183,
+        -106.39400520376545,
+        257.06506930581656
+      ],
+      [
+        -0.001907957278695192,
+        -0.02460472858721986,
+        -0.08623188986787972,
+        1.0
+      ]
+    ],
+    "intrinsic_like_K": [
+      [
+        808.4475411036673,
+        36.88263241071601,
+        567.0359355687826
+      ],
+      [
+        0.0,
+        -479.7310918350256,
+        1096.7717430392452
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "proper_rotation_R": [
+      [
+        0.9906656188727967,
+        -0.13528970537262103,
+        0.016683141297970126
+      ],
+      [
+        -0.13464448612764765,
+        -0.9520743846862685,
+        0.2746365386828291
+      ],
+      [
+        -0.021271904917057327,
+        -0.2743192695463678,
+        -0.9614033723764167
+      ]
+    ],
+    "translation_t_m": [
+      -2.766383950006869,
+      19.51495145891143,
+      11.149046760420442
+    ],
+    "camera_center_world_m": [
+      5.605303541467933,
+      21.263820496338354,
+      5.405364407334116
+    ],
+    "depth_formula": "(P[2,:3] dot [X,Y,Z] + P[2,3]) / norm(P[2,:3])",
+    "projection_reproduction_max_px": {
+      "baseline_aligned": 1.182402655055394e-10,
+      "time_aligned": 1.0882228332444559e-10
+    },
+    "note": "K/R/t are a mathematical factorization of an uncalibrated 6-point DLT, not independently measured camera parameters; fy sign follows image-y convention."
+  },
+  "variants": {
+    "baseline_aligned": {
+      "all_visible_valid": {
+        "n": 396,
+        "pearson_level": 0.25698729491691674,
+        "median_monotrack_z_m": 8.185679794820189,
+        "median_vda_m": 9.266841411590576,
+        "median_signed_difference_m": -1.0366947932129236,
+        "median_absolute_difference_m": 1.5146589395091237,
+        "p90_absolute_difference_m": 3.7068995996037892
+      },
+      "quality_subset": {
+        "n": 196,
+        "pearson_level": 0.05616995540812077,
+        "median_monotrack_z_m": 8.18605450775165,
+        "median_vda_m": 8.923543930053711,
+        "median_signed_difference_m": -0.47403971403601997,
+        "median_absolute_difference_m": 1.1203675649820584,
+        "p90_absolute_difference_m": 2.3257898469056517
+      },
+      "reprojection_finite_count": 393,
+      "reprojection_median_px": 17.97780223085305,
+      "reprojection_p90_px": 94.24968265570999,
+      "same_shot_trend_all": {
+        "consecutive_same_shot_pairs": 379,
+        "delta_pearson": -0.11637427534085969,
+        "same_direction_fraction": 0.40633245382585753,
+        "median_abs_monotrack_step_m": 0.09001954480456575,
+        "median_abs_vda_step_m": 0.2234954833984375
+      },
+      "same_shot_trend_quality": {
+        "consecutive_same_shot_pairs": 182,
+        "delta_pearson": -0.27586819128098194,
+        "same_direction_fraction": 0.3626373626373626,
+        "median_abs_monotrack_step_m": 0.06900628837501444,
+        "median_abs_vda_step_m": 0.1941547393798828
+      }
+    },
+    "time_aligned": {
+      "all_visible_valid": {
+        "n": 396,
+        "pearson_level": 0.3982875637493524,
+        "median_monotrack_z_m": 8.275102006749265,
+        "median_vda_m": 9.266841411590576,
+        "median_signed_difference_m": -0.9823881018272012,
+        "median_absolute_difference_m": 1.575912868537218,
+        "p90_absolute_difference_m": 3.4280832762041524
+      },
+      "quality_subset": {
+        "n": 227,
+        "pearson_level": 0.017139381222432564,
+        "median_monotrack_z_m": 8.173357664885721,
+        "median_vda_m": 8.933647155761719,
+        "median_signed_difference_m": -0.5220272935538794,
+        "median_absolute_difference_m": 1.2354800892748852,
+        "p90_absolute_difference_m": 2.5848847139886546
+      },
+      "reprojection_finite_count": 393,
+      "reprojection_median_px": 12.390361712809367,
+      "reprojection_p90_px": 142.68139827895308,
+      "same_shot_trend_all": {
+        "consecutive_same_shot_pairs": 379,
+        "delta_pearson": -0.0856506078995678,
+        "same_direction_fraction": 0.41424802110817943,
+        "median_abs_monotrack_step_m": 0.09827844977604894,
+        "median_abs_vda_step_m": 0.2234954833984375
+      },
+      "same_shot_trend_quality": {
+        "consecutive_same_shot_pairs": 215,
+        "delta_pearson": -0.2536770324711505,
+        "same_direction_fraction": 0.39069767441860465,
+        "median_abs_monotrack_step_m": 0.07241262764440926,
+        "median_abs_vda_step_m": 0.20539426803588867
+      }
+    }
+  },
+  "occlusion_frames": [
+    29,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    322,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353
+  ],
+  "real_hit_frames": [
+    29,
+    49,
+    73,
+    112,
+    130,
+    158,
+    186,
+    224,
+    242,
+    267,
+    294,
+    322,
+    373,
+    399,
+    428,
+    453
+  ],
+  "shot_anomaly_rule": "Baseline court-boundary violation OR start boundary jump >1 m OR median reprojection >30 px; descriptive flags, not ground truth",
+  "flagged_shots": [
+    {
+      "shot_index": 2,
+      "start_frame": 73,
+      "end_frame_exclusive": 112
+    },
+    {
+      "shot_index": 3,
+      "start_frame": 112,
+      "end_frame_exclusive": 130
+    },
+    {
+      "shot_index": 4,
+      "start_frame": 130,
+      "end_frame_exclusive": 158
+    },
+    {
+      "shot_index": 6,
+      "start_frame": 186,
+      "end_frame_exclusive": 224
+    },
+    {
+      "shot_index": 7,
+      "start_frame": 224,
+      "end_frame_exclusive": 242
+    },
+    {
+      "shot_index": 8,
+      "start_frame": 242,
+      "end_frame_exclusive": 267
+    },
+    {
+      "shot_index": 9,
+      "start_frame": 267,
+      "end_frame_exclusive": 294
+    },
+    {
+      "shot_index": 11,
+      "start_frame": 322,
+      "end_frame_exclusive": 373
+    },
+    {
+      "shot_index": 12,
+      "start_frame": 373,
+      "end_frame_exclusive": 399
+    },
+    {
+      "shot_index": 13,
+      "start_frame": 399,
+      "end_frame_exclusive": 428
+    }
+  ],
+  "clip_392_518_sensitivity": {
+    "392": {
+      "frames": 32,
+      "quality_frames": 3,
+      "median_abs_difference_all_m": 3.7388319477633143,
+      "median_abs_difference_quality_m": 1.212957206236517
+    },
+    "518": {
+      "frames": 32,
+      "quality_frames": 3,
+      "median_abs_difference_all_m": 4.044424498496757,
+      "median_abs_difference_quality_m": 1.6343162684313413
+    }
+  }
+}

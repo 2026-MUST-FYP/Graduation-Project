@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "verified_files": 245,
+  "numeric": {
+    "392": {
+      "n": 18,
+      "ball_median_abs_m": 0.06590175844953006,
+      "control_median_abs_m": 0.07171092681614866,
+      "ball_abs_gt_control_count": 8
+    },
+    "518": {
+      "n": 18,
+      "ball_median_abs_m": 0.07618474482592053,
+      "control_median_abs_m": 0.05643773090143167,
+      "ball_abs_gt_control_count": 9
+    },
+    "714": {
+      "n": 18,
+      "ball_median_abs_m": 0.23155442302146945,
+      "control_median_abs_m": 0.03811321307627491,
+      "ball_abs_gt_control_count": 12
+    }
+  },
+  "model_inference": false,
+  "full_rally_npz_included": false,
+  "source_rgb_matches_cache": true
+}

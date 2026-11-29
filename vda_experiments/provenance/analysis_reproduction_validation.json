@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "model_inference": false,
+  "steps": [
+    {
+      "script": "shuttle_compare.py",
+      "returncode": 0
+    },
+    {
+      "script": "shuttle_background_control.py",
+      "returncode": 0
+    },
+    {
+      "script": "analyze_vda_temporal.py",
+      "returncode": 0
+    },
+    {
+      "script": "analyze_shuttle_near_native.py",
+      "returncode": 0
+    }
+  ],
+  "csv_checks": [
+    {
+      "csv": "shuttle_diagnostic_20261016/paired_frame_comparison.csv",
+      "rows": 32,
+      "max_numeric_difference": 0.0
+    },
+    {
+      "csv": "shuttle_background_control_20261016/paired_frame_residuals.csv",
+      "rows": 64,
+      "max_numeric_difference": 0.0
+    },
+    {
+      "csv": "vda_temporal_context_20261017/paired_context_differences.csv",
+      "rows": 32,
+      "max_numeric_difference": 0.0
+    },
+    {
+      "csv": "shuttle_near_native_20261020/paired_frame_comparison.csv",
+      "rows": 32,
+      "max_numeric_difference": 0.0
+    }
+  ]
+}

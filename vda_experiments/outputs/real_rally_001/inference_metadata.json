@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-10-15T16:58:41.645396+00:00",
+  "input": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\video.mp4",
+  "source": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 517,
+    "duration_seconds": 17.233333333333334
+  },
+  "model": "Metric-Video-Depth-Anything-Small",
+  "model_config": {
+    "encoder": "vits",
+    "features": 64,
+    "out_channels": [
+      48,
+      96,
+      192,
+      384
+    ],
+    "metric": true
+  },
+  "checkpoint": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\checkpoints\\metric_video_depth_anything_vits.pth",
+  "checkpoint_sha256": "3c28432b4e1f0d7bb31cad5151b6313b49457db5aa58d82e85bfb0f8b1311b33",
+  "repository": "https://github.com/DepthAnything/Video-Depth-Anything",
+  "commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:15:38) [MSC v.1942 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\hongji\\anaconda3\\envs\\video-depth-anything\\python.exe",
+  "torch": "2.1.1",
+  "cuda_runtime": "12.1",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "vram_bytes": 4294639616,
+  "precision": "float32",
+  "input_size": 392,
+  "max_res": 1280,
+  "max_len": -1,
+  "target_fps": -1,
+  "temporal_stride": 1,
+  "temporal_downsampling": false,
+  "infer_len": 32,
+  "overlap": 10,
+  "streaming": false,
+  "packages": {
+    "torch": "2.1.1",
+    "torchvision": "0.16.1",
+    "numpy": "1.24.3",
+    "opencv-python": "4.8.1.78",
+    "matplotlib": "3.7.5",
+    "imageio": "2.37.0",
+    "imageio-ffmpeg": "0.4.7",
+    "einops": "0.4.1",
+    "easydict": "1.13",
+    "xformers": "0.0.23"
+  },
+  "decoded_shape_thwc": [
+    517,
+    720,
+    1280,
+    3
+  ],
+  "output_fps": 30.0,
+  "decoded_spatial_downsampling": false,
+  "network_input_shape_btchw": [
+    1,
+    32,
+    3,
+    392,
+    700
+  ],
+  "network_spatial_downsampling": true,
+  "inference_seconds": 93.3779222000012,
+  "peak_cuda_allocated_bytes": 2480427008,
+  "peak_cuda_reserved_bytes": 2803892224,
+  "depth_shape_thw": [
+    517,
+    720,
+    1280
+  ],
+  "depth_dtype": "float32",
+  "depth_finite": true,
+  "depth_min": 2.158522605895996,
+  "depth_max": 21.80069923400879,
+  "depth_mean": 7.539512634277344,
+  "inference_fps": 5.536640651445052
+}

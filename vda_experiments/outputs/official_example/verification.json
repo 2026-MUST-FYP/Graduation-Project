@@ -1,0 +1,30 @@
+{
+  "npz_keys": [
+    "depths",
+    "fps",
+    "frame_indices",
+    "timestamps_seconds"
+  ],
+  "depth_shape": [
+    70,
+    540,
+    960
+  ],
+  "dtype": "float32",
+  "finite": true,
+  "frame_mapping_verified": true,
+  "videos": {
+    "rgb.mp4": {
+      "decoded_frames": 70,
+      "all_frames_readable": true
+    },
+    "depth.mp4": {
+      "decoded_frames": 70,
+      "all_frames_readable": true
+    },
+    "rgb_depth.mp4": {
+      "decoded_frames": 70,
+      "all_frames_readable": true
+    }
+  }
+}

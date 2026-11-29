@@ -1,0 +1,44 @@
+﻿brotlicffi @ file:///C:/Users/task_178644395772558/croot/brotlicffi_1786444050549/work
+certifi @ file:///C:/Users/task_OnZ8_yCfQtaOr_0/croot/certifi_1785412608423/work/certifi
+cffi @ file:///C:/Users/task_178669709509663/croot/cffi_1786697233080/work
+charset-normalizer @ file:///C:/Users/task_EGOj6_hZRbGlV_0/croot/charset-normalizer_1782917501208/work
+colorama==0.4.6
+contourpy==1.3.2
+cycler==0.12.1
+easydict==1.13
+einops==0.4.1
+filelock @ file:///C:/Users/task_179145610728396/croot/filelock_1791456233246/work
+fonttools==4.65.0
+fsspec==2025.3.0
+gmpy2 @ file:///C:/Users/task_CBXjOH3vTLmv8_0/croot/gmpy2_1786359536427/work
+idna @ file:///C:/Users/task_179136521149008/croot/idna_1791365349554/work
+imageio==2.37.0
+imageio-ffmpeg==0.4.7
+Jinja2 @ file:///C:/Users/task_178782650646034/croot/jinja2_1787826588578/work
+kiwisolver==1.5.1
+MarkupSafe @ file:///C:/Users/task_178239072904231/croot/markupsafe_1782390847501/work
+matplotlib==3.7.5
+mkl-service @ file:///C:/Users/task_179140494701603/croot/mkl-service_1791405092826/work
+mkl_fft @ file:///C:/b/abs_64riv3lfyn/croot/mkl_fft_1751310924052/work
+mkl_random @ file:///C:/b/abs_47jvsmau4j/croot/mkl_random_1751310922820/work
+mpmath @ file:///C:/b/abs_7833jrbiox/croot/mpmath_1690848321154/work
+networkx @ file:///C:/b/abs_b054htfn9t/croot/networkx_1737043671910/work
+numpy @ file:///C:/b/abs_32_183c6wh/croot/numpy_and_numpy_base_1755089607677/work
+opencv-python==4.8.1.78
+packaging==26.3
+pillow==10.4.0
+pycparser @ file:///C:/Users/task_177495971250430/croot/pycparser_1774959822609/work
+pyparsing==3.3.3
+PySocks @ file:///C:/Users/task_179002186901074/croot/pysocks_1790022027061/work
+python-dateutil==2.9.0.post0
+PyYAML @ file:///C:/miniconda3/conda-bld/pyyaml_1763465513320/work
+requests @ file:///C:/Users/task_179138605429201/croot/requests_1791386634699/work
+six==1.17.0
+sympy @ file:///C:/miniconda3/conda-bld/sympy_1764762978780/work
+torch==2.1.1
+torchvision==0.16.1
+tqdm==4.67.1
+typing_extensions @ file:///C:/Users/task_EDsWzFOYRby3O_0/croot/typing_extensions_1784101035613/work
+urllib3 @ file:///C:/Users/task_179070081914011/croot/urllib3_1790701130724/work
+win_inet_pton @ file:///C:/miniconda3/conda-bld/win_inet_pton_1761746276406/work
+xformers==0.0.23

@@ -1,0 +1,14 @@
+# Run inside the dedicated Conda environment after installing CUDA PyTorch.
+# Intentionally keep opencv-python: infer_metric.py records this package name.
+numpy==1.24.3
+opencv-python==4.8.1.78
+matplotlib==3.7.5
+pillow==10.4.0
+imageio==2.37.0
+imageio-ffmpeg==0.4.7
+einops==0.4.1
+easydict==1.13
+tqdm==4.67.1
+fsspec==2025.3.0
+setuptools==70.3.0
+# xformers==0.0.23 is installed separately with --no-deps to preserve torch.

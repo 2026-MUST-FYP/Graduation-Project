@@ -1,0 +1,34 @@
+{
+  "source_frames": [
+    187,
+    218
+  ],
+  "frame_count": 32,
+  "source_fps": 30,
+  "model": "Metric Video Depth Anything Small vits, FP32",
+  "input_size": 714,
+  "actual_network_input_wh": [
+    1274,
+    714
+  ],
+  "depth_source": "depths_714_clip32.npz",
+  "rgb_source": "../shuttle_diagnostic_20261016/selected32_inputs_baseline.npz",
+  "depth_visualization": "Inferno; fixed 2.0 to 20.0 m; values outside this display range clipped; raw NPZ unchanged",
+  "normal_speed": {
+    "path": "real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_30fps.mp4",
+    "frames": 32,
+    "fps": 30.0,
+    "width": 2560,
+    "height": 774,
+    "bytes": 589785
+  },
+  "slow_preview": {
+    "path": "real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_slow10fps.mp4",
+    "frames": 32,
+    "fps": 10.0,
+    "width": 2560,
+    "height": 774,
+    "bytes": 966821
+  },
+  "preview_png": "rgb_depth_714_f204_preview.png"
+}

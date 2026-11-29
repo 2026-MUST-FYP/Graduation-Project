@@ -1,0 +1,10 @@
+.vscode/
+outputs
+checkpoints
+__pycache__
+*/__pycache__
+*.pyc
+gradio*
+# Packaging-only exception: include the official Metric Small checkpoint via LFS.
+!checkpoints/
+!checkpoints/metric_video_depth_anything_vits.pth

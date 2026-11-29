@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/DepthAnything/Video-Depth-Anything",
+  "commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "checkpoint_repository": "https://huggingface.co/depth-anything/Metric-Video-Depth-Anything-Small",
+  "checkpoint_revision": "273d090f2ce17df50c2872d82c8322c45da5b4dd",
+  "checkpoint_sha256": "3c28432b4e1f0d7bb31cad5151b6313b49457db5aa58d82e85bfb0f8b1311b33",
+  "architecture_changed": false,
+  "weights_changed": false,
+  "network_source_changed": false
+}

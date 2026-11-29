@@ -1,0 +1,331 @@
+{
+  "configuration": {
+    "frames": "187..218 inclusive",
+    "fps": 30,
+    "source_wh": [
+      1280,
+      720
+    ],
+    "network_input_wh": {
+      "392": [
+        700,
+        392
+      ],
+      "518": [
+        924,
+        518
+      ],
+      "714": [
+        1274,
+        714
+      ]
+    },
+    "model": "official Metric Small vits, FP32",
+    "background": "5..9 source-pixel annulus quadratic fit at center",
+    "control": "same RGB-only selected primary no-shuttle point as prior negative-control experiment"
+  },
+  "subsets": {
+    "all32": {
+      "392": {
+        "center": {
+          "n": 32,
+          "median_m": 11.85962724685669,
+          "median_abs_m": 11.85962724685669,
+          "p90_abs_m": 15.339348983764648,
+          "min_m": 6.958460807800293,
+          "max_m": 15.52315902709961,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 32,
+          "median_m": -0.002739099772073317,
+          "median_abs_m": 0.037819781155852716,
+          "p90_abs_m": 0.3963141737555529,
+          "min_m": -0.704845601824303,
+          "max_m": 0.0864084586863818,
+          "negative_count": 17
+        },
+        "control_residual": {
+          "n": 32,
+          "median_m": 0.003675625723629672,
+          "median_abs_m": 0.015127995728604127,
+          "p90_abs_m": 0.34393382634816305,
+          "min_m": -0.3441583401104449,
+          "max_m": 0.5708318828843932,
+          "negative_count": 15
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 32,
+          "median_m": 0.004401447347027521,
+          "median_abs_m": 0.04271306289560872,
+          "p90_abs_m": 0.3304232156296242,
+          "min_m": -0.4241386647226246,
+          "max_m": 0.6451467754569258,
+          "negative_count": 15
+        },
+        "ball_abs_exceeds_control_count": 17,
+        "ball_more_negative_count": 21
+      },
+      "518": {
+        "center": {
+          "n": 32,
+          "median_m": 12.624837875366211,
+          "median_abs_m": 12.624837875366211,
+          "p90_abs_m": 14.427527523040773,
+          "min_m": 6.537101745605469,
+          "max_m": 14.918216705322266,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 32,
+          "median_m": -0.041278264289505096,
+          "median_abs_m": 0.05930004231731267,
+          "p90_abs_m": 0.5377621741739624,
+          "min_m": -1.1190138282384758,
+          "max_m": 0.0853583757390961,
+          "negative_count": 25
+        },
+        "control_residual": {
+          "n": 32,
+          "median_m": 0.0036994994866752506,
+          "median_abs_m": 0.02764348313416498,
+          "p90_abs_m": 0.12788872966974277,
+          "min_m": -0.07105418602008484,
+          "max_m": 0.25390999193591846,
+          "negative_count": 13
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 32,
+          "median_m": 0.010075060226078847,
+          "median_abs_m": 0.036770761731353296,
+          "p90_abs_m": 0.48576994403182455,
+          "min_m": -0.13812293163964284,
+          "max_m": 1.1049489752103163,
+          "negative_count": 10
+        },
+        "ball_abs_exceeds_control_count": 22,
+        "ball_more_negative_count": 25
+      },
+      "714": {
+        "center": {
+          "n": 32,
+          "median_m": 12.320123672485352,
+          "median_abs_m": 12.320123672485352,
+          "p90_abs_m": 13.420040607452393,
+          "min_m": 6.953490734100342,
+          "max_m": 14.266636848449707,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 32,
+          "median_m": -0.0786091856136677,
+          "median_abs_m": 0.12037646442253624,
+          "p90_abs_m": 0.6941686990755871,
+          "min_m": -0.9881558879733294,
+          "max_m": 0.19975575889077035,
+          "negative_count": 22
+        },
+        "control_residual": {
+          "n": 32,
+          "median_m": -0.004325032783648375,
+          "median_abs_m": 0.01907372981330724,
+          "p90_abs_m": 0.47056914431444036,
+          "min_m": -0.441896540987603,
+          "max_m": 0.8284946623731742,
+          "negative_count": 20
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 32,
+          "median_m": 0.0444837880972786,
+          "median_abs_m": 0.09006827585721133,
+          "p90_abs_m": 0.6852860342666007,
+          "min_m": -0.7539140604786141,
+          "max_m": 0.7523183322129459,
+          "negative_count": 7
+        },
+        "ball_abs_exceeds_control_count": 25,
+        "ball_more_negative_count": 22
+      },
+      "714_minus_518": {
+        "center": {
+          "n": 32,
+          "median_m": -0.5166215896606445,
+          "median_abs_m": 0.6351718902587891,
+          "p90_abs_m": 1.4476244926452642,
+          "min_m": -1.6393146514892578,
+          "max_m": 1.8990440368652344,
+          "negative_count": 23
+        },
+        "background": {
+          "n": 32,
+          "median_m": -0.38326157869993516,
+          "median_abs_m": 0.5638403902028601,
+          "p90_abs_m": 1.294040523096723,
+          "min_m": -1.5430762519832637,
+          "max_m": 1.5062920599095335,
+          "negative_count": 22
+        },
+        "ball_residual": {
+          "n": 32,
+          "median_m": -0.006577024885771721,
+          "median_abs_m": 0.12828784408712313,
+          "p90_abs_m": 0.6019837169013108,
+          "min_m": -0.9428635798827987,
+          "max_m": 0.7634830242812995,
+          "negative_count": 16
+        }
+      }
+    },
+    "clear18": {
+      "392": {
+        "center": {
+          "n": 18,
+          "median_m": 13.674257278442383,
+          "median_abs_m": 13.674257278442383,
+          "p90_abs_m": 15.387545394897462,
+          "min_m": 11.506699562072754,
+          "max_m": 15.52315902709961,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 18,
+          "median_m": -0.004751697941863142,
+          "median_abs_m": 0.06590175844953006,
+          "p90_abs_m": 0.5605974622896341,
+          "min_m": -0.704845601824303,
+          "max_m": 0.0864084586863818,
+          "negative_count": 10
+        },
+        "control_residual": {
+          "n": 18,
+          "median_m": 0.03609245105987835,
+          "median_abs_m": 0.07171092681614866,
+          "p90_abs_m": 0.41975644958718134,
+          "min_m": -0.3441583401104449,
+          "max_m": 0.5708318828843932,
+          "negative_count": 5
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 18,
+          "median_m": -0.006140423342917423,
+          "median_abs_m": 0.16972964235809496,
+          "p90_abs_m": 0.3626975219610677,
+          "min_m": -0.4241386647226246,
+          "max_m": 0.6451467754569258,
+          "negative_count": 10
+        },
+        "ball_abs_exceeds_control_count": 8,
+        "ball_more_negative_count": 14
+      },
+      "518": {
+        "center": {
+          "n": 18,
+          "median_m": 13.329363346099854,
+          "median_abs_m": 13.329363346099854,
+          "p90_abs_m": 14.578938293457032,
+          "min_m": 11.718347549438477,
+          "max_m": 14.918216705322266,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 18,
+          "median_m": -0.07578647507455294,
+          "median_abs_m": 0.07618474482592053,
+          "p90_abs_m": 0.33874859319027756,
+          "min_m": -0.8322864490733792,
+          "max_m": 0.0853583757390961,
+          "negative_count": 15
+        },
+        "control_residual": {
+          "n": 18,
+          "median_m": 0.00807415728625216,
+          "median_abs_m": 0.05643773090143167,
+          "p90_abs_m": 0.18504379040698196,
+          "min_m": -0.07105418602008484,
+          "max_m": 0.25390999193591846,
+          "negative_count": 8
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 18,
+          "median_m": -0.002234414514085792,
+          "median_abs_m": 0.05645744161479804,
+          "p90_abs_m": 0.31237654410973603,
+          "min_m": -0.13812293163964284,
+          "max_m": 0.7760052883519517,
+          "negative_count": 9
+        },
+        "ball_abs_exceeds_control_count": 9,
+        "ball_more_negative_count": 14
+      },
+      "714": {
+        "center": {
+          "n": 18,
+          "median_m": 13.174306392669678,
+          "median_abs_m": 13.174306392669678,
+          "p90_abs_m": 13.556941890716553,
+          "min_m": 12.041600227355957,
+          "max_m": 14.266636848449707,
+          "negative_count": 0
+        },
+        "ball_residual": {
+          "n": 18,
+          "median_m": -0.23155442302146945,
+          "median_abs_m": 0.23155442302146945,
+          "p90_abs_m": 0.711709624368353,
+          "min_m": -0.9881558879733294,
+          "max_m": 0.19975575889077035,
+          "negative_count": 13
+        },
+        "control_residual": {
+          "n": 18,
+          "median_m": -0.0054164250232648925,
+          "median_abs_m": 0.03811321307627491,
+          "p90_abs_m": 0.6057178563855126,
+          "min_m": -0.441896540987603,
+          "max_m": 0.8284946623731742,
+          "negative_count": 10
+        },
+        "paired_abs_ball_minus_control": {
+          "n": 18,
+          "median_m": 0.11368055672918942,
+          "median_abs_m": 0.18510277069548486,
+          "p90_abs_m": 0.6626412605855532,
+          "min_m": -0.7539140604786141,
+          "max_m": 0.7523183322129459,
+          "negative_count": 6
+        },
+        "ball_abs_exceeds_control_count": 12,
+        "ball_more_negative_count": 12
+      },
+      "714_minus_518": {
+        "center": {
+          "n": 18,
+          "median_m": -0.6927375793457031,
+          "median_abs_m": 0.8288998603820801,
+          "p90_abs_m": 1.6589306831359865,
+          "min_m": -1.6393146514892578,
+          "max_m": 1.8990440368652344,
+          "negative_count": 15
+        },
+        "background": {
+          "n": 18,
+          "median_m": -0.5194741484824448,
+          "median_abs_m": 0.7264126695188455,
+          "p90_abs_m": 1.3622671875502996,
+          "min_m": -1.5430762519832637,
+          "max_m": 1.5062920599095335,
+          "negative_count": 13
+        },
+        "ball_residual": {
+          "n": 18,
+          "median_m": -0.1414580298194661,
+          "median_abs_m": 0.2027441730409878,
+          "p90_abs_m": 0.6882822837378171,
+          "min_m": -0.9428635798827987,
+          "max_m": 0.7634830242812995,
+          "negative_count": 10
+        }
+      }
+    }
+  }
+}

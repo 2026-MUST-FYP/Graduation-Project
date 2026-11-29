@@ -1,0 +1,922 @@
+[
+  {
+    "package_path": "Video-Depth-Anything/.gitignore",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\.gitignore"
+  },
+  {
+    "package_path": "Video-Depth-Anything/LICENSE",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\LICENSE"
+  },
+  {
+    "package_path": "Video-Depth-Anything/README.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\README.md"
+  },
+  {
+    "package_path": "Video-Depth-Anything/app.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\app.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/assets/example_videos/Tokyo-Walk_rgb.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\assets\\example_videos\\Tokyo-Walk_rgb.mp4"
+  },
+  {
+    "package_path": "Video-Depth-Anything/assets/example_videos/davis_rollercoaster.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\assets\\example_videos\\davis_rollercoaster.mp4"
+  },
+  {
+    "package_path": "Video-Depth-Anything/assets/teaser_video_v2.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\assets\\teaser_video_v2.png"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/README.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\README.md"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/__init__.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\__init__.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/dataset_extract_bonn.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\dataset_extract_bonn.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/dataset_extract_kitti.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\dataset_extract_kitti.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/dataset_extract_nyuv2.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\dataset_extract_nyuv2.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/dataset_extract_scannet.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\dataset_extract_scannet.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/dataset_extract_sintel.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\dataset_extract_sintel.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/dataset_extract/eval_utils.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\dataset_extract\\eval_utils.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/eval.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\eval.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/eval.sh",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\eval.sh"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/eval_500.sh",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\eval_500.sh"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/eval_tae.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\eval_tae.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/eval_tae.sh",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\eval_tae.sh"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/eval/metric.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\eval\\metric.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/benchmark/infer/infer.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\benchmark\\infer\\infer.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/get_weights.sh",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\get_weights.sh"
+  },
+  {
+    "package_path": "Video-Depth-Anything/loss/loss.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\loss\\loss.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/loss/test_loss.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\loss\\test_loss.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/requirements.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\requirements.txt"
+  },
+  {
+    "package_path": "Video-Depth-Anything/run.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\run.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/run_streaming.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\run_streaming.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/utils/dc_utils.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\utils\\dc_utils.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/utils/util.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\utils\\util.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/__init__.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\__init__.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/attention.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\attention.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/block.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\block.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/drop_path.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\drop_path.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/layer_scale.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\layer_scale.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/mlp.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\mlp.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/patch_embed.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\patch_embed.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dinov2_layers/swiglu_ffn.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dinov2_layers\\swiglu_ffn.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dpt.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dpt.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/dpt_temporal.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\dpt_temporal.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/motion_module/attention.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\motion_module\\attention.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/motion_module/motion_module.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\motion_module\\motion_module.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/util/blocks.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\util\\blocks.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/util/transform.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\util\\transform.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/video_depth.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\video_depth.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/video_depth_anything/video_depth_stream.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\video_depth_anything\\video_depth_stream.py"
+  },
+  {
+    "package_path": "Video-Depth-Anything/checkpoints/metric_video_depth_anything_vits.pth",
+    "source_path": "D:\\毕设\\调研阶段\\test\\Video-Depth-Anything\\checkpoints\\metric_video_depth_anything_vits.pth"
+  },
+  {
+    "package_path": "evidence/original_deployment/analyze_shuttle_near_native.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\analyze_shuttle_near_native.py"
+  },
+  {
+    "package_path": "deployment/analyze_shuttle_near_native.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\analyze_shuttle_near_native.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/analyze_vda_temporal.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\analyze_vda_temporal.py"
+  },
+  {
+    "package_path": "deployment/analyze_vda_temporal.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\analyze_vda_temporal.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/checkpoint_info.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\checkpoint_info.json"
+  },
+  {
+    "package_path": "deployment/checkpoint_info.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\checkpoint_info.json"
+  },
+  {
+    "package_path": "evidence/original_deployment/compare_monotrack_vda.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\compare_monotrack_vda.py"
+  },
+  {
+    "package_path": "deployment/compare_monotrack_vda.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\compare_monotrack_vda.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/conda-explicit.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\conda-explicit.txt"
+  },
+  {
+    "package_path": "deployment/conda-explicit.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\conda-explicit.txt"
+  },
+  {
+    "package_path": "evidence/original_deployment/environment-minimal.yml",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\environment-minimal.yml"
+  },
+  {
+    "package_path": "deployment/environment-minimal.yml",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\environment-minimal.yml"
+  },
+  {
+    "package_path": "evidence/original_deployment/environment.yml",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\environment.yml"
+  },
+  {
+    "package_path": "deployment/environment.yml",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\environment.yml"
+  },
+  {
+    "package_path": "evidence/original_deployment/export_shuttle_near_native_video.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\export_shuttle_near_native_video.py"
+  },
+  {
+    "package_path": "deployment/export_shuttle_near_native_video.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\export_shuttle_near_native_video.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/infer_metric.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\infer_metric.py"
+  },
+  {
+    "package_path": "deployment/infer_metric.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\infer_metric.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/official_example.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\official_example.log"
+  },
+  {
+    "package_path": "deployment/official_example.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\official_example.log"
+  },
+  {
+    "package_path": "evidence/original_deployment/official_example_fp16_failed.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\official_example_fp16_failed.log"
+  },
+  {
+    "package_path": "deployment/official_example_fp16_failed.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\official_example_fp16_failed.log"
+  },
+  {
+    "package_path": "evidence/original_deployment/pip-freeze.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\pip-freeze.txt"
+  },
+  {
+    "package_path": "deployment/pip-freeze.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\pip-freeze.txt"
+  },
+  {
+    "package_path": "evidence/original_deployment/probe_fp32_392.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\probe_fp32_392.log"
+  },
+  {
+    "package_path": "deployment/probe_fp32_392.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\probe_fp32_392.log"
+  },
+  {
+    "package_path": "evidence/original_deployment/README.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\README.md"
+  },
+  {
+    "package_path": "evidence/original_deployment/real_rally_001.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\real_rally_001.log"
+  },
+  {
+    "package_path": "deployment/real_rally_001.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\real_rally_001.log"
+  },
+  {
+    "package_path": "evidence/original_deployment/requirements-linux-cloud.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\requirements-linux-cloud.txt"
+  },
+  {
+    "package_path": "deployment/requirements-linux-cloud.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\requirements-linux-cloud.txt"
+  },
+  {
+    "package_path": "evidence/original_deployment/requirements-windows.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\requirements-windows.txt"
+  },
+  {
+    "package_path": "deployment/requirements-windows.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\requirements-windows.txt"
+  },
+  {
+    "package_path": "evidence/original_deployment/run_all.ps1",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\run_all.ps1"
+  },
+  {
+    "package_path": "evidence/original_deployment/shuttle_background_control.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_background_control.py"
+  },
+  {
+    "package_path": "deployment/shuttle_background_control.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_background_control.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/shuttle_compare.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_compare.py"
+  },
+  {
+    "package_path": "deployment/shuttle_compare.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_compare.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/shuttle_diagnostic.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_diagnostic.py"
+  },
+  {
+    "package_path": "deployment/shuttle_diagnostic.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_diagnostic.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/shuttle_near_native.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_near_native.py"
+  },
+  {
+    "package_path": "deployment/shuttle_near_native.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_near_native.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/shuttle_scout.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_scout.py"
+  },
+  {
+    "package_path": "deployment/shuttle_scout.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\shuttle_scout.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/upstream_commit.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\upstream_commit.json"
+  },
+  {
+    "package_path": "deployment/upstream_commit.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\upstream_commit.json"
+  },
+  {
+    "package_path": "evidence/original_deployment/verify_outputs.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\verify_outputs.py"
+  },
+  {
+    "package_path": "deployment/verify_outputs.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\verify_outputs.py"
+  },
+  {
+    "package_path": "evidence/original_deployment/write_report.py",
+    "source_path": "D:\\毕设\\调研阶段\\test\\deployment\\write_report.py"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/GROUP_MEETING_SUMMARY.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\GROUP_MEETING_SUMMARY.md"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_3d_baseline_aligned.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_3d_baseline_aligned.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_court_geometry.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_court_geometry.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_hit_boundary_jumps.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_hit_boundary_jumps.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_reprojection_curve.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_reprojection_curve.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_reprojection_examples.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_reprojection_examples.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/mono_vda_depth_curves.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\mono_vda_depth_curves.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/README.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\README.md"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_adjacent_changes.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_adjacent_changes.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_context_differences.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_context_differences.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_context_maps.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_context_maps.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_control_distribution.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_control_distribution.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_control_keyframes.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_control_keyframes.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_example_preview.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_example_preview.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_local_residual.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_local_residual.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_rally_preview.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_rally_preview.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_rgb_resolution.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_rgb_resolution.png"
+  },
+  {
+    "package_path": "outputs/group_meeting_summary_20261017/ppt_images/vda_temporal_curves.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\group_meeting_summary_20261017\\ppt_images\\vda_temporal_curves.png"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/analysis.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\analysis.log"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/ANALYSIS.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\ANALYSIS.md"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/clip_392_518_sensitivity.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\clip_392_518_sensitivity.csv"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/depth_and_difference_curves.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\depth_and_difference_curves.png"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/frame_depth_comparison.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\frame_depth_comparison.csv"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/keyframe_depth_patches.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\keyframe_depth_patches.png"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/keyframe_rgb_comparison.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\keyframe_rgb_comparison.png"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/quality_and_anomalies.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\quality_and_anomalies.png"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/shot_summary.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\shot_summary.csv"
+  },
+  {
+    "package_path": "outputs/monotrack_vda_comparison_20261016/summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\monotrack_vda_comparison_20261016\\summary.json"
+  },
+  {
+    "package_path": "outputs/official_example/depth.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\depth.mp4"
+  },
+  {
+    "package_path": "outputs/official_example/depths.npz",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\depths.npz"
+  },
+  {
+    "package_path": "outputs/official_example/inference_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\inference_metadata.json"
+  },
+  {
+    "package_path": "outputs/official_example/preview.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\preview.png"
+  },
+  {
+    "package_path": "outputs/official_example/rgb.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\rgb.mp4"
+  },
+  {
+    "package_path": "outputs/official_example/rgb_depth.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\rgb_depth.mp4"
+  },
+  {
+    "package_path": "outputs/official_example/run_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\run_metadata.json"
+  },
+  {
+    "package_path": "outputs/official_example/verification.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\official_example\\verification.json"
+  },
+  {
+    "package_path": "outputs/probe_fp32_392/run_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\probe_fp32_392\\run_metadata.json"
+  },
+  {
+    "package_path": "outputs/real_rally_001/depth.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\depth.mp4"
+  },
+  {
+    "package_path": "outputs/real_rally_001/inference_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\inference_metadata.json"
+  },
+  {
+    "package_path": "outputs/real_rally_001/preview.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\preview.png"
+  },
+  {
+    "package_path": "outputs/real_rally_001/rgb.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\rgb.mp4"
+  },
+  {
+    "package_path": "outputs/real_rally_001/rgb_depth.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\rgb_depth.mp4"
+  },
+  {
+    "package_path": "outputs/real_rally_001/run_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\run_metadata.json"
+  },
+  {
+    "package_path": "outputs/real_rally_001/verification.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\real_rally_001\\verification.json"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/analysis.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\analysis.log"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/CONTROL_ANALYSIS.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\CONTROL_ANALYSIS.md"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/control_points.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\control_points.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/control_rgb_contact.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\control_rgb_contact.png"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/keyframe_residual_maps.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\keyframe_residual_maps.png"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/paired_frame_residuals.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\paired_frame_residuals.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/paired_residual_timeseries.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\paired_residual_timeseries.png"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/residuals_all_points.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\residuals_all_points.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/residual_distributions.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\residual_distributions.png"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/selection_protocol.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\selection_protocol.json"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\summary.json"
+  },
+  {
+    "package_path": "outputs/shuttle_background_control_20261016/summary_statistics.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_background_control_20261016\\summary_statistics.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/alignment_and_selection.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\alignment_and_selection.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/all32_local_profiles.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\all32_local_profiles.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/baseline_summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\baseline_summary.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/bright_blob_size_estimates.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\bright_blob_size_estimates.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/center_vs_background_clear18.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\center_vs_background_clear18.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/comparison.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\comparison.log"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/comparison_summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\comparison_summary.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/depths_392_clip32.npz",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\depths_392_clip32.npz"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/depths_518_clip32.npz",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\depths_518_clip32.npz"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/DIAGNOSIS.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\DIAGNOSIS.md"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/existing392_all_valid_points.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\existing392_all_valid_points.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/inference_392_control.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\inference_392_control.log"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/inference_392_status.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\inference_392_status.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/inference_518.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\inference_518.log"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/inference_518_status.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\inference_518_status.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/local_depth_392_clip.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\local_depth_392_clip.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/local_depth_392_existing.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\local_depth_392_existing.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/local_depth_518_clip.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\local_depth_518_clip.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/local_residual_comparison.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\local_residual_comparison.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/paired_frame_comparison.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\paired_frame_comparison.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/per_frame_depth_comparison.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\per_frame_depth_comparison.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/prepare.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\prepare.log"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/rgb_resolution_comparison.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\rgb_resolution_comparison.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/rgb_visibility_metrics.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\rgb_visibility_metrics.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/scout_1.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\scout_1.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/scout_2.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\scout_2.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/scout_3.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\scout_3.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/selected32_existing392.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\selected32_existing392.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/selected32_inputs_baseline.npz",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\selected32_inputs_baseline.npz"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/selected32_rgb_contact.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\selected32_rgb_contact.png"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/selection_candidates.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\selection_candidates.json"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/stats_392_clip.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\stats_392_clip.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/stats_392_existing.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\stats_392_existing.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_diagnostic_20261016/stats_518_clip.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_diagnostic_20261016\\stats_518_clip.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/ball_vs_control_residuals.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\ball_vs_control_residuals.png"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/comparison_summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\comparison_summary.json"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/depths_714_clip32.npz",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\depths_714_clip32.npz"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/inference_status.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\inference_status.json"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/keyframe_residual_maps.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\keyframe_residual_maps.png"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/paired_frame_comparison.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\paired_frame_comparison.csv"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_30fps.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_30fps.mp4"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_slow10fps.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\real_rally_001_f187-218_RGB_vs_VDA_MetricSmall_input714_1274x714_FP32_slow10fps.mp4"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/REPORT.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\REPORT.md"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/resolution_curves.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\resolution_curves.png"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/rgb_depth_714_f204_preview.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\rgb_depth_714_f204_preview.png"
+  },
+  {
+    "package_path": "outputs/shuttle_near_native_20261020/video_export_metadata.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\shuttle_near_native_20261020\\video_export_metadata.json"
+  },
+  {
+    "package_path": "outputs/teaching_guide_20261017/README.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\teaching_guide_20261017\\README.md"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/adjacent_changes.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\adjacent_changes.csv"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/analysis.log",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\analysis.log"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/frame_metrics.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\frame_metrics.csv"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/paired_context_differences.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\paired_context_differences.csv"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/presentation_adjacent_changes.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\presentation_adjacent_changes.png"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/presentation_context_differences.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\presentation_context_differences.png"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/presentation_context_maps.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\presentation_context_maps.png"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/presentation_depth_curves.png",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\presentation_depth_curves.png"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/summary.json",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\summary.json"
+  },
+  {
+    "package_path": "outputs/vda_temporal_context_20261017/TEMPORAL_ANALYSIS.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\outputs\\vda_temporal_context_20261017\\TEMPORAL_ANALYSIS.md"
+  },
+  {
+    "package_path": "AUTODL_RUNBOOK.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\AUTODL_RUNBOOK.md"
+  },
+  {
+    "package_path": "EXPERIMENT_LOG.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\EXPERIMENT_LOG.md"
+  },
+  {
+    "package_path": "RESULTS.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\RESULTS.md"
+  },
+  {
+    "package_path": "VDA离线学习手册.md",
+    "source_path": "D:\\毕设\\调研阶段\\test\\VDA离线学习手册.md"
+  },
+  {
+    "package_path": "data/real_rally_001/video.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\video.mp4"
+  },
+  {
+    "package_path": "data/real_rally_001/trajectory.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\trajectory.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/fps.txt",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\fps.txt"
+  },
+  {
+    "package_path": "data/real_rally_001/hits.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\hits.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/court.out",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\court.out"
+  },
+  {
+    "package_path": "data/real_rally_001/manifest.json",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\manifest.json"
+  },
+  {
+    "package_path": "data/real_rally_001/rally_player_bottom.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_bottom.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/rally_player_top.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\rally_player_top.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/reconstructed_3d_baseline_aligned.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\reconstructed_3d_baseline_aligned.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/reconstructed_3d_time_aligned.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\reconstructed_3d_time_aligned.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/reprojection_baseline_aligned.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\reprojection_baseline_aligned.csv"
+  },
+  {
+    "package_path": "data/real_rally_001/reprojection_time_aligned.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\real_rally_work\\real_rally_001\\reprojection_time_aligned.csv"
+  },
+  {
+    "package_path": "data/source/1_05_02.mp4",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\raw\\Shuttlecock-Trajectory-Dataset\\Test\\match1\\video\\1_05_02.mp4"
+  },
+  {
+    "package_path": "data/source/1_05_02_ball.csv",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\data\\TrackNetV2\\raw\\Shuttlecock-Trajectory-Dataset\\Test\\match1\\csv\\1_05_02_ball.csv"
+  },
+  {
+    "package_path": "evidence/data_preparation/prepare_tracknetv2_rally.py",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\python\\ai-badminton\\prepare_tracknetv2_rally.py"
+  },
+  {
+    "package_path": "evidence/data_preparation/MonoTrack_LICENSE",
+    "source_path": "D:\\毕设\\调研阶段\\test_MonoTrack\\monotrack\\LICENSE"
+  }
+]

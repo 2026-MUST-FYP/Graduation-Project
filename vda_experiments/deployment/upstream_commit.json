@@ -1,0 +1,101 @@
+{
+  "sha": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "node_id": "C_kwDONtZ1DNoAKDRmNWFlMjMxNzJiYTYwZmQ3YmMxMWVmNjcxY2NhNjc4ODQyYzcwNzI",
+  "commit": {
+    "author": {
+      "name": "Nando Metzger",
+      "email": "42088121+nandometzger@users.noreply.github.com",
+      "date": "2025-10-07T06:00:12Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2025-10-07T06:00:12Z"
+    },
+    "message": "Update README.md (#96)",
+    "tree": {
+      "sha": "70c2a0919fd4ce431b42e256c43a39bcc89f04b8",
+      "url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/git/trees/70c2a0919fd4ce431b42e256c43a39bcc89f04b8"
+    },
+    "url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/git/commits/4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo5KxsCRC1aQ7uu5UhlAAAdLoQACKxdf6rYYfeb3ojRgTR/y1K\nHWVcPt0S0kfBth2fh23Ra/qJdLw0h3k50UokEdFTawOdWePLMYEgY/zsekEt5Tga\ns26LfjQsmYq5bVIDxCA9s4R/KQg53/dGKEA+lUa/SY+kb+SiLIhy4z4EHJ8qX1Ka\nDGRFD/TsHXPu6OONcLebMo08qt2QWenrooDNGdjtjb9+K5crMBcq8oopVY/qDYAM\nkQRARwB5GncTnDS1IUc8/1q3TROlYL3bkYThV+ww+x7NUS6ZJVoDvBbE6x1BukoE\nK18BWEeRJyax7hSPtgu7DcOo6wk6KnQZP+7qKmC0iGgaa8pTfLZcJPObwkYE3FmY\nLQ8NHDt0/9iSa9v0EItfS8Ta4EMb20SiwVcXhnXovm9N0bmMrGRVSI5yWvM5KAxq\nPTEP//hQXvPhJLHWErQvZk/dphG91PPVRBwg8jFMKxgChNs1oMks3RsjONscEPpy\njcVgwhv2TAsNZe71NpnWNPJz/vQCXTQisVUM9bK/Amn09z/ERwkOrXJI87H2NxaY\nKZXqurUsAvTojsS1kaRLukXla0mp/xjN/ZcLN+YfpYkJZX2maK9mhBWTn2QZEFm4\n+LrMwWuql+Tf/jAdq0BI5bjLTa0GUIzUIAb4T6bklz4k1gg9osRvDf1BB8Ox0NRR\nS61VEMFP5Xw6ht5CXZKw\n=B73u\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 70c2a0919fd4ce431b42e256c43a39bcc89f04b8\nparent aa35cb905c1c62278d222452122d668f6bd597cb\nauthor Nando Metzger <42088121+nandometzger@users.noreply.github.com> 1759816812 +0200\ncommitter GitHub <noreply@github.com> 1759816812 +0800\n\nUpdate README.md (#96)\n\n",
+      "verified_at": "2025-10-07T06:00:13Z"
+    }
+  },
+  "url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/commits/4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "html_url": "https://github.com/DepthAnything/Video-Depth-Anything/commit/4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "comments_url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/commits/4f5ae23172ba60fd7bc11ef671cca678842c7072/comments",
+  "author": {
+    "login": "nandometzger",
+    "id": 42088121,
+    "node_id": "MDQ6VXNlcjQyMDg4MTIx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/42088121?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/nandometzger",
+    "html_url": "https://github.com/nandometzger",
+    "followers_url": "https://api.github.com/users/nandometzger/followers",
+    "following_url": "https://api.github.com/users/nandometzger/following{/other_user}",
+    "gists_url": "https://api.github.com/users/nandometzger/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/nandometzger/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/nandometzger/subscriptions",
+    "organizations_url": "https://api.github.com/users/nandometzger/orgs",
+    "repos_url": "https://api.github.com/users/nandometzger/repos",
+    "events_url": "https://api.github.com/users/nandometzger/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/nandometzger/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "aa35cb905c1c62278d222452122d668f6bd597cb",
+      "url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/commits/aa35cb905c1c62278d222452122d668f6bd597cb",
+      "html_url": "https://github.com/DepthAnything/Video-Depth-Anything/commit/aa35cb905c1c62278d222452122d668f6bd597cb"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "a3c2bb46aa428ba8b021ba9182710931f680524f",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/DepthAnything/Video-Depth-Anything/blob/4f5ae23172ba60fd7bc11ef671cca678842c7072/README.md",
+      "raw_url": "https://github.com/DepthAnything/Video-Depth-Anything/raw/4f5ae23172ba60fd7bc11ef671cca678842c7072/README.md",
+      "contents_url": "https://api.github.com/repos/DepthAnything/Video-Depth-Anything/contents/README.md?ref=4f5ae23172ba60fd7bc11ef671cca678842c7072",
+      "patch": "@@ -165,7 +165,7 @@ If you find this project useful, please consider citing:\n ```bibtex\n @article{video_depth_anything,\n   title={Video Depth Anything: Consistent Depth Estimation for Super-Long Videos},\n-  author={Chen, Sili and Guo, Hengkai and Zhu, Shengnan and Zhang, Feihu and Huang, Zilong and Feng, Jiashi and Kang, Bingyi}\n+  author={Chen, Sili and Guo, Hengkai and Zhu, Shengnan and Zhang, Feihu and Huang, Zilong and Feng, Jiashi and Kang, Bingyi},\n   journal={arXiv:2501.12375},\n   year={2025}\n }"
+    }
+  ]
+}
