@@ -1,0 +1,39 @@
+{
+  "source_checkpoint": "/Users/xuzixuan/Documents/Codex/2026-11-05/ban/outputs/badminton-pipeline-repro/weights/TrackNet_best.pt",
+  "source_epoch": 0,
+  "device": "mps",
+  "train_windows": 30,
+  "train_steps": 60,
+  "negative_boxes_720p": [
+    [
+      430,
+      25,
+      500,
+      95
+    ],
+    [
+      1045,
+      105,
+      1230,
+      195
+    ]
+  ],
+  "holdout": "M01_S1_R04 (same match, never used for updates)",
+  "threshold": 0.15,
+  "before": {
+    "roi_positive_frames": 123,
+    "sampled_frames": 176,
+    "roi_peak_mean": 0.164114,
+    "outside_peak_mean": 0.268752,
+    "outside_mean_abs_drift": null
+  },
+  "after": {
+    "roi_positive_frames": 120,
+    "sampled_frames": 176,
+    "roi_peak_mean": 0.160019,
+    "outside_peak_mean": 0.259045,
+    "outside_mean_abs_drift": 0.003424
+  },
+  "checkpoint": "/Users/xuzixuan/Documents/Codex/2026-11-05/ban/outputs/TrackNetV3_记分牌弱监督微调_2026-11-20/TrackNet_hard_negative_experimental.pt",
+  "limitation": "No per-frame shuttlecock ground truth; ROI false-positive metric is not tracking or IN/OUT accuracy."
+}

@@ -1,0 +1,30 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.11.16",
+  "unit_tests_passed": 5,
+  "controlled_constructed": [
+    "IN",
+    "OUT",
+    "REVIEW"
+  ],
+  "controlled_real_background": [
+    "IN",
+    "OUT",
+    "REVIEW"
+  ],
+  "r04_frame_199": "REVIEW/static_background",
+  "shuttleset_candidates": 2236,
+  "video_clips_audited": 22,
+  "frames_per_candidate_clip": 350,
+  "tracknet_smoke_frames": 4,
+  "pipeline_smoke_output_frames": {
+    "track/input_four_frames.mp4": 4,
+    "players.mp4": 4,
+    "players_fx.mp4": 136
+  },
+  "fine_tuning_inputs_checked": true,
+  "training_run_during_packaging": false,
+  "manual_review_sheet_smoke_samples": 1,
+  "weights_equal_to_source": true,
+  "scope": "Integration checks used the existing local Mac environment. Real IN/OUT accuracy was not measured. Windows and CUDA execution were not run."
+}

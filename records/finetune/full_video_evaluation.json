@@ -1,0 +1,88 @@
+{
+  "holdout": "M01_S1_R04",
+  "coordinate_region_720p": [
+    1030,
+    95,
+    1245,
+    205
+  ],
+  "court_points_720p": [
+    411,
+    309,
+    865,
+    307,
+    970,
+    669,
+    310,
+    670
+  ],
+  "metrics": {
+    "before": {
+      "frames": 350,
+      "visible_frames": 350,
+      "scoreboard_coordinate_frames": 152,
+      "top_repeated_coordinates": [
+        {
+          "x": 1130,
+          "y": 165,
+          "frames": 39
+        },
+        {
+          "x": 1120,
+          "y": 160,
+          "frames": 38
+        },
+        {
+          "x": 1147,
+          "y": 172,
+          "frames": 34
+        },
+        {
+          "x": 1127,
+          "y": 165,
+          "frames": 31
+        },
+        {
+          "x": 1232,
+          "y": 452,
+          "frames": 17
+        }
+      ],
+      "landing_candidates": 0
+    },
+    "after": {
+      "frames": 350,
+      "visible_frames": 350,
+      "scoreboard_coordinate_frames": 0,
+      "top_repeated_coordinates": [
+        {
+          "x": 217,
+          "y": 312,
+          "frames": 55
+        },
+        {
+          "x": 187,
+          "y": 247,
+          "frames": 20
+        },
+        {
+          "x": 1245,
+          "y": 377,
+          "frames": 10
+        },
+        {
+          "x": 1245,
+          "y": 380,
+          "frames": 9
+        },
+        {
+          "x": 187,
+          "y": 250,
+          "frames": 8
+        }
+      ],
+      "landing_candidates": 0
+    }
+  },
+  "interpretation": "Scoreboard coordinate decrease is displacement of false positives, not demonstrated shuttlecock tracking improvement."
+}

@@ -1,0 +1,13 @@
+# Python 3.10–3.13. CUDA users should install a suitable PyTorch build first.
+numpy>=1.26
+opencv-python>=4.8
+pandas>=2.0
+Pillow>=10
+torch>=2.2
+torchvision>=0.17
+tqdm>=4.66
+parse>=1.20
+pycocotools>=2.0.7
+matplotlib>=3.8
+ultralytics>=8.3
+lap>=0.5

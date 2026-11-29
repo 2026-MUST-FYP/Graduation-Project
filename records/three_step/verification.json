@@ -1,0 +1,39 @@
+{
+  "synthetic": {
+    "candidate_count": 3,
+    "verdicts": [
+      "IN",
+      "OUT",
+      "REVIEW"
+    ],
+    "frames": [
+      25,
+      73,
+      121
+    ]
+  },
+  "r01_raw": {
+    "candidate_count": 0,
+    "verdicts": [],
+    "frames": []
+  },
+  "r04_raw": {
+    "candidate_count": 0,
+    "verdicts": [],
+    "frames": []
+  },
+  "r04_roi": {
+    "candidate_count": 1,
+    "verdicts": [
+      "REVIEW"
+    ],
+    "frames": [
+      199
+    ]
+  },
+  "short": {
+    "candidate_count": 0,
+    "verdicts": [],
+    "frames": []
+  }
+}

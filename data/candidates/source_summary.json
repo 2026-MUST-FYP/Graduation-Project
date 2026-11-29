@@ -1,0 +1,20 @@
+{
+  "shuttleset_summary": {
+    "source_repository": "https://github.com/wywyWang/CoachAI-Projects/tree/main/ShuttleSet",
+    "source_commit": "45517f7d4cb936b03f3eabf939cc7959d39226fe",
+    "source_csv_files": 104,
+    "matches": 44,
+    "all_rallies_in_csv": 3683,
+    "selected_rallies": 2236,
+    "out_rallies": 1047,
+    "ground_win_rallies": 1189,
+    "duplicate_selected_rows_removed": 1,
+    "missing_landing_coordinate": 1
+  },
+  "selected_match": "Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals",
+  "selected_set": 1,
+  "selected_clips": 22,
+  "clip_duration_s": 14,
+  "video_format": "YouTube format 136, 1280x720, 25 fps, no audio",
+  "status": "source-labelled candidates; contact frame and cork contact are not yet verified"
+}

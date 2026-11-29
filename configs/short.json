@@ -1,0 +1,16 @@
+{
+  "court_points": [
+    352,
+    342,
+    628,
+    343,
+    944,
+    527,
+    52,
+    532
+  ],
+  "court_mode": "singles",
+  "threshold": 0.15,
+  "ball_uncertainty_px": 6,
+  "line_uncertainty_px": 2
+}

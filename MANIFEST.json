@@ -1,0 +1,990 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 42,
+      "sha256": "4fc337e97799bdf39aec9d80d52946168c9e8c9d02cd381013987eafb104fe50"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6845,
+      "sha256": "19648397a71ff5c42e7803e6386218a31cada7c19e44fa70f4c5dbc7536f97ba"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 813,
+      "sha256": "ee4426da42e439e236db76d825facfaaaed095cd90d7b74201737d3e936a6684"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 868,
+      "sha256": "29ba5a9277d39358a86cf9860d3abe5536c40c12cf2f2256b494908c0ad4eee8"
+    },
+    {
+      "path": "configs/fuzhou.json",
+      "bytes": 202,
+      "sha256": "6f94cf24e6d8c915973bf10547ac1e91be27ad871268cec1098177fe11b2e738"
+    },
+    {
+      "path": "configs/short.json",
+      "bytes": 201,
+      "sha256": "726e25c72acc7e8f840dd7233b5b89e3f0876c5ec90225003e60cc63448d8554"
+    },
+    {
+      "path": "configs/synthetic.json",
+      "bytes": 200,
+      "sha256": "273063963356b81bede5f64f3d3326a7a451f0a10338295698db5be2cf7ebb99"
+    },
+    {
+      "path": "data/ShuttleSet/README.md",
+      "bytes": 4009,
+      "sha256": "ffe99387e8955c682472a9123ba61a6e3982eca5054d3bc5208b7240a655f3c6"
+    },
+    {
+      "path": "data/ShuttleSet/set/An_Se_Young_Pornpawee_Chochuwong_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 36285,
+      "sha256": "6b1b10ba22e6f1aa83db58034b5af8326330bfb3e1671fa148c34089eb4e3b86"
+    },
+    {
+      "path": "data/ShuttleSet/set/An_Se_Young_Pornpawee_Chochuwong_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 49946,
+      "sha256": "60c460eca8b22f7771366c631a26bca6f488019da41bde0a46cf41e3d4058535"
+    },
+    {
+      "path": "data/ShuttleSet/set/An_Se_Young_Ratchanok_Intanon_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 44825,
+      "sha256": "4bdf2b186e69cd5bec79c122a0551943b6d3021fd756d2b7bd67f32156e1b80e"
+    },
+    {
+      "path": "data/ShuttleSet/set/An_Se_Young_Ratchanok_Intanon_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 31529,
+      "sha256": "7f4c40cdef0a7809d1432c6a1f3a3cb6973f33bcc8ddb421328f2e73ea803ea0"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set1.csv",
+      "bytes": 45772,
+      "sha256": "1bfb0c65007d3d976f4407801a1240fd6ebdbfe19072708861d151cd9081a38e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set2.csv",
+      "bytes": 28857,
+      "sha256": "ba150b04632777cbdcd249876fd36617c30f3810e96bdc75f4bce30a3e021203"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set3.csv",
+      "bytes": 44561,
+      "sha256": "b5d738f873fbd12881c3848cfcbd5e6f35dc932719bdfd9b6c3ca8927aa052c9"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 42436,
+      "sha256": "d1862108187626c9b4db2ead5ce4fbe088670a38df94db7dd36cefb23aa6909c"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 43574,
+      "sha256": "8cf8b4a98cc8d01be8fc795f95a0210708a870db101a47860d6041a66d282847"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set3.csv",
+      "bytes": 52359,
+      "sha256": "6618eb2f6b674376c61190bc5b1cbe471f518a93bac08c04852e88b5de2b5f74"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set1.csv",
+      "bytes": 42546,
+      "sha256": "8e70c9b2a2e4344666c61b94852032228fbe664000b2ba0e080745eeb4a62c85"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set2.csv",
+      "bytes": 14890,
+      "sha256": "f49e77254804781fe8093677a01ba2299a25b917156a129656f42bb57d4ca55e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set3.csv",
+      "bytes": 47153,
+      "sha256": "bdaa7758c4ddf814a84dedbd07d66e067bdb48fef93be58304d2541d73076a22"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set1.csv",
+      "bytes": 38997,
+      "sha256": "aae7737186ad94164dc89d04c0800886a82eb071831e0f17b14e45c7e2e8d673"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set2.csv",
+      "bytes": 35278,
+      "sha256": "762bc271aeab3c13c0314fd739a8baacb727a56c0453f9d3a91926f81b10f732"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set3.csv",
+      "bytes": 22944,
+      "sha256": "a58df8f74fc9d55949e67fea39d0256d3b7f9eaab59f1b0e18047d8ef3c7cfb4"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_GINTING_Viktor_AXELSEN _Indonesia_Masters_2020_SemiFinals/set1.csv",
+      "bytes": 36895,
+      "sha256": "0386e3c2b0e8f2932cdfc38e2098f7c97df3032fa9e197d39472a110b3e6659e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_GINTING_Viktor_AXELSEN _Indonesia_Masters_2020_SemiFinals/set2.csv",
+      "bytes": 22557,
+      "sha256": "d63991e4323585a9e4f77e4103221c34820100e31fc3710c54c9fe31859e88a1"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "bytes": 27917,
+      "sha256": "0b23987d2ee55a25e0db57db8048add6689bfb624e66b69400ae9d8d08e1ec94"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "bytes": 35711,
+      "sha256": "c3896db5d1ba074a58fe07977ecf33f4a8d0ece546f12c2948a20731a5a1aa95"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "bytes": 31259,
+      "sha256": "d2230c6a1aeed059d0e2d437662a8d19061e7b74ad125fa4254374af8b475981"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 48022,
+      "sha256": "527acb031fbc853ea01e0188ab6f215b103ab9681369c98bafd8cfc51dcab7de"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 52935,
+      "sha256": "ff1d19ff1ce9b830371071a43b46d68d3929feb20919bb235ff41ae45632b616"
+    },
+    {
+      "path": "data/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set3.csv",
+      "bytes": 28221,
+      "sha256": "c3cffbb538dc478e4107757b18c881a6447c854a5ea9b7033b294a7e82ab805c"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_Denmark_Open_2019_QuarterFinal/set1.csv",
+      "bytes": 46607,
+      "sha256": "e1b4cc3dbd6749a0ce51c6264fc1593afd49cd9ee9ae162a67cd7a7c018b476e"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_Denmark_Open_2019_QuarterFinal/set2.csv",
+      "bytes": 37469,
+      "sha256": "6dfd4e5325b02fa0101a04d099c9088022fde061d113b7bc08b27d3a10da4b4d"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_World_Tour_Finals_Group_Stage/set1.csv",
+      "bytes": 47604,
+      "sha256": "ae62a7292b0976b6d16bea9bb96e0525f84ee243dc3ff9141db75265e8013fbf"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_World_Tour_Finals_Group_Stage/set2.csv",
+      "bytes": 50820,
+      "sha256": "d02f94041c876a956461cb883ec5d700c5ef46e5776e831178e75409e0734046"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Anders_ANTONSEN_Fuzhou_Open_2019_Semi-finals/set1.csv",
+      "bytes": 36567,
+      "sha256": "89f62d786b96b64286c6f8de42d2976eed4ecc00ad9e30bfb997f71b78b80954"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Anders_ANTONSEN_Fuzhou_Open_2019_Semi-finals/set2.csv",
+      "bytes": 43197,
+      "sha256": "796b94cdd8b8a7b3dd5cff3f32670d3af4366d2cb8ebaec460fa5e730329e798"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set1.csv",
+      "bytes": 40247,
+      "sha256": "06d4749d1356a4441c05302286bdc24804e609651c58852bb6b9348013835877"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set2.csv",
+      "bytes": 53042,
+      "sha256": "539f632795a977e3fe46f89e076fed987a0715f47544e916ad19655e55982274"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set3.csv",
+      "bytes": 47388,
+      "sha256": "a52925376082549878c0e469f6d9385a7c351c166611b11e8058b23b9517969c"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Sudirman_Cup_2019_Quarter-finals/set1.csv",
+      "bytes": 32362,
+      "sha256": "1dad0492421e2899e6d320a3ba79a9a16936d27adfc1e82ad041555a8f87dd7d"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Sudirman_Cup_2019_Quarter-finals/set2.csv",
+      "bytes": 28745,
+      "sha256": "1d3aeffe017c2280f3862607bfe776ffee9c716cf5870f011026ac123470d561"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_NG_Ka_Long_Angus_Sudirman_Cup_2019_Group_Stage/set1.csv",
+      "bytes": 45736,
+      "sha256": "c1f3e9807377d44c9c1c79deed46d8786201e9141e23ec360186b58953855c14"
+    },
+    {
+      "path": "data/ShuttleSet/set/CHOU_Tien_Chen_NG_Ka_Long_Angus_Sudirman_Cup_2019_Group_Stage/set2.csv",
+      "bytes": 34647,
+      "sha256": "dfa1e7f8c45eea55511e482f068eb8abfe432b4fc5ee4ced65332c8449f2f26b"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "bytes": 29033,
+      "sha256": "27f90852aa11d5b173d21559f72c849b7b72b208eb14df12892ab054e66b47b4"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "bytes": 30228,
+      "sha256": "8f5f3636166a2614c7b4d208a11406a08046aef8c4d6571f1f08dcd8ced9d3a2"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "bytes": 36352,
+      "sha256": "4315c953a183179be76eb7b305e7b213948afe3dbe21d0aa8a5bc1e19b050fec"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_An_Se_Young_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set1.csv",
+      "bytes": 52297,
+      "sha256": "357e2451264b0a4b1da859f4cfe67fd4c9081a26c11758e45287ae56fb3d4164"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_An_Se_Young_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set2.csv",
+      "bytes": 35514,
+      "sha256": "a12a8fe47f4381fc4f6ffbe4b8fe1b18570b4d7e771ee7cb64a8b5cc6b2b1d50"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Neslihan_Yigit_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 22752,
+      "sha256": "ce1cb23850f3d00eddee4cccc98af716593ee2f8ab3429bd324d5f9c30e6cc1a"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Neslihan_Yigit_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 37834,
+      "sha256": "384f531b3e072999c90b4db7c0997a0347a805934bb018c60ee19029dafe680f"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_SemiFinals/set1.csv",
+      "bytes": 34129,
+      "sha256": "068ede3f7398705d423acfe9ee425a42acea3b997aee9706c6c071eb5ceef00d"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_SemiFinals/set2.csv",
+      "bytes": 32796,
+      "sha256": "85da51111ec77e20cd5291c3ee057ab7a00b975b4fb05085208aab2db808c834"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Supanida_Katethong_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 38271,
+      "sha256": "b5608fca3a4c43656f4b7e4b7f47d28bb3179b7d295705ae222614f82bc464b5"
+    },
+    {
+      "path": "data/ShuttleSet/set/Carolina_Marin_Supanida_Katethong_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 35776,
+      "sha256": "552ac67062a1458d811b1b2d3f58c87e7cb6f35c34191bc324f29f74a9844b31"
+    },
+    {
+      "path": "data/ShuttleSet/set/Evgeniya_Kosetskaya_Michelle_Li_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "bytes": 44792,
+      "sha256": "4dffb00993e16aff11df633b3e643cdaf7280668782403dd2145216963009f54"
+    },
+    {
+      "path": "data/ShuttleSet/set/Evgeniya_Kosetskaya_Michelle_Li_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "bytes": 21397,
+      "sha256": "2edd3e5c7ddcf2add091ba0ee1c934dc88a636c330f9a194f1ba5c8070ee6941"
+    },
+    {
+      "path": "data/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Anders_Antonsen_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set1.csv",
+      "bytes": 56721,
+      "sha256": "e129e4031f4a0ce1a0d15af32da91a0af50fb9bd73b175e7394c5d6b08569cad"
+    },
+    {
+      "path": "data/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Anders_Antonsen_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set2.csv",
+      "bytes": 27189,
+      "sha256": "f4508b88176bee74870165dc6d402f9542043eb3e604aa2556ac648b646c6ec5"
+    },
+    {
+      "path": "data/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 60383,
+      "sha256": "7133fb5d295381ecee4982ec0230d8de73ab95e23bd31e145bffe717b43218df"
+    },
+    {
+      "path": "data/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 38082,
+      "sha256": "25113875945bd4b9ad21c29528aeb65e34ad5cd316ee6253c66a6be47b88cdb7"
+    },
+    {
+      "path": "data/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set3.csv",
+      "bytes": 48981,
+      "sha256": "e9ea909532d510465caf97b526e5b88409ea976cc2a620260abe63a771dddca9"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set1.csv",
+      "bytes": 61860,
+      "sha256": "eae755a60b7555c194dd244fcf30b5a2475912d7f2be07256a6dfffaf5cc7370"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set2.csv",
+      "bytes": 38742,
+      "sha256": "e139e9f4ab5f23f3f40e083db81b7c2f091167dd520c60ad95766f22055b6ef8"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set3.csv",
+      "bytes": 38932,
+      "sha256": "8b18f934e6123a98721208e0305ce2d42deac121eac9874586819ffa3a6246c7"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set1.csv",
+      "bytes": 43461,
+      "sha256": "81309ed714ffa4d53e48ab6e5ca0a318790641ccb4edb9218a916080fcfbf7b0"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set2.csv",
+      "bytes": 35620,
+      "sha256": "a7afa24dfd2c319205485d48f06a52a36d4193b58d2e3753c64b5bd1de2d173a"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set3.csv",
+      "bytes": 52383,
+      "sha256": "71e7405fb2ec83c2fbc38434cf8186a05d6566fc99fdb5ac9f89309d7375f16e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set1.csv",
+      "bytes": 62615,
+      "sha256": "e3a5670375aef168e6fa006d3de43d74e936f11d2e54c144603ae863c45502e0"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set2.csv",
+      "bytes": 61154,
+      "sha256": "e41592803d405a79757f1d620a5f715fc070114bcf15a1b890b57cc3fce2cd5e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set3.csv",
+      "bytes": 68155,
+      "sha256": "856d0fd18657a94e09f6563690df7aae301a0ae8ec45745112419ceb89ae4b8a"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_KOREA_OPEN_2019_Final/set1.csv",
+      "bytes": 57458,
+      "sha256": "bb5db58a146075c4c266a21961628cb494d95ffabea35e414a8ce4bfe49fb75d"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_KOREA_OPEN_2019_Final/set2.csv",
+      "bytes": 38359,
+      "sha256": "1af15e2ba3b621d806002a26470b821c3979d877220640c65e9f0da5c5235ce8"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Malaysia_Open_2018_QuarterFinals/set1.csv",
+      "bytes": 65724,
+      "sha256": "f0cb5cb53a08c162682eeed1911f55764534374ce4d3ab87740fb5bc1bf7a7cd"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Malaysia_Open_2018_QuarterFinals/set2.csv",
+      "bytes": 43221,
+      "sha256": "ac9a0deaf1603dafb793aadb50ca15c9cd7300a14d743f9fc9ccc4ebc38746d2"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_Viktor_AXELSEN_Malaysia_Masters_2020_Finals/set1.csv",
+      "bytes": 51509,
+      "sha256": "8f18f760b8f24b45688dc4725b28c7b706c0745a99ce7bbdfa31f2ea8f8a5cae"
+    },
+    {
+      "path": "data/ShuttleSet/set/Kento_MOMOTA_Viktor_AXELSEN_Malaysia_Masters_2020_Finals/set2.csv",
+      "bytes": 36633,
+      "sha256": "8854c137ab2af6da8ad6d5426f13bd53aa0d110c1b92bdef1aae854dc24cc7c8"
+    },
+    {
+      "path": "data/ShuttleSet/set/Mia_Blichfeldt_Busanan_Ongbamrungphan_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 33476,
+      "sha256": "56bed2e4baa3c434ad5335b6f4f03b05c5986ebc69493aec3f7de0f65a15854f"
+    },
+    {
+      "path": "data/ShuttleSet/set/Mia_Blichfeldt_Busanan_Ongbamrungphan_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 32741,
+      "sha256": "a38ab5600f36df1f6a1028fbdef1e5870986efd68ef551dcd111faea5d208de7"
+    },
+    {
+      "path": "data/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set1.csv",
+      "bytes": 36623,
+      "sha256": "9e436c60024afe3dc87cf2b7b031e67663f9db23c2b1521ccd3a11ac6ba87b19"
+    },
+    {
+      "path": "data/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set2.csv",
+      "bytes": 29389,
+      "sha256": "a2fd7569771ddf7001e85f9f7646f576abc72e25de1cf4d8372769b6fb144b23"
+    },
+    {
+      "path": "data/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set3.csv",
+      "bytes": 45575,
+      "sha256": "2dc25bc914dfb7c36aba5450cbd9481bd35274a906f8ddf08ac7f27b73b0bd98"
+    },
+    {
+      "path": "data/ShuttleSet/set/NG_Ka_Long_Angus_SHI_Yu_Qi_Thailand_Masters_2020_SemiFinals/set1.csv",
+      "bytes": 41615,
+      "sha256": "dd1a7be60f7acae7a0650cdfb47f285f5d6777bfe71bb764aab8ce1e8e463e82"
+    },
+    {
+      "path": "data/ShuttleSet/set/NG_Ka_Long_Angus_SHI_Yu_Qi_Thailand_Masters_2020_SemiFinals/set2.csv",
+      "bytes": 38219,
+      "sha256": "3a04ceb0c30180f77f0b1ac53a9ba69c775304978222f695d5f67e06c26c6710"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "bytes": 33021,
+      "sha256": "07868acbb69276fd595518da160981d44fd4d46ba68162fd88019ab71761bc66"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "bytes": 47045,
+      "sha256": "bfe32b2db4b3aabc826f4c6fc67c10e72b01a340f55571df19c29fc5b7118b6c"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "bytes": 59517,
+      "sha256": "21499500e16de617d9b1899f5ed2fc8df17f3588ef44d705e8c11e7ca4e7448c"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ng_Ka_Long_Angus_Lee_Cheuk_Yiu_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 54189,
+      "sha256": "bd0852dc567482df61c77fe3446b475004eb06c9c3a8450c7f2825ce5a7937bc"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ng_Ka_Long_Angus_Lee_Cheuk_Yiu_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 40544,
+      "sha256": "7ce1f65a294b7a1e87f1b36aafe38019be450315cb620b74ef01d14e0d06f29e"
+    },
+    {
+      "path": "data/ShuttleSet/set/Pusarla_V._Sindhu_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "bytes": 38217,
+      "sha256": "88d3f386fcf188f971dae89d0965bf6fc46e5f85cff7c89765fc2c773ccc4f19"
+    },
+    {
+      "path": "data/ShuttleSet/set/Pusarla_V._Sindhu_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "bytes": 35685,
+      "sha256": "3b7445a5d1440c3afdcde0e980b5424c68cdedb5b58af6b79ecd7c0502803a4b"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ratchanok_Intanon_Pusarla_V._Sindhu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 37308,
+      "sha256": "89937bda1f326cf7887f56b17b07f76a4ed17020a7012e75379a70c2a1d6c1f5"
+    },
+    {
+      "path": "data/ShuttleSet/set/Ratchanok_Intanon_Pusarla_V._Sindhu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 29214,
+      "sha256": "3b1ca45bb5dedd97841669e37f86badb79ceb5aa7f5d2f95c223c6d74ba1343c"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN _SHI_Yu_Qi_All_England_Open_2020_QuarterFinals/set1.csv",
+      "bytes": 23582,
+      "sha256": "52e3a2f43f01dbcfc96c900884c05fee63f2d1bc903559b3256a5ae7f87ac249"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN _SHI_Yu_Qi_All_England_Open_2020_QuarterFinals/set2.csv",
+      "bytes": 11829,
+      "sha256": "1667628afb63ecdb49845032e322b4106cb5dfabaa91ec2680eaa0acf2e39ad6"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set1.csv",
+      "bytes": 31209,
+      "sha256": "c812774dda2e575db5d1e369096755110641423752b7b2440b68907698db68ea"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set2.csv",
+      "bytes": 29192,
+      "sha256": "018c19bb04a0da8a72667a8d758ac195cee67a88440c8b4469dbd2d8d0369bc3"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set3.csv",
+      "bytes": 46128,
+      "sha256": "1110a5ce85a86f5de4afd6825106b61cfe70a24971d89950f6778947f77b2233"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN_NG_Ka_Long_Angus_Malaysia_Masters_2020_SemiFinals/set1.csv",
+      "bytes": 35202,
+      "sha256": "ff251393680c6dc45caa6b172a5d619bcb273e95cf1b4e4cb0ede222d79a351f"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_AXELSEN_NG_Ka_Long_Angus_Malaysia_Masters_2020_SemiFinals/set2.csv",
+      "bytes": 31433,
+      "sha256": "3ba330272ed0b9523c0d4557625154ca36984580f357155273364fad20b8844b"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set1.csv",
+      "bytes": 51953,
+      "sha256": "c711e699bf84e5fb412adc5e4547ffed62141e83f4fa68a6b098ccd60b01ffec"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set2.csv",
+      "bytes": 37420,
+      "sha256": "64cc19d935007516c4b04f056059babdd77e24a1dff860bc306cbc0df8843845"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set3.csv",
+      "bytes": 35758,
+      "sha256": "843c42ae75e4d1ecc2d20cda420463399c8d89de8a3c6b42fccb048ff7d4640a"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Hans-Kristian_Solberg_VIittinghus_TOYOTA_THAILAND_OPEN_2021_Finals/set1.csv",
+      "bytes": 47306,
+      "sha256": "4c7aa484940c281d6381f7c8f9ebe9096d9b7963cadbba35e56751dadc007c17"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Hans-Kristian_Solberg_VIittinghus_TOYOTA_THAILAND_OPEN_2021_Finals/set2.csv",
+      "bytes": 36503,
+      "sha256": "f05a6c2c2d391e7ca085cdd5a43819142f6e08c7f26f59b4cbc2406a90629ad1"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Jonatan_Christie_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "bytes": 43038,
+      "sha256": "f9e8f9f1d648bed632c22546789f598719b74fe1b1e5ab2091ee54faf91b30a3"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Jonatan_Christie_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "bytes": 35305,
+      "sha256": "ba299d9eaea777a7a7043a9ecc6fd96caf75ce9194278f6daabf85d95f78c0c1"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Liew_Daren_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "bytes": 32212,
+      "sha256": "1a447eaaa77e8eaa823e38ff6cd0ee8557f7b696082c2ef81bba65687febe3ad"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Liew_Daren_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "bytes": 37129,
+      "sha256": "08da371edff89632fa71d2d3a16430871d5b004abfc9067a909b6afea42f018c"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Ng_Ka_Long_Angus_YONEX_Thailand_Open_2021_Finals/set1.csv",
+      "bytes": 43230,
+      "sha256": "54dfe9db40e4cd4a9594e4d5e3a2e40e35cc02ea9eaa8a785fe35d8bd25b00e8"
+    },
+    {
+      "path": "data/ShuttleSet/set/Viktor_Axelsen_Ng_Ka_Long_Angus_YONEX_Thailand_Open_2021_Finals/set2.csv",
+      "bytes": 55399,
+      "sha256": "d219677000c2d69745254ceb74945a1d2ac80d2141ec97665594cc2528e48cbc"
+    },
+    {
+      "path": "data/ShuttleSet/set/homography.csv",
+      "bytes": 13380,
+      "sha256": "dd529642da81963f6c2d9a59da55ad8be6d4779ef92cd79ca6910e87f2eeaf1e"
+    },
+    {
+      "path": "data/ShuttleSet/set/match.csv",
+      "bytes": 8962,
+      "sha256": "e0a07f6f3dead61fdef27be15acf78e9298d4913bc4718b6fc7d0c9c55ebf6ac"
+    },
+    {
+      "path": "data/candidates/README.md",
+      "bytes": 3469,
+      "sha256": "6abc2f3ace6b6e59ccb5e539239e9b4446f1fbc82f2b1d1108858dafa2eeba7c"
+    },
+    {
+      "path": "data/candidates/candidates.csv",
+      "bytes": 5380,
+      "sha256": "b3f1123be8c3988abacdda0efb68522a749c79dcfb89a238e9a5407f0b8ba23b"
+    },
+    {
+      "path": "data/candidates/clip_audit.csv",
+      "bytes": 3039,
+      "sha256": "e91eec3c335a038ea17828c7c2caeaffe9863217a2941c481e4f47f20e487bae"
+    },
+    {
+      "path": "data/candidates/manual_review.csv",
+      "bytes": 2907,
+      "sha256": "3e8476a3947dc4be68e722ac05bcf9afccf16e15bb803d36ca8fccbb4b79ffb6"
+    },
+    {
+      "path": "data/candidates/model_checks/r01_judge_raw.json",
+      "bytes": 2422,
+      "sha256": "2765538d7e9478e57d8df76863d6b553dda8981ec0dd10d9016808e2a1bbaa11"
+    },
+    {
+      "path": "data/candidates/model_checks/r01_tracknet_raw.csv",
+      "bytes": 4912,
+      "sha256": "52ea14a7df5a037c1cdd0d16fd045fb327a48c49b58c7b10fe3a8bb563904b01"
+    },
+    {
+      "path": "data/candidates/model_checks/r04_judge_raw.json",
+      "bytes": 2419,
+      "sha256": "9cba6e7cc22ee827368aa80415163ea81064de134f4f22a168958dd8b5a7e0fd"
+    },
+    {
+      "path": "data/candidates/model_checks/r04_judge_roi_safe.json",
+      "bytes": 3708,
+      "sha256": "3b8130b7d72d6b591e53d3adcc3e8f0a54ab8fa3f5932faffbb35f604090205c"
+    },
+    {
+      "path": "data/candidates/model_checks/r04_roi_candidate_frame199.jpg",
+      "bytes": 204062,
+      "sha256": "09866278baf4f687f031648c174e7cf8eab4337a0fb99586d50b520b94de11b7"
+    },
+    {
+      "path": "data/candidates/model_checks/r04_tracknet_raw.csv",
+      "bytes": 5057,
+      "sha256": "5b98e8add5d79782e56383c263dbc2f47a1b8c0b65941a7df3036a4da9d1a5f5"
+    },
+    {
+      "path": "data/candidates/model_checks/r04_tracknet_roi.csv",
+      "bytes": 4699,
+      "sha256": "04b04208d8128144ee0869ecc37ffbae52a94a3981fd7e4608fa28ca8e1cbc7c"
+    },
+    {
+      "path": "data/candidates/model_checks/r21_contact_window.png",
+      "bytes": 185438,
+      "sha256": "59b9347838fa25d971e50feaee061d63ac95831d78ad3e37064cda1adaa9a836"
+    },
+    {
+      "path": "data/candidates/source_summary.json",
+      "bytes": 745,
+      "sha256": "dfb2a4cac150bedc928bb085bcc58f6ccbf0e6cd3e016e7f60f6c4bc9754680e"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally01.mp4",
+      "bytes": 709101,
+      "sha256": "88161d96399d087adb92cdad8966a1c68d81f650ce0d237438a19f08dba07a53"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally04.mp4",
+      "bytes": 1009023,
+      "sha256": "52459e1d75d17acaa77e47bb12ec915fd7d73b8eb401fa55e3fc39439dad31a1"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally05.mp4",
+      "bytes": 930170,
+      "sha256": "412667d301a5e5823ba77eead5cc70cf0f2581fcb881ed7daf5914a7ee0bcaca"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally07.mp4",
+      "bytes": 1017954,
+      "sha256": "cf381b170128c90c8e66ade0ba78b28764ef91716501db78c421c4cfb30033bc"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally08.mp4",
+      "bytes": 813069,
+      "sha256": "2c5bac639ae69064358b1e1d8c366a460cdb2592fbbab3d58eb440ea5c8d7dd1"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally09.mp4",
+      "bytes": 1100304,
+      "sha256": "709735fc141fe73993e5537b1b197f4c24e7738e69be7907c2ad7c9a1290285d"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally11.mp4",
+      "bytes": 835755,
+      "sha256": "2cd7fcf4fa127be98711b20d0da51ea9e960100daad4c5c486c13b98831a4da9"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally12.mp4",
+      "bytes": 834026,
+      "sha256": "d2b7b796f0fd9a9999d89682a173c3365db2b1e3eeea895ab87fdeecb4643562"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally13.mp4",
+      "bytes": 1109340,
+      "sha256": "f84fadfc25a5dd1b16f1c20a25459ef38f5fda05efcffb2a23c85c1f94e985c7"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally14.mp4",
+      "bytes": 1013505,
+      "sha256": "6118e27560a88e57e283f53733b482e7d9a7252276865e8f42bf9d333f6500b9"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally17.mp4",
+      "bytes": 956514,
+      "sha256": "4ac082b259d00ba6593a6ffe47335a366467290df2bdea0a68b0e2552d862264"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally18.mp4",
+      "bytes": 1198462,
+      "sha256": "17651de8aa8bcff6d6135fef9b679f283ba95cc0f286f0803212a75cb9b558a0"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally19.mp4",
+      "bytes": 898545,
+      "sha256": "ae29a2aaf6ea6f51b2c3e40ee4b7a67274f34c782cb1b67495929b4279b852c1"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally20.mp4",
+      "bytes": 1005556,
+      "sha256": "5a59c05343765d3aef34f60a14e24efe948a7cd5754d0021bccef6e70bb378e3"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally21.mp4",
+      "bytes": 883329,
+      "sha256": "72f02b60f0c30b11d4b6b0fbf919fdce694225453cfeed077a82f4a7ff71b68c"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally27.mp4",
+      "bytes": 805586,
+      "sha256": "7222a762bddbea6d5e6bc75f018a01d941d856f7062b8f3db6d7d673b24601a6"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally29.mp4",
+      "bytes": 1053484,
+      "sha256": "0c84d867a73a2ff2bdb78305b0c559425c3a464253bfd9534b77f78d04236c19"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally30.mp4",
+      "bytes": 1106208,
+      "sha256": "f5a57c529ae19000f64c2933b8b260b9da4f2e29c74a2d897bc14f8aef3d2e21"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally32.mp4",
+      "bytes": 947783,
+      "sha256": "5329d9b3f5fb01c7cc0a2a82fdb1524f48fbf1320658d881cfeb86530acd3ae6"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally33.mp4",
+      "bytes": 875247,
+      "sha256": "202cbfaf8e286f19d3d8688d04a6cc3c404ccc41da8206d1b51fbe8b625630fc"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally34.mp4",
+      "bytes": 977196,
+      "sha256": "d16e163bbcfc2bc9fe8ea5c991e16e220b312dc3a0630d8e2cc674da9a80e2c5"
+    },
+    {
+      "path": "data/candidates/videos/match01_set1_rally35.mp4",
+      "bytes": 1010286,
+      "sha256": "188fec9cecc723ab1b727b94036d03bdf20ab186ae9dd5f0f403814c20e26dd1"
+    },
+    {
+      "path": "data/candidates/标注规范.md",
+      "bytes": 1397,
+      "sha256": "beab2164be4808cc0ff071f253f2281013094593db407cc6c51586d1e55206d7"
+    },
+    {
+      "path": "data/shuttleset_filtered.json",
+      "bytes": 1306245,
+      "sha256": "1369156b87eb8443d19b40dc902ee09f8eee18b12011cbcdfad499379eb435ee"
+    },
+    {
+      "path": "docs/upstream/CHAIN_EVIDENCE.md",
+      "bytes": 1251,
+      "sha256": "79f5115c4e4ad4628847e56c506c589c618e89b1d27ab8e16cfc1c631a0bc83c"
+    },
+    {
+      "path": "docs/upstream/HANDOVER.md",
+      "bytes": 58700,
+      "sha256": "bdffe778bff5f8568aee5fbcb03f7a1381687a88bde8c20255b95026a9731bb3"
+    },
+    {
+      "path": "docs/upstream/README.md",
+      "bytes": 17463,
+      "sha256": "8e6aa5f3efc8b427334eb4de6b177b06fe3d8ed65d79a627ced3989e9657d1f2"
+    },
+    {
+      "path": "docs/upstream/README_EN.md",
+      "bytes": 11546,
+      "sha256": "1fd5a069cad7fef1a3e031117e02600f65a09b4827365114cbf7ce7b79c1084d"
+    },
+    {
+      "path": "docs/upstream/README_LOCAL.md",
+      "bytes": 4023,
+      "sha256": "9062d2a5d0a1f66ce4db4cc47f0b6abb100706655b835a630c4af011c5a42339"
+    },
+    {
+      "path": "docs/upstream/README_MAC.md",
+      "bytes": 3134,
+      "sha256": "845f597a78f7d79f6c335e0dc7bfaa3fc2f5ad7de254e82803ab22b01d8df991"
+    },
+    {
+      "path": "examples/short.mp4",
+      "bytes": 2111189,
+      "sha256": "9fc16cad2c812ee6255d9447a88da5de0caed90e68d41c50809a18487a334f2d"
+    },
+    {
+      "path": "records/finetune/README.md",
+      "bytes": 2620,
+      "sha256": "539eaa0ffdae537e4ae05cdd0e98558265ab1fe1ddf90cf8881c2906cc5b4698"
+    },
+    {
+      "path": "records/finetune/full_video_evaluation.json",
+      "bytes": 1583,
+      "sha256": "357b19178364ffa73de05541af812b8448b9bcbf8085955e096a6699ce41945e"
+    },
+    {
+      "path": "records/finetune/result.json",
+      "bytes": 1086,
+      "sha256": "7ba30f9a99d87b3fdc3b3cabf78b36f068a1b8ff6e059b4b9041b47c93aa0fd9"
+    },
+    {
+      "path": "records/integration_validation.json",
+      "bytes": 852,
+      "sha256": "bfb2bfd3b92a54c1a7fbcccb65c460f29277461c9dfd84e5368bbe74fc0a3308"
+    },
+    {
+      "path": "records/three_step/README.md",
+      "bytes": 2808,
+      "sha256": "4d4585bba72181c3b0d428fd3c74a3223212b43a3ef60fe2bdcb5bdc24180b00"
+    },
+    {
+      "path": "records/three_step/verification.json",
+      "bytes": 532,
+      "sha256": "3f61e77c6e11b488c39b682ff75e80ca4366481211ef8eb96590cea5789121dc"
+    },
+    {
+      "path": "requirements-data.txt",
+      "bytes": 91,
+      "sha256": "161e84214b638d1da79a8fc26a0981193dc1cd6fffeef7f3eaf3af67f8c1b358"
+    },
+    {
+      "path": "requirements-judge.txt",
+      "bytes": 110,
+      "sha256": "d6561d3492fb656123267aec707880ec7205a28895e47785b311bd0d43c22aae"
+    },
+    {
+      "path": "requirements-tested-mac.txt",
+      "bytes": 1171,
+      "sha256": "45a6366a6f8469a209cc3c9ad2576605c2fd022d3e06023d40ce345435aae1ea"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 247,
+      "sha256": "70f8e529126c9347b5791e73cfa7fed247ab1f089e94fc5705e5fded0edb8c9a"
+    },
+    {
+      "path": "run.py",
+      "bytes": 8878,
+      "sha256": "d0c5a54dcf211cf45a1a64af1021b5ad2033d980f6ba1a8d8c0a7f398f83781d"
+    },
+    {
+      "path": "run_all.ps1",
+      "bytes": 4173,
+      "sha256": "5764cf2f8fd3378e8e7a529ca950fddbf80b50830601cd8a8cb8362284a95d5e"
+    },
+    {
+      "path": "run_all_mac.sh",
+      "bytes": 5259,
+      "sha256": "b9e6b2b38a674a0de1fb5fb2e931f69288da2dc51fbe6f5fd2005236168895e6"
+    },
+    {
+      "path": "scripts/data/audit_clips.py",
+      "bytes": 2957,
+      "sha256": "c6021a134f3bd3dfea14c171e4477c04a894652d8e833cb23461e5326741c594"
+    },
+    {
+      "path": "scripts/data/build_candidates.py",
+      "bytes": 3754,
+      "sha256": "c078422e56f9054cca0da6ea5db63e5ff3739ed7fbbec9587a863e2bbe8342af"
+    },
+    {
+      "path": "scripts/data/make_review_sheets.py",
+      "bytes": 2778,
+      "sha256": "01b526770eafe9ea5c1adcdb057e3127f20c1ef4a049ba0ff728d5116fb47334"
+    },
+    {
+      "path": "scripts/data/prepare_shuttleset.py",
+      "bytes": 4190,
+      "sha256": "da573eba86919cd10c036e6d25564376b4a2c1c919fe2d1c725a4b4745c6b937"
+    },
+    {
+      "path": "scripts/fx/video_fx_bullet_time.py",
+      "bytes": 14096,
+      "sha256": "e4a82aad9ac7d4d87d59fe578160e3a625ab5a3743c6c40f3edc8160f6c4c3b2"
+    },
+    {
+      "path": "scripts/line_judge/auto_judge.py",
+      "bytes": 19257,
+      "sha256": "764cf374233917d0e69129712f4f676e72eb145d42133641fcc7fda6c5934b61"
+    },
+    {
+      "path": "scripts/line_judge/make_real_court_sample.py",
+      "bytes": 2674,
+      "sha256": "9384800ee43efb31abda50a04d62df77960a05dc0646e3f9965918524cdc0347"
+    },
+    {
+      "path": "scripts/line_judge/make_synthetic_sample.py",
+      "bytes": 2888,
+      "sha256": "69bf0b9169385c9842f4be5022a215cfb90201e073cf09c75eab4cb4165da1bc"
+    },
+    {
+      "path": "scripts/overlay/overlay_player_analytics.py",
+      "bytes": 53803,
+      "sha256": "2b95960ce27e894ca89d3ee22c228045922d12518207210a7dcd720511726e2f"
+    },
+    {
+      "path": "scripts/tools/diag_tracknet.py",
+      "bytes": 3526,
+      "sha256": "6120fcb28c0a18da4d8e73203e1945d2b64650a3149e09e68195017390a01dc8"
+    },
+    {
+      "path": "scripts/tools/render_panel_preview.py",
+      "bytes": 1470,
+      "sha256": "81a304cc8ded3680ee6f855d911a9b781d9b643384da358001d9c6386ec7c433"
+    },
+    {
+      "path": "scripts/tools/select_court.py",
+      "bytes": 2556,
+      "sha256": "9df3e33e6f471567d1e48f0b12cb16aa6523ffedb70435ad930299b9dae68ae0"
+    },
+    {
+      "path": "scripts/tracknet_runtime/dataset.py",
+      "bytes": 42193,
+      "sha256": "c2bda5a21c82753e553d1f7a318ad5142e38e431118cc78ffa4ff0f8bc2fb890"
+    },
+    {
+      "path": "scripts/tracknet_runtime/model.py",
+      "bytes": 6018,
+      "sha256": "dc5bc5d65bd93502bc019ad8e7729506f4a1f956ee6b61d5bbb9aa762f75cbcf"
+    },
+    {
+      "path": "scripts/tracknet_runtime/predict.py",
+      "bytes": 18889,
+      "sha256": "d2f4cfdbea207db700127c28d4eff78eb74d364f4b4f19cb232338ceefebd1e7"
+    },
+    {
+      "path": "scripts/tracknet_runtime/requirements_tracknet.txt",
+      "bytes": 119,
+      "sha256": "faea98bed04cd1ca98692eb7e3c6d798fa0131d5805ea28c682814356fb182f1"
+    },
+    {
+      "path": "scripts/tracknet_runtime/test.py",
+      "bytes": 50745,
+      "sha256": "30f90a694d843d9e6fd873722be1befb183db24fe5446b5db42be816fe37371a"
+    },
+    {
+      "path": "scripts/tracknet_runtime/utils/__init__.py",
+      "bytes": 6,
+      "sha256": "0486028fa4d1cc658211b606e5935a4c74386a6e9cf5055b812f3484b1b46e57"
+    },
+    {
+      "path": "scripts/tracknet_runtime/utils/general.py",
+      "bytes": 20391,
+      "sha256": "044875cb9b146e5c5921cc69647b152d35df0e2ce37f173a037ef31225cca68a"
+    },
+    {
+      "path": "scripts/tracknet_runtime/utils/metric.py",
+      "bytes": 1894,
+      "sha256": "8e157a9b5d44561732f3fc6aca0daf72b2f9c45ea2f411276636da9856294691"
+    },
+    {
+      "path": "scripts/tracknet_runtime/utils/visualize.py",
+      "bytes": 16622,
+      "sha256": "f423d1020d84253be417c1b21fa97c1a7f2c731f755c4a91836d733650f30d6b"
+    },
+    {
+      "path": "scripts/training/finetune_tracknet_hard_negative.py",
+      "bytes": 9548,
+      "sha256": "57c1f4b5fdb9c0be5fed3324864261c36505aedaa5ccb06d3adb6caffcdc874a"
+    },
+    {
+      "path": "tests/test_line_judge.py",
+      "bytes": 2771,
+      "sha256": "7e12cb54250e015e53a92d5f80ccd90a635cefa40dae20b4b8b9625bd0adbab7"
+    },
+    {
+      "path": "weights/TrackNet_best.pt",
+      "bytes": 136118079,
+      "sha256": "b8b8e61775eca5dc6f311a704761419c5e9524e74db6739fce057f3ff27a3e28"
+    },
+    {
+      "path": "weights/TrackNet_hard_negative_experimental.pt",
+      "bytes": 45398511,
+      "sha256": "3aa064932b4cf8b8506797787c08157a198226a191db7a355048205f8985a1ea"
+    },
+    {
+      "path": "weights/yolov8s-pose.pt",
+      "bytes": 23513657,
+      "sha256": "234314cd8baf62616791aceb9ea6ad5c19f26cf6c0d8f3a1bfce1e23b186cfb3"
+    }
+  ],
+  "file_count": 197
+}

@@ -1,0 +1,2 @@
+# Optional video downloads in scripts/data/build_candidates.py also require ffmpeg.
+yt-dlp
