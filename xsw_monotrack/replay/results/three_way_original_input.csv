@@ -1,0 +1,4 @@
+method,output_frames,common_labelled_frames,common_mean_px,common_p90_px,max_seam_m,seams_gt_1m,negative_z_frames,observed_low_net_crossing_shots
+original_solver,424,380,16.22625436039409,33.036780728648175,3.0702204721604316,2,0,2
+joint_monotrack,424,380,3.727472404843082,7.011265934701771,0.2532431965501751,0,0,0
+freetrack_geometry_gap12,391,380,2.9850256857372157,4.524922359499759,3.3445794784015757,4,1,1
